@@ -1,5 +1,5 @@
 body {
-    background-image: url("assets/AC57 WEBSITE. 2026 - 01 Background.png");
+    background-image: url("assets/ALONE WS. 01 - 2026 Background PC.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -12,9 +12,13 @@ body {
 ====================================== */
 @media (max-width: 768px) {
     body {
-        background-image: url("assets/AC57 WEBSITE. 2026 - 01 Background.png");
+        background-image: url("assets/ALONE WS. 02 - 2026 Background Mobile.png");
     }
 }
+
+
+
+
 
 
 
