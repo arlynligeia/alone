@@ -1,46 +1,1740 @@
 <!DOCTYPE html>
 
-<html lang="en">
+<html lang="es">
 
-  <head>
+<head>
+    
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <title>ANECHOIC CHAMBER 57 - POSTER</title>
-
-    <script type="importmap">
-      {
-        "imports": {
-          "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
-          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
-        }
-      }
-    </script>
-
+    <title>ANECHOIC CHAMBER 57</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- ===== FUENTES ===== -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Doto&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fuggles&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Micro+5+Charted:wght@400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Combo&display=swap" rel="stylesheet">
+    
+    <!-- ===== STYLE ===== -->
     <link rel="stylesheet" href="style.css">
-  </head>
+    
+    <!-- ===== FAVICON ===== -->
+    <link rel="icon" type="image/svg+xml" href="https://raw.githubusercontent.com/arlynligeia/anechoicchamber57/refs/heads/main/assets/AC57%20WS.%20Favicon.svg">
+   
+</head>
+    
+    <body class="home">
+                
+        <!-- ===== MENÚ PC ===== -->
+        <header class="menu">
+            <!-- BOTONES -->
+            <nav class="menu-nav">
+                <ul>
+                    <li><a href="#home">HOME</a></li>
+                    <li><a href="#film">FILM</a></li>
+                    <li><a href="#collection">COLLECTION</a></li>                    
+                    <li><a href="#crowdfunding">CROWDFUNDING</a></li>
+            </nav>                     
+        </header>
+        <!-- ===== FIN MENÚ PC ===== -->
+                
+        <!-- ===== MENÚ MOBILE ===== -->
+        <header class="menu-mobile">
+            <!-- BOTÓN HAMBURGUESA -->
+            <button class="menu-mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <!-- OVERLAY -->
+             <nav class="menu-mobile-nav">
+                <ul>
+                    <li><a href="#home-mobile">HOME</a></li>
+                    <li><a href="#film-mobile">FILM</a></li> 
+                    <li><a href="#collection-mobile">COLLECTION</a></li>         
+                    <li><a href="#crowdfunding-mobile">CROWDFUNDING</a></li>
+                </ul>
+            </nav>
+        </header>
+        <!-- ===== FIN MENÚ MOBILE ===== -->
+      
+        <main>
 
-  <body>
-    <div id="stage"></div>
-    <div id="bar">
-      <label>Size <select id="size"></select></label>
-      <label id="dpiBox">Resolution <select id="dpi">
-        <option value="72">72 dpi</option><option value="100">100 dpi</option><option value="150" selected>150 dpi</option><option value="300">300 dpi</option>
-        </select>
-      </label>
-      <label>Zoom <input id="fov" type="range" min="35" max="110" value="70"></label>
-      <label>Exposición <input id="exposure" type="range" min="0.3" max="2" step="0.05" value="0.9"></label>
-      <label>Glow <input id="glowAmt" type="range" min="0" max="2" step="0.05" value="0.8"></label>
-      <button id="lights">Luces: ON</button>
-      <label><input type="checkbox" id="gNeon" checked> Neón</label>
-      <label><input type="checkbox" id="gGlow" checked> Brillos</label>
-      <label><input type="checkbox" id="gLamp" checked> Focos</label>
-      <label><input type="checkbox" id="gAmb" checked> Ambiente</label>
-      <button id="save">Save PNG</button>
-      <div id="info"></div>
-    </div>
+            <!-- ===== HOME PC ===== -->
+            <section class="main-section" id="home">
+                <!-- CONTENEDOR -->
+                <div class="home-container">
+                    <!-- INFORMACIÓN -->
+                    <div class="home-information">
+                        <p class="home-subtitle-1">Film & FW 27/28 Collection</p>
+                        <h1 class="home-title"><a href="#home">ANECHOIC<br>CHAMBER 57</a></h1>
+                        <p class="home-subtitle-2"><span class="home-word-1">2027</span> <span class="home-word-2">FILM & LOOKBOOK</span></p>
+                         <!-- BOTÓN -->
+                        <div class="home-button-1">
+                            <div class="home-button-2">
+                                <a class="home-button-text" href="#home-projectdetails">PROJECT DETAILS</a>
+                            </div>
+                        </div>
+                     </div>                        
+            </section>
+            <!-- ===== FIN HOME PC ===== -->
 
-    <script type="module" src="script.js"></script>
-  </body>
+            <!-- ===== HOME MOBILE ===== -->
+            <section class="main-section-mobile" id="home-mobile">
+                <!-- CONTENEDOR -->
+                <div class="home-container-mobile">
+                    <!-- INFORMACIÓN -->
+                    <div class="home-information-mobile">
+                        <p class="home-subtitle-1-mobile">Film & FW 27/28 Collection</p>
+                        <h1 class="home-title-mobile"><a href="#home">ANECHOIC<br>CHAMBER 57</a></h1>
+                        <p class="home-subtitle-2-mobile"><span class="home-word-1-mobile">2027</span> <span class="home-word-2-mobile">FILM & LOOKBOOK</span></p>
+                         <!-- BOTÓN -->
+                        <div class="home-button-1-mobile">
+                            <div class="home-button-2-mobile">
+                                <a class="home-button-text-mobile" href="#home-mobile-projectdetails">PROJECT DETAILS</a>
+                            </div>
+                        </div>
+                     </div>                        
+            </section>
+            <!-- ===== FIN HOME PC ===== -->
 
-</html>
+
+            <!-- ===== SOCIALMEDIA PC ===== -->
+            <section class="main-section" id="home-socialmedia">
+                <!-- CONTENEDOR -->
+                <div class="socialmedia-container">
+                    <!-- FILA DE ICONOS -->
+                    <div class="socialmedia-icons">
+                        <!-- TIKTOK -->
+                        <div class="socialmedia-icon">
+                            <a class="socialmedia-link" href="https://www.tiktok.com/@arlynligeia" target="_blank" rel="noopener noreferrer">
+                                <div class="socialmedia-folder"></div>
+                            </a>
+                            <span class="socialmedia-text">TIKTOK</span>
+                        </div>
+                        <!-- FACEBOOK -->
+                        <div class="socialmedia-icon">
+                            <a class="socialmedia-link" href="https://www.facebook.com/arlynligeiacp" target="_blank" rel="noopener noreferrer">
+                                <div class="socialmedia-folder"></div>
+                            </a>
+                            <span class="socialmedia-text">FACEBOOK</span>
+                        </div>
+                        <!-- INSTAGRAM -->
+                        <div class="socialmedia-icon">
+                            <a class="socialmedia-link" href="https://www.instagram.com/arlynligeia" target="_blank" rel="noopener noreferrer">
+                                <div class="socialmedia-folder"></div>
+                            </a>
+                            <span class="socialmedia-text">INSTAGRAM</span>
+                        </div>
+                        <!-- TREADS -->
+                        <div class="socialmedia-icon">
+                            <a class="socialmedia-link" href="https://www.threads.net/@arlynligeia" target="_blank" rel="noopener noreferrer">
+                                <div class="socialmedia-folder"></div>
+                            </a>
+                            <span class="socialmedia-text">TREADS</span>
+                        </div>
+                        <!-- X -->
+                        <div class="socialmedia-icon">
+                            <a class="socialmedia-link" href="https://www.x.com/arlynligeia" target="_blank" rel="noopener noreferrer">
+                                <div class="socialmedia-folder"></div>
+                            </a>
+                            <span class="socialmedia-text">X</span>
+                        </div>
+                        <!-- YOUTUBE -->
+                        <div class="socialmedia-icon">
+                            <a class="socialmedia-link" href="https://www.youtube.com/@arlynligeia" target="_blank" rel="noopener noreferrer">
+                                <div class="socialmedia-folder"></div>
+                            </a>
+                            <span class="socialmedia-text">YOUTUBE</span>
+                        </div>
+                        <!-- VIMEO -->
+                        <div class="socialmedia-icon">
+                            <a class="socialmedia-link" href="https://www.vimeo.com/arlynligeia" target="_blank" rel="noopener noreferrer">
+                                <div class="socialmedia-folder"></div>
+                            </a>
+                            <span class="socialmedia-text">VIMEO</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN SOCIALMEDIA PC ===== -->
+            
+            <!-- ===== SOCIALMEDIA MOBILE ===== -->
+            <section class="main-section-mobile" id="home-mobile-socialmedia">
+                <!-- CONTENEDOR -->
+                <div class="socialmedia-container-mobile">
+                    <!-- FILA DE ICONOS -->
+                    <div class="socialmedia-icons-mobile">
+                        <!-- TIKTOK -->
+                        <div class="socialmedia-icon-mobile">
+                            <a class="socialmedia-link-mobile" href="https://www.tiktok.com/@arlynligeia" target="_blank" rel="noopener noreferrer">
+                                <div class="socialmedia-folder-mobile"></div>
+                            </a>
+                            <span class="socialmedia-text-mobile">TIKTOK</span>
+                        </div>
+                        <!-- FACEBOOK -->
+                        <div class="socialmedia-icon-mobile">
+                            <a class="socialmedia-link-mobile" href="https://www.facebook.com/arlynligeiacp" target="_blank" rel="noopener noreferrer">
+                                <div class="socialmedia-folder-mobile"></div>
+                            </a>
+                            <span class="socialmedia-text-mobile">FACEBOOK</span>
+                        </div>
+                        <!-- INSTAGRAM -->
+                        <div class="socialmedia-icon-mobile">
+                            <a class="socialmedia-link-mobile" href="https://www.instagram.com/arlynligeia" target="_blank" rel="noopener noreferrer">
+                                <div class="socialmedia-folder-mobile"></div>
+                            </a>
+                            <span class="socialmedia-text-mobile">INSTAGRAM</span>
+                        </div>
+                        <!-- TREADS -->
+                        <div class="socialmedia-icon-mobile">
+                            <a class="socialmedia-link-mobile" href="https://www.threads.net/@arlynligeia" target="_blank" rel="noopener noreferrer">
+                                <div class="socialmedia-folder-mobile"></div>
+                            </a>
+                            <span class="socialmedia-text-mobile">TREADS</span>
+                        </div>
+                        <!-- X -->
+                        <div class="socialmedia-icon-mobile">
+                            <a class="socialmedia-link-mobile" href="https://www.x.com/arlynligeia" target="_blank" rel="noopener noreferrer">
+                                <div class="socialmedia-folder-mobile"></div>
+                            </a>
+                            <span class="socialmedia-text-mobile">X</span>
+                        </div>
+                        <!-- YOUTUBE -->
+                        <div class="socialmedia-icon-mobile">
+                            <a class="socialmedia-link-mobile" href="https://www.youtube.com/@arlynligeia" target="_blank" rel="noopener noreferrer">
+                                <div class="socialmedia-folder-mobile"></div>
+                            </a>
+                            <span class="socialmedia-text-mobile">YOUTUBE</span>
+                        </div>
+                        <!-- VIMEO -->
+                        <div class="socialmedia-icon-mobile">
+                            <a class="socialmedia-link-mobile" href="https://www.vimeo.com/arlynligeia" target="_blank" rel="noopener noreferrer">
+                                <div class="socialmedia-folder-mobile"></div>
+                            </a>
+                            <span class="socialmedia-text-mobile">VIMEO</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN SOCIALMEDIA MOBILE ===== -->
+
+            
+            <!-- ===== PROJECT DETAILS PC ===== -->
+            <section class="subsection" id="home-projectdetails">
+                <!-- CONTENEDOR -->
+                <div class="projectdetails-container-1">
+                    <div class="projectdetails-container-2">                        
+                        <!-- BARRA -->
+                        <div class="projectdetails-bar">
+                            <h1 class="projectdetails-title"><a href="#home-projectdetails">PROJECT DETAILS</a></h1>
+                            <!-- BOTÓN CERRAR -->
+                            <div class="projectdetails-button-1" id="projectdetails-button-close">
+                                <div class="projectdetails-button-2">
+                                    <span class="projectdetails-button-text">X</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- CONTENIDO -->
+                        <div class="projectdetails-container-3">
+                            <div class="projectdetails-container-4">
+                                <!-- COLUMNAS -->
+                                <div class="projectdetails-columns">
+                                    <!-- GRID -->
+                                    <div class="projectdetails-grid">
+                                        <!-- COLUMNA 1: IMAGEN -->
+                                        <div class="projectdetails-image">
+                                            <img src="assets/AC57 WEBSITE. 2026 - 04 Teaser Poster.png" alt="Anechoic Chamber 57 Teaser Poster">
+                                        </div>                                
+                                        <!-- COLUMNA 2: CONTENIDO -->
+                                        <div class="projectdetails-content">
+                                            <!-- COLUMNA 2: CONTENIDO - INFORMACIÓN -->
+                                            <div class="projectdetails-information">
+                                                <p class="projectdetails-text">ANECHOIC CHAMBER 57 is a project that fuses film and fashion as part of a single narrative built in parallel. While the film's story was being written, the collection was being designed, and while the collection was being designed, the story was being enriched.</p>
+                                                <p class="projectdetails-text">Likewise, the project explores a journey toward authenticity. Faced with a landscape dominated by minimalism and restraint, it proposes a work charged with color, shape, and character.</p>
+                                                <p class="projectdetails-text">The collection's debut will be presented in the form of a medium-length film and a lookbook.</p>
+                                            </div>
+                                            <!-- COLUMNAS 2 -->
+                                            <div class="projectdetails-columns-2">
+                                                <!-- GRID 2 -->
+                                                <div class="projectdetails-grid-2">
+                                                    <!-- COLUMNA 1: CONTENIDO - INFORMACIÓN -->
+                                                    <div class="projectdetails-colum-2-1">
+                                                        <p class="projectdetails-colum-2-subtitle">RELEASE</p>                                                        
+                                                        <p class="projectdetails-colum-2-text">Lookbook: February 9, 2027</p>
+                                                        <p class="projectdetails-colum-2-text">Film: 2027 (Date yet to be confirmed)</p>
+                                                    </div>
+                                                    <!-- COLUMNA 2: CONTENIDO - INFORMACIÓN -->
+                                                    <div class="projectdetails-colum-2-2">
+                                                        <p class="projectdetails-colum-2-subtitle">ARLYN LIGEIA´S ROLE</p>
+                                                        <p class="projectdetails-colum-2-text">Collection: Creative Director & Designer</p>
+                                                        <p class="projectdetails-colum-2-text">Film: Director, Producer & Lead Actrees</p>
+                                                    </div>                                                                                      
+                                                </div>                                
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>           
+               <!-- NOTIFICACIÓN -->
+                <div class="projectdetails-notification-1" id="projectdetails-notification">
+                    <div class="projectdetails-notification-2">                        
+                        <!-- BARRA -->
+                        <div class="projectdetails-notification-bar">
+                            <h2 class="projectdetails-notification-title">ERROR</h2>
+                        </div>                       
+                        <div class="projectdetails-notification-3">
+                            <div class="projectdetails-notification-4">
+                                <!-- INFORMACIÓN -->
+                                <div class="projectdetails-notification-information">
+                                    <p class="projectdetails-notification-text">Don't open that door if you're not ready for what you'll find.</p>
+                                </div>
+                                <!-- BOTÓN PERMANECER -->
+                                <div class="projectdetails-notification-button-1" id="projectdetails-button-stay">
+                                    <div class="projectdetails-notification-button-2">
+                                        <span class="projectdetails-notification-button-text">STAY</span>
+                                    </div>
+                                </div>                                
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN PROJECT DETAILS PC ===== -->     
+            
+            <!-- ===== PROJECT DETAILS MOBILE ===== -->
+            <section class="subsection-mobile" id="home-mobile-projectdetails">
+                <!-- CONTENEDOR -->
+                <div class="projectdetails-container-1-mobile">
+                    <div class="projectdetails-container-2-mobile">                        
+                        <!-- BARRA -->
+                        <div class="projectdetails-bar-mobile">
+                            <h1 class="projectdetails-title-mobile"><a href="#home-mobile-projectdetails">PROJECT DETAILS</a></h1>
+                            <!-- BOTÓN CERRAR -->
+                            <div class="projectdetails-button-1-mobile" id="projectdetails-button-close-mobile">
+                                <div class="projectdetails-button-2-mobile">
+                                    <span class="projectdetails-button-text-mobile">X</span>
+                                </div>
+                            </div>
+                        </div>                        
+                        <!-- CONTENIDO -->
+                        <div class="projectdetails-container-3-mobile">
+                            <div class="projectdetails-container-4-mobile">
+                                <!-- IMAGEN -->
+                                <div class="projectdetails-image-mobile">
+                                    <img src="assets/AC57 WEBSITE. 2026 - 04 Teaser Poster.png" alt="Anechoic Chamber 57 Teaser Poster">
+                                </div>                                   
+                                <!-- INFORMACIÓN -->
+                                <div class="projectdetails-information-mobile">
+                                    <p class="projectdetails-text-mobile">ANECHOIC CHAMBER 57 is a project that fuses film and fashion as part of a single narrative built in parallel. While the film's story was being written, the collection was being designed, and while the collection was being designed, the story was being enriched.</p>
+                                    <p class="projectdetails-text-mobile">Likewise, the project explores a journey toward authenticity. Faced with a landscape dominated by minimalism and restraint, it proposes a work charged with color, shape, and character.</p>
+                                    <p class="projectdetails-text-mobile">The collection's debut will be presented in the form of a medium-length film and a lookbook.</p>
+                                    <p class="projectdetails-subtitle-mobile">RELEASE</p>
+                                    <p class="projectdetails-text-mobile">Lookbook: February 9, 2027</p>
+                                    <p class="projectdetails-text-mobile">Film: 2027 (Date yet to be confirmed)</p>
+                                    <p class="projectdetails-subtitle-mobile">ARLYN LIGEIA´S ROLE</p>
+                                    <p class="projectdetails-text-mobile">Collection: Creative Director & Designer</p>
+                                    <p class="projectdetails-text-end-mobile">Film: Director, Producer &Lead Actrees</p>
+                                </div>
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+                <!-- NOTIFICACIÓN -->
+                <div class="projectdetails-notification-1-mobile" id="projectdetails-notification-mobile">
+                    <div class="projectdetails-notification-2-mobile">
+                        <!-- BARRA -->
+                        <div class="projectdetails-notification-bar-mobile">
+                            <h2 class="projectdetails-notification-title-mobile">ERROR</h2>
+                        </div>
+                        <!-- CONTENIDO -->
+                        <div class="projectdetails-notification-3-mobile">
+                            <div class="projectdetails-notification-4-mobile">
+                                <!-- INFORMACIÓN -->
+                                <div class="projectdetails-notification-information-mobile">
+                                    <p class="projectdetails-notification-text-mobile">Don't open that door if you're not ready for what you'll find.</p>
+                                </div>
+                                <!-- BOTÓN PERMANECER -->
+                                <div class="projectdetails-notification-button-1-mobile" id="projectdetails-button-stay-mobile">
+                                    <div class="projectdetails-notification-button-2-mobile">
+                                        <span class="projectdetails-notification-button-text-mobile">STAY</span>
+                                    </div>
+                                </div>                                
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN PROJECT DETAILS MOBILE ===== -->
+            
+
+            <!-- ===== FILM DETAILS ===== -->
+            <section class="main-section" id="film">
+                <!-- CONTENEDOR -->
+                <div class="film-container-1">
+                    <div class="film-container-2">
+                        <!-- BARRA -->
+                        <div class="film-bar">
+                            <h1 class="film-title"><a href="#film">FILM DETAILS</a></h1>
+                            <!-- BOTÓN CERRAR -->
+                            <div class="film-button-1" id="film-button-close">
+                                <div class="film-button-2">
+                                    <span class="film-button-text">X</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- CONTENIDO -->
+                        <div class="film-container-3">
+                            <div class="film-container-4">
+                                <!-- COLUMNAS -->
+                                <div class="film-columns">
+                                    <!-- GRID DE DOS -->
+                                    <div class="film-grid">
+                                        <!-- COLUMNA 1: ETIQUETAS -->
+                                        <div class="film-information">
+                                            <p class="film-text-1">Title</p>
+                                            <p class="film-text-1">Format</p>
+                                            <p class="film-text-1">Genre</p>
+                                            <p class="film-text-1">Language</p>
+                                            <p class="film-text-1">Director</p>
+                                            <p class="film-text-1">Producer</p>
+                                            <p class="film-text-1">Screenplay</p>
+                                            <p class="film-text-1">Original Story</p>
+                                            <p class="film-text-1">Rating</p>
+                                            <p class="film-text-1">Country</p>
+                                            <p class="film-text-1">Status</p>
+                                            <p class="film-text-1">Release</p>
+                                        </div>
+                                        <!-- COLUMNA 2: VALORES -->
+                                        <div class="film-information-2">
+                                            <p class="film-text-2">Anechoic Chamber 57</p>
+                                            <p class="film-text-2">Medium-Length Film</p>
+                                            <p class="film-text-2">Surrealism</p>
+                                            <p class="film-text-2">English</p>
+                                            <p class="film-text-2">Arlyn Ligeia</p>
+                                            <p class="film-text-2">Arlyn Ligeia</p>
+                                            <p class="film-text-2">Arlyn Ligeia</p>
+                                            <p class="film-text-2">Arlyn Ligeia</p>
+                                            <p class="film-text-2">16+</p>
+                                            <p class="film-text-2">Peru</p>
+                                            <p class="film-text-2">Pre-production</p>
+                                            <p class="film-text-2">2027 (Date to be confirmed)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- NOTIFICACIÓN -->
+                            <div class="film-notification-1" id="film-button-notification">
+                                <div class="film-notification-2">
+                                    <!-- BARRA -->
+                                    <div class="film-notification-bar">
+                                        <h2 class="film-notification-title">ERROR</h2>
+                                    </div>
+                                    <!-- CONTENIDO -->
+                                    <div class="film-notification-3">
+                                        <div class="film-notification-4">
+                                            <!-- INFORMACIÓN -->
+                                            <div class="film-notification-information">
+                                                <p class="film-notification-text">There are things silence cannot keep hidden.</p>
+                                            </div>
+                                            <!-- BOTÓN PERMANECER -->
+                                            <div class="film-notification-button-1" id="film-button-stay">
+                                                <div class="film-notification-button-2">
+                                                    <span class="film-notification-button-text">STAY</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN FILM DETAILS ===== -->
+
+            <!-- ===== FILM DETAILS ===== -->
+            <section class="main-section-mobile" id="film-mobile">
+                <!-- CONTENEDOR -->
+                <div class="film-container-1-mobile">
+                    <div class="film-container-2-mobile">
+                        <!-- BARRA -->
+                        <div class="film-bar-mobile">
+                            <h1 class="film-title-mobile"><a href="#film-mobile">FILM DETAILS</a></h1>
+                            <!-- BOTÓN CERRAR -->
+                            <div class="film-button-1-mobile" id="film-button-close-mobile">
+                                <div class="film-button-2-mobile">
+                                    <span class="film-button-text-mobile">X</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- CONTENIDO -->
+                        <div class="film-container-3-mobile">
+                            <div class="film-container-4-mobile">
+                                <!-- COLUMNAS -->
+                                <div class="film-columns-mobile">
+                                    <!-- GRID DE DOS -->
+                                    <div class="film-grid-mobile">
+                                        <!-- COLUMNA 1: ETIQUETAS -->
+                                        <div class="film-information-mobile">
+                                            <p class="film-text-1-mobile">Title</p>
+                                            <p class="film-text-1-mobile">Format</p>
+                                            <p class="film-text-1-mobile">Genre</p>
+                                            <p class="film-text-1-mobile">Language</p>
+                                            <p class="film-text-1-mobile">Director</p>
+                                            <p class="film-text-1-mobile">Producer</p>
+                                            <p class="film-text-1-mobile">Screenplay</p>
+                                            <p class="film-text-1-mobile">Original Story</p>
+                                            <p class="film-text-1-mobile">Rating</p>
+                                            <p class="film-text-1-mobile">Country</p>
+                                            <p class="film-text-1-mobile">Status</p>
+                                            <p class="film-text-1-mobile">Release</p>
+                                        </div>
+                                        <!-- COLUMNA 2: VALORES -->
+                                        <div class="film-information-2-mobile">
+                                            <p class="film-text-2-mobile">Anechoic Chamber 57</p>
+                                            <p class="film-text-2-mobile">Medium-Length Film</p>
+                                            <p class="film-text-2-mobile">Surrealism</p>
+                                            <p class="film-text-2-mobile">English</p>
+                                            <p class="film-text-2-mobile">Arlyn Ligeia</p>
+                                            <p class="film-text-2-mobile">Arlyn Ligeia</p>
+                                            <p class="film-text-2-mobile">Arlyn Ligeia</p>
+                                            <p class="film-text-2-mobile">Arlyn Ligeia</p>
+                                            <p class="film-text-2-mobile">16+</p>
+                                            <p class="film-text-2-mobile">Peru</p>
+                                            <p class="film-text-2-mobile">Pre-production</p>
+                                            <p class="film-text-2-mobile">2027 (Date to be confirmed)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- NOTIFICACIÓN -->
+                            <div class="film-notification-1-mobile" id="film-button-notification-mobile">
+                                <div class="film-notification-2-mobile">
+                                    <!-- BARRA -->
+                                    <div class="film-notification-bar-mobile">
+                                        <h2 class="film-notification-title-mobile">ERROR</h2>
+                                    </div>
+                                    <!-- CONTENIDO -->
+                                    <div class="film-notification-3-mobile">
+                                        <div class="film-notification-4-mobile">
+                                            <!-- INFORMACIÓN -->
+                                            <div class="film-notification-information-mobile">
+                                                <p class="film-notification-text-mobile">There are things silence cannot keep hidden.</p>
+                                            </div>
+                                            <!-- BOTÓN PERMANECER -->
+                                            <div class="film-notification-button-1-mobile" id="film-button-stay-mobile">
+                                                <div class="film-notification-button-2-mobile">
+                                                    <span class="film-notification-button-text-mobile">STAY</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN FILM DETAILS ===== -->
+
+            
+            <!-- ===== SYNOPSIS PC ===== -->
+            <section class="subsection" id="film-synopsis">
+                <!-- CONTENEDOR -->
+                <div class="synopsis-container-1">
+                    <div class="synopsis-container-2">                        
+                        <!-- BARRA -->
+                        <div class="synopsis-bar">
+                            <h1 class="synopsis-title"><a href="#film-synopsis">SYNOPSIS</a></h1>
+                            <!-- BOTÓN CERRAR -->
+                            <div class="synopsis-button-1" id="synopsis-button-close">
+                                <div class="synopsis-button-2">
+                                    <span class="synopsis-button-text">X</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- CONTENIDO -->
+                        <div class="synopsis-container-3">
+                            <div class="synopsis-container-4">
+                                <!-- INFORMACIÓN -->
+                                <div class="synopsis-information">
+                                    <p class="synopsis-text">Nova finds a key that leads her to an anechoic chamber. In total silence, without the noise of the world, she must face what she fears most.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>               
+                <!-- NOTIFICACIÓN -->
+                <div class="synopsis-notification-1" id="synopsis-notification">
+                    <div class="synopsis-notification-2">                        
+                        <!-- BARRA -->
+                        <div class="synopsis-notification-bar">
+                            <h2 class="synopsis-notification-title">ERROR</h2>
+                        </div>                       
+                        <div class="synopsis-notification-3">
+                            <div class="synopsis-notification-4">
+                                <!-- INFORMACIÓN -->
+                                <div class="synopsis-notification-information">
+                                    <p class="synopsis-notification-text">Some doors only open when you stop looking for the exit.</p>
+                                </div>
+                                <!-- BOTÓN PERMANECER -->
+                                <div class="synopsis-notification-button-1" id="synopsis-button-stay">
+                                    <div class="synopsis-notification-button-2">
+                                        <span class="synopsis-notification-button-text">STAY</span>
+                                    </div>
+                                </div>                                
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN SYNOPSIS PC ===== -->
+          
+            <!-- ===== SYNOPSIS MOBILE ===== -->
+            <section class="subsection-mobile" id="film-mobile-synopsis">
+                <!-- CONTENEDOR -->
+                <div class="synopsis-container-1-mobile">
+                    <div class="synopsis-container-2-mobile">                        
+                        <!-- BARRA -->
+                        <div class="synopsis-bar-mobile">
+                            <h1 class="synopsis-title-mobile"><a href="#film-mobile-synopsis">SYNOPSIS</a></h1>
+                            <!-- BOTÓN CERRAR -->
+                            <div class="synopsis-button-1-mobile" id="synopsis-button-close-mobile">
+                                <div class="synopsis-button-2-mobile">
+                                    <span class="synopsis-button-text-mobile">X</span>
+                                </div>
+                            </div>
+                        </div>                        
+                        <!-- CONTENIDO -->
+                        <div class="synopsis-container-3-mobile">
+                            <div class="synopsis-container-4-mobile">
+                                <!-- INFORMACIÓN -->
+                                <div class="synopsis-information-mobile">
+                                    <p class="synopsis-text-mobile">Nova finds a key that leads her to an anechoic chamber. In total silence, without the noise of the world, she must face what she fears most.</p>
+                                </div>
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+                <!-- NOTIFICACIÓN -->
+                <div class="synopsis-notification-1-mobile" id="synopsis-notification-mobile">
+                    <div class="synopsis-notification-2-mobile">
+                        <!-- BARRA -->
+                        <div class="synopsis-notification-bar-mobile">
+                            <h2 class="synopsis-notification-title-mobile">ERROR</h2>
+                        </div>
+                        <!-- CONTENIDO -->
+                        <div class="synopsis-notification-3-mobile">
+                            <div class="synopsis-notification-4-mobile">
+                                <!-- INFORMACIÓN -->
+                                <div class="synopsis-notification-information-mobile">
+                                    <p class="synopsis-notification-text-mobile">Some doors only open when you stop looking for the exit.</p>
+                                </div>
+                                <!-- BOTÓN PERMANECER -->
+                                <div class="synopsis-notification-button-1-mobile" id="synopsis-button-stay-mobile">
+                                    <div class="synopsis-notification-button-2-mobile">
+                                        <span class="synopsis-notification-button-text-mobile">STAY</span>
+                                    </div>
+                                </div>                                
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN SYNOPSIS MOBILE ===== -->
+
+            
+            <!-- ===== DISTRIBUTION PC ===== -->
+            <section class="subsection" id="film-distribution">
+                <!-- CONTENEDOR -->
+                <div class="distribution-container-1">
+                    <div class="distribution-container-2">                        
+                        <!-- BARRA -->
+                        <div class="distribution-bar">
+                            <h1 class="distribution-title"><a href="#film-distribution">DISTRIBUTION</a></h1>
+                            <!-- BOTÓN CERRAR -->
+                            <div class="distribution-button-1" id="distribution-button-close">
+                                <div class="distribution-button-2">
+                                    <span class="distribution-button-text">X</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- CONTENIDO -->
+                        <div class="distribution-container-3">
+                            <div class="distribution-container-4">
+                                <!-- INFORMACIÓN -->
+                                <div class="distribution-information">
+                                    <p class="distribution-text">ANECHOIC CHAMBER 57 will be released in a single, free-access digital version via a YouTube premiere on the @arlynligeia channel. This distribution strategy aims to maximize its reach and establish the project as a showcase of the creative talent behind the collection.</p>
+                                    <!-- BOTÓN CANAL -->
+                                    <div class="distribution-channel-button-1">
+                                        <div class="distribution-channel-button-2">
+                                            <a href="https://www.youtube.com/@arlynligeia" target="_blank" rel="noopener noreferrer" class="distribution-channel-button-text">GO TO CHANNEL</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>               
+                <!-- NOTIFICACIÓN -->
+                <div class="distribution-notification-1" id="distribution-notification">
+                    <div class="distribution-notification-2">                        
+                        <!-- BARRA -->
+                        <div class="distribution-notification-bar">
+                            <h2 class="distribution-notification-title">ERROR</h2>
+                        </div>                       
+                        <div class="distribution-notification-3">
+                            <div class="distribution-notification-4">
+                                <!-- INFORMACIÓN -->
+                                <div class="distribution-notification-information">
+                                    <p class="distribution-notification-text">Silence has something to tell you, too.</p>
+                                </div>
+                                <!-- BOTÓN PERMANECER -->
+                                <div class="distribution-notification-button-1" id="distribution-button-stay">
+                                    <div class="distribution-notification-button-2">
+                                        <span class="distribution-notification-button-text">STAY</span>
+                                    </div>
+                                </div>                                
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN DISTRIBUTION PC ===== -->
+          
+            <!-- ===== DISTRIBUTION MOBILE ===== -->
+            <section class="subsection-mobile" id="film-mobile-distribution">
+                <!-- CONTENEDOR -->
+                <div class="distribution-container-1-mobile">
+                    <div class="distribution-container-2-mobile">                        
+                        <!-- BARRA -->
+                        <div class="distribution-bar-mobile">
+                            <h1 class="distribution-title-mobile"><a href="#film-mobile-distribution">DISTRIBUTION</a></h1>
+                            <!-- BOTÓN CERRAR -->
+                            <div class="distribution-button-1-mobile" id="distribution-button-close-mobile">
+                                <div class="distribution-button-2-mobile">
+                                    <span class="distribution-button-text-mobile">X</span>
+                                </div>
+                            </div>
+                        </div>                        
+                        <!-- CONTENIDO -->
+                        <div class="distribution-container-3-mobile">
+                            <div class="distribution-container-4-mobile">
+                                <!-- INFORMACIÓN -->
+                                <div class="distribution-information-mobile">
+                                    <p class="distribution-text-mobile">ANECHOIC CHAMBER 57 will be released in a single, free-access digital version via a YouTube premiere on the @arlynligeia channel. This distribution strategy aims to maximize its reach and establish the project as a showcase of the creative talent behind the collection.</p>
+                                    <!-- BOTÓN CANAL -->
+                                    <div class="distribution-channel-button-1-mobile">
+                                        <div class="distribution-channel-button-2-mobile">
+                                            <a href="https://www.youtube.com/@arlynligeia" target="_blank" rel="noopener noreferrer" class="distribution-channel-button-text-mobile">GO TO CHANNEL</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+                <!-- NOTIFICACIÓN -->
+                <div class="distribution-notification-1-mobile" id="distribution-notification-mobile">
+                    <div class="distribution-notification-2-mobile">
+                        <!-- BARRA -->
+                        <div class="distribution-notification-bar-mobile">
+                            <h2 class="distribution-notification-title-mobile">ERROR</h2>
+                        </div>
+                        <!-- CONTENIDO -->
+                        <div class="distribution-notification-3-mobile">
+                            <div class="distribution-notification-4-mobile">
+                                <!-- INFORMACIÓN -->
+                                <div class="distribution-notification-information-mobile">
+                                    <p class="distribution-notification-text-mobile">Silence has something to tell you, too.</p>
+                                </div>
+                                <!-- BOTÓN PERMANECER -->
+                                <div class="distribution-notification-button-1-mobile" id="distribution-button-stay-mobile">
+                                    <div class="distribution-notification-button-2-mobile">
+                                        <span class="distribution-notification-button-text-mobile">STAY</span>
+                                    </div>
+                                </div>                                
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN DISTRIBUTION MOBILE ===== -->
+            
+
+            <!-- ===== COLLECTION DETAILS ===== -->
+            <section class="main-section" id="collection">
+                <!-- CONTENEDOR -->
+                <div class="collection-container-1">
+                    <div class="collection-container-2">
+                        <!-- BARRA -->
+                        <div class="collection-bar">
+                            <h1 class="collection-title"><a href="#collection">COLLECTION DETAILS</a></h1>
+                            <!-- BOTÓN CERRAR -->
+                            <div class="collection-button-1" id="collection-button-close">
+                                <div class="collection-button-2">
+                                    <span class="collection-button-text">X</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- CONTENIDO -->
+                        <div class="collection-container-3">
+                            <div class="collection-container-4">
+                                <!-- COLUMNAS -->
+                                <div class="collection-columns">
+                                    <!-- GRID DE DOS -->
+                                    <div class="collection-grid">
+                                        <!-- COLUMNA 1: ETIQUETAS -->
+                                        <div class="collection-information">
+                                            <p class="collection-text-1">Title</p>
+                                            <p class="collection-text-1">Creative Director</p>
+                                            <p class="collection-text-1">Designer</p>
+                                            <p class="collection-text-1">Pattern Maker</p>
+                                            <p class="collection-text-1">Season</p>
+                                            <p class="collection-text-1">Category</p>
+                                            <p class="collection-text-1">Format</p>
+                                            <p class="collection-text-1">Number of Outfits</p>
+                                            <p class="collection-text-1">Country</p>
+                                            <p class="collection-text-1">Release</p>
+                                        </div>
+                                        <!-- COLUMNA 2: VALORES -->
+                                        <div class="collection-information-2">
+                                            <p class="collection-text-2">Anechoic Chamber 57</p>
+                                            <p class="collection-text-2">Arlyn Ligeia</p>
+                                            <p class="collection-text-2">Arlyn Ligeia</p>
+                                            <p class="collection-text-2">MP</p>
+                                            <p class="collection-text-2">FW 27/28</p>
+                                            <p class="collection-text-2">Ready-to-Wear</p>
+                                            <p class="collection-text-2">Lookbook</p>
+                                            <p class="collection-text-2">10</p>
+                                            <p class="collection-text-2">Peru</p>
+                                            <p class="collection-text-2">February 9, 2027</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- NOTIFICACIÓN -->
+                            <div class="collection-notification-1" id="collection-notification">
+                                <div class="collection-notification-2">
+                                    <!-- BARRA -->
+                                    <div class="collection-notification-bar">
+                                        <h2 class="collection-notification-title">ERROR</h2>
+                                    </div>
+                                    <!-- CONTENIDO -->
+                                    <div class="collection-notification-3">
+                                        <div class="collection-notification-4">
+                                            <!-- INFORMACIÓN -->
+                                            <div class="collection-notification-information">
+                                                <p class="collection-notification-text">To get out, you must first get in.</p>
+                                            </div>
+                                            <!-- BOTÓN PERMANECER -->
+                                            <div class="collection-notification-button-1" id="collection-button-stay">
+                                                <div class="collection-notification-button-2">
+                                                    <span class="collection-notification-button-text">STAY</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN COLLECTION DETAILS ===== -->
+
+            <!-- ===== COLLECTION DETAILS MOBILE ===== -->
+            <section class="main-section-mobile" id="collection-mobile">
+                <!-- CONTENEDOR -->
+                <div class="collection-container-1-mobile">
+                    <div class="collection-container-2-mobile">
+                        <!-- BARRA -->
+                        <div class="collection-bar-mobile">
+                            <h1 class="collection-title-mobile"><a href="#collection-mobile">COLLECTION DETAILS</a></h1>
+                            <!-- BOTÓN CERRAR -->
+                            <div class="collection-button-1-mobile" id="collection-button-close-mobile">
+                                <div class="collection-button-2-mobile">
+                                    <span class="collection-button-text-mobile">X</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- CONTENIDO -->
+                        <div class="collection-container-3-mobile">
+                            <div class="collection-container-4-mobile">
+                                <!-- COLUMNAS -->
+                                <div class="collection-columns-mobile">
+                                    <!-- GRID DE DOS -->
+                                    <div class="collection-grid-mobile">
+                                        <!-- COLUMNA 1: ETIQUETAS -->
+                                        <div class="collection-information-mobile">
+                                            <p class="collection-text-1-mobile">Title</p>
+                                            <p class="collection-text-1-mobile">Creative Director</p>
+                                            <p class="collection-text-1-mobile">Designer</p>
+                                            <p class="collection-text-1-mobile">Pattern Maker</p>
+                                            <p class="collection-text-1-mobile">Season</p>
+                                            <p class="collection-text-1-mobile">Category</p>
+                                            <p class="collection-text-1-mobile">Format</p>
+                                            <p class="collection-text-1-mobile">Number of Outfits</p>
+                                            <p class="collection-text-1-mobile">Country</p>
+                                            <p class="collection-text-1-mobile">Release</p>
+                                        </div>
+                                        <!-- COLUMNA 2: VALORES -->
+                                        <div class="collection-information-2-mobile">
+                                            <p class="collection-text-2-mobile">Anechoic Chamber 57</p>
+                                            <p class="collection-text-2-mobile">Arlyn Ligeia</p>
+                                            <p class="collection-text-2-mobile">Arlyn Ligeia</p>
+                                            <p class="collection-text-2-mobile">MP</p>
+                                            <p class="collection-text-2-mobile">FW 27/28</p>
+                                            <p class="collection-text-2-mobile">Ready-to-Wear</p>
+                                            <p class="collection-text-2-mobile">Lookbook</p>
+                                            <p class="collection-text-2-mobile">10</p>
+                                            <p class="collection-text-2-mobile">Peru</p>
+                                            <p class="collection-text-2-mobile">February 9, 2027</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- NOTIFICACIÓN -->
+                            <div class="collection-notification-1-mobile" id="collection-notification-mobile">
+                                <div class="collection-notification-2-mobile">
+                                    <!-- BARRA -->
+                                    <div class="collection-notification-bar-mobile">
+                                        <h2 class="collection-notification-title-mobile">ERROR</h2>
+                                    </div>
+                                    <!-- CONTENIDO -->
+                                    <div class="collection-notification-3-mobile">
+                                        <div class="collection-notification-4-mobile">
+                                            <!-- INFORMACIÓN -->
+                                            <div class="collection-notification-information-mobile">
+                                                <p class="collection-notification-text-mobile">To get out, you must first get in.</p>
+                                            </div>
+                                            <!-- BOTÓN PERMANECER -->
+                                            <div class="collection-notification-button-1-mobile" id="collection-button-stay-mobile">
+                                                <div class="collection-notification-button-2-mobile">
+                                                    <span class="collection-notification-button-text-mobile">STAY</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN COLLECTION DETAILS MOBILE ===== -->
+            
+            
+            <!-- ===== TEXTURES PC ===== -->
+            <section class="subsection" id="collection-textures">
+                <!-- CONTENEDOR -->
+                <div class="textures-container-1">
+                    <div class="textures-container-2">                        
+                        <!-- BARRA -->
+                        <div class="textures-bar">
+                            <h1 class="textures-title"><a href="#collection-textures">TEXTURES</a></h1>
+                            <!-- BOTÓN CERRAR -->
+                            <div class="textures-button-1" id="textures-button-close">
+                                <div class="textures-button-2">
+                                    <span class="textures-button-text">X</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- CONTENIDO -->
+                        <div class="textures-container-3">
+                            <div class="textures-container-4">
+                                <!-- CARRUSEL -->
+                                <div class="textures-carousel">
+                                    <!-- IMÁGENES -->
+                                    <div class="textures-images">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 05 Texture.png" alt="Anechoic Chamber Texture 05" class="textures-image active" data-index="0">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 06 Texture.png" alt="Anechoic Chamber Texture 06" class="textures-image" data-index="1">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 07 Texture.png" alt="Anechoic Chamber Texture 07" class="textures-image" data-index="2">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 08 Texture.png" alt="Anechoic Chamber Texture 08" class="textures-image" data-index="3">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 09 Texture.png" alt="Anechoic Chamber Texture 09" class="textures-image" data-index="4">
+                                    </div>
+                                    <!-- TEXTO -->
+                                    <p class="textures-caption">ANECHOIC CHAMBER</p>
+                                    <!-- CONTROLES -->
+                                    <div class="textures-controls">
+                                        <!-- BOTÓN PREVIOUS -->
+                                        <div class="textures-nav-button-1" id="textures-button-prev">
+                                            <div class="textures-nav-button-2">
+                                                <span class="textures-nav-button-text">PREVIOUS</span>
+                                            </div>
+                                        </div>
+                                        <!-- CONTADOR -->
+                                        <span class="textures-counter" id="textures-counter">1 OF 5</span>
+                                        <!-- BOTÓN NEXT -->
+                                        <div class="textures-nav-button-1" id="textures-button-next">
+                                            <div class="textures-nav-button-2">
+                                                <span class="textures-nav-button-text">NEXT</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>               
+                <!-- NOTIFICACIÓN -->
+                <div class="textures-notification-1" id="textures-notification">
+                    <div class="textures-notification-2">                        
+                        <!-- BARRA -->
+                        <div class="textures-notification-bar">
+                            <h2 class="textures-notification-title">ERROR</h2>
+                        </div>                       
+                        <div class="textures-notification-3">
+                            <div class="textures-notification-4">
+                                <!-- INFORMACIÓN -->
+                                <div class="textures-notification-information">
+                                    <p class="textures-notification-text">Not all exits lead to the outside.</p>
+                                </div>
+                                <!-- BOTÓN PERMANECER -->
+                                <div class="textures-notification-button-1" id="textures-button-stay">
+                                    <div class="textures-notification-button-2">
+                                        <span class="textures-notification-button-text">STAY</span>
+                                    </div>
+                                </div>                                
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN TEXTURES PC ===== -->
+          
+            <!-- ===== TEXTURES MOBILE ===== -->
+            <section class="subsection-mobile" id="collection-mobile-textures">
+                <!-- CONTENEDOR -->
+                <div class="textures-container-1-mobile">
+                    <div class="textures-container-2-mobile">                        
+                        <!-- BARRA -->
+                        <div class="textures-bar-mobile">
+                            <h1 class="textures-title-mobile"><a href="#collection-mobile-textures">TEXTURES</a></h1>
+                            <!-- BOTÓN CERRAR -->
+                            <div class="textures-button-1-mobile" id="textures-button-close-mobile">
+                                <div class="textures-button-2-mobile">
+                                    <span class="textures-button-text-mobile">X</span>
+                                </div>
+                            </div>
+                        </div>                        
+                        <!-- CONTENIDO -->
+                        <div class="textures-container-3-mobile">
+                            <div class="textures-container-4-mobile">
+                                <!-- CARRUSEL -->
+                                <div class="textures-carousel-mobile">
+                                    <!-- IMÁGENES -->
+                                    <div class="textures-image-container-mobile">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 05 Texture.png" alt="Anechoic Chamber Texture 05" class="textures-image-mobile active" data-index="0">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 06 Texture.png" alt="Anechoic Chamber Texture 06" class="textures-image-mobile" data-index="1">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 07 Texture.png" alt="Anechoic Chamber Texture 07" class="textures-image-mobile" data-index="2">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 08 Texture.png" alt="Anechoic Chamber Texture 08" class="textures-image-mobile" data-index="3">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 09 Texture.png" alt="Anechoic Chamber Texture 09" class="textures-image-mobile" data-index="4">
+                                    </div>
+                                    <!-- TEXTO -->
+                                    <p class="textures-caption-mobile">ANECHOIC CHAMBER</p>
+                                    <!-- CONTROLES -->
+                                    <div class="textures-controls-mobile">
+                                        <!-- BOTÓN PREVIOUS -->
+                                        <div class="textures-nav-button-1-mobile" id="textures-button-prev-mobile">
+                                            <div class="textures-nav-button-2-mobile">
+                                                <span class="textures-nav-button-text-mobile">PREVIOUS</span>
+                                            </div>
+                                        </div>
+                                        <!-- CONTADOR -->
+                                        <span class="textures-counter-mobile" id="textures-counter-mobile">1 OF 5</span>
+                                        <!-- BOTÓN NEXT -->
+                                        <div class="textures-nav-button-1-mobile" id="textures-button-next-mobile">
+                                            <div class="textures-nav-button-2-mobile">
+                                                <span class="textures-nav-button-text-mobile">NEXT</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+                <!-- NOTIFICACIÓN -->
+                <div class="textures-notification-1-mobile" id="textures-notification-mobile">
+                    <div class="textures-notification-2-mobile">
+                        <!-- BARRA -->
+                        <div class="textures-notification-bar-mobile">
+                            <h2 class="textures-notification-title-mobile">ERROR</h2>
+                        </div>
+                        <!-- CONTENIDO -->
+                        <div class="textures-notification-3-mobile">
+                            <div class="textures-notification-4-mobile">
+                                <!-- INFORMACIÓN -->
+                                <div class="textures-notification-information-mobile">
+                                    <p class="textures-notification-text-mobile">Not all exits lead to the outside.</p>
+                                </div>
+                                <!-- BOTÓN PERMANECER -->
+                                <div class="textures-notification-button-1-mobile" id="textures-button-stay-mobile">
+                                    <div class="textures-notification-button-2-mobile">
+                                        <span class="textures-notification-button-text-mobile">STAY</span>
+                                    </div>
+                                </div>                                
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN TEXTURES MOBILE ===== -->
+            
+
+            <!-- ===== FABRICS PC ===== -->
+            <section class="subsection" id="collection-fabrics">
+                <!-- CONTENEDOR -->
+                <div class="fabrics-container-1">
+                    <div class="fabrics-container-2">                        
+                        <!-- BARRA -->
+                        <div class="fabrics-bar">
+                            <h1 class="fabrics-title"><a href="#collection-fabrics">FABRICS</a></h1>
+                            <!-- BOTÓN CERRAR -->
+                            <div class="fabrics-button-1" id="fabrics-button-close">
+                                <div class="fabrics-button-2">
+                                    <span class="fabrics-button-text">X</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- CONTENIDO -->
+                        <div class="fabrics-container-3">
+                            <div class="fabrics-container-4">
+                                <!-- CARRUSEL -->
+                                <div class="fabrics-carousel">
+                                    <!-- IMÁGENES -->
+                                    <div class="fabrics-images">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 10 Fabric.png" alt="Iridescent Lycra" class="fabrics-image active" data-index="0">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 11 Fabric.png" alt="Lilac Metallic Lycra" class="fabrics-image" data-index="1">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 13 Fabric.png" alt="Fuchsia Metallic Lycra" class="fabrics-image" data-index="2">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 14 Fabric.png" alt="Emerald Green Metallic Lycra" class="fabrics-image" data-index="3">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 15 Fabric.png" alt="Blue American Lycra" class="fabrics-image" data-index="4">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 16 Fabric.png" alt="Neon Fuchsia American Lycra" class="fabrics-image" data-index="5">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 17 Fabric.png" alt="Neon Green American Lycra" class="fabrics-image" data-index="6">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 20 Fabric.png" alt="Sequined Velvet" class="fabrics-image" data-index="7">
+                                    </div>
+                                    <!-- TEXTO -->
+                                    <p class="fabrics-caption" id="fabrics-caption">IRIDESCENT LYCRA</p>
+                                    <!-- CONTROLES -->
+                                    <div class="fabrics-controls">
+                                        <!-- BOTÓN PREVIOUS -->
+                                        <div class="fabrics-nav-button-1" id="fabrics-button-prev">
+                                            <div class="fabrics-nav-button-2">
+                                                <span class="fabrics-nav-button-text">PREVIOUS</span>
+                                            </div>
+                                        </div>
+                                        <!-- CONTADOR -->
+                                        <span class="fabrics-counter" id="fabrics-counter">1 OF 8</span>
+                                        <!-- BOTÓN NEXT -->
+                                        <div class="fabrics-nav-button-1" id="fabrics-button-next">
+                                            <div class="fabrics-nav-button-2">
+                                                <span class="fabrics-nav-button-text">NEXT</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>               
+                <!-- NOTIFICACIÓN -->
+                <div class="fabrics-notification-1" id="fabrics-notification">
+                    <div class="fabrics-notification-2">                        
+                        <!-- BARRA -->
+                        <div class="fabrics-notification-bar">
+                            <h2 class="fabrics-notification-title">ERROR</h2>
+                        </div>                       
+                        <div class="fabrics-notification-3">
+                            <div class="fabrics-notification-4">
+                                <!-- INFORMACIÓN -->
+                                <div class="fabrics-notification-information">
+                                    <p class="fabrics-notification-text">There are silences from which you never return the same person.</p>
+                                </div>
+                                <!-- BOTÓN PERMANECER -->
+                                <div class="fabrics-notification-button-1" id="fabrics-button-stay">
+                                    <div class="fabrics-notification-button-2">
+                                        <span class="fabrics-notification-button-text">STAY</span>
+                                    </div>
+                                </div>                                
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN FABRICS PC ===== -->
+          
+            <!-- ===== FABRICS MOBILE ===== -->
+            <section class="subsection-mobile" id="collection-mobile-fabrics">
+                <!-- CONTENEDOR -->
+                <div class="fabrics-container-1-mobile">
+                    <div class="fabrics-container-2-mobile">                        
+                        <!-- BARRA -->
+                        <div class="fabrics-bar-mobile">
+                            <h1 class="fabrics-title-mobile"><a href="#collection-mobile-fabrics">FABRICS</a></h1>
+                            <!-- BOTÓN CERRAR -->
+                            <div class="fabrics-button-1-mobile" id="fabrics-button-close-mobile">
+                                <div class="fabrics-button-2-mobile">
+                                    <span class="fabrics-button-text-mobile">X</span>
+                                </div>
+                            </div>
+                        </div>                        
+                        <!-- CONTENIDO -->
+                        <div class="fabrics-container-3-mobile">
+                            <div class="fabrics-container-4-mobile">
+                                <!-- CARRUSEL -->
+                                <div class="fabrics-carousel-mobile">
+                                    <!-- IMÁGENES -->
+                                    <div class="fabrics-image-container-mobile">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 10 Fabric.png" alt="Iridescent Lycra" class="fabrics-image-mobile active" data-index="0">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 11 Fabric.png" alt="Lilac Metallic Lycra" class="fabrics-image-mobile" data-index="1">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 13 Fabric.png" alt="Fuchsia Metallic Lycra" class="fabrics-image-mobile" data-index="2">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 14 Fabric.png" alt="Emerald Green Metallic Lycra" class="fabrics-image-mobile" data-index="3">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 15 Fabric.png" alt="Blue American Lycra" class="fabrics-image-mobile" data-index="4">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 16 Fabric.png" alt="Neon Fuchsia American Lycra" class="fabrics-image-mobile" data-index="5">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 17 Fabric.png" alt="Neon Green American Lycra" class="fabrics-image-mobile" data-index="6">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 20 Fabric.png" alt="Sequined Velvet" class="fabrics-image-mobile" data-index="7">
+                                    </div>
+                                    <!-- TEXTO -->
+                                    <p class="fabrics-caption-mobile" id="fabrics-caption-mobile">IRIDESCENT LYCRA</p>
+                                    <!-- CONTROLES -->
+                                    <div class="fabrics-controls-mobile">
+                                        <!-- BOTÓN PREVIOUS -->
+                                        <div class="fabrics-nav-button-1-mobile" id="fabrics-button-prev-mobile">
+                                            <div class="fabrics-nav-button-2-mobile">
+                                                <span class="fabrics-nav-button-text-mobile">PREVIOUS</span>
+                                            </div>
+                                        </div>
+                                        <!-- CONTADOR -->
+                                        <span class="fabrics-counter-mobile" id="fabrics-counter-mobile">1 OF 8</span>
+                                        <!-- BOTÓN NEXT -->
+                                        <div class="fabrics-nav-button-1-mobile" id="fabrics-button-next-mobile">
+                                            <div class="fabrics-nav-button-2-mobile">
+                                                <span class="fabrics-nav-button-text-mobile">NEXT</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+                <!-- NOTIFICACIÓN -->
+                <div class="fabrics-notification-1-mobile" id="fabrics-notification-mobile">
+                    <div class="fabrics-notification-2-mobile">
+                        <!-- BARRA -->
+                        <div class="fabrics-notification-bar-mobile">
+                            <h2 class="fabrics-notification-title-mobile">ERROR</h2>
+                        </div>
+                        <!-- CONTENIDO -->
+                        <div class="fabrics-notification-3-mobile">
+                            <div class="fabrics-notification-4-mobile">
+                                <!-- INFORMACIÓN -->
+                                <div class="fabrics-notification-information-mobile">
+                                    <p class="fabrics-notification-text-mobile">There are silences from which you never return the same person.</p>
+                                </div>
+                                <!-- BOTÓN PERMANECER -->
+                                <div class="fabrics-notification-button-1-mobile" id="fabrics-button-stay-mobile">
+                                    <div class="fabrics-notification-button-2-mobile">
+                                        <span class="fabrics-notification-button-text-mobile">STAY</span>
+                                    </div>
+                                </div>                                
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN FABRICS MOBILE ===== -->
+            
+
+            <!-- ===== PREVIEWS PC ===== -->
+            <section class="subsection" id="collection-previews">
+                <!-- CONTENEDOR -->
+                <div class="previews-container-1">
+                    <div class="previews-container-2">                        
+                        <!-- BARRA -->
+                        <div class="previews-bar">
+                            <h1 class="previews-title"><a href="#collection-previews">PREVIEWS</a></h1>
+                            <!-- BOTÓN CERRAR -->
+                            <div class="previews-button-1" id="previews-button-close">
+                                <div class="previews-button-2">
+                                    <span class="previews-button-text">X</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- CONTENIDO -->
+                        <div class="previews-container-3">
+                            <div class="previews-container-4">
+                                <!-- CARRUSEL -->
+                                <div class="previews-carousel">
+                                    <!-- IMÁGENES -->
+                                    <div class="previews-images">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 21 Img.png" alt="Previews 21" class="previews-image active" data-index="0">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 22 Img.png" alt="Previews 22" class="previews-image" data-index="1">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 23 Img.png" alt="Previews 23" class="previews-image" data-index="2">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 24 Img.png" alt="Previews 24" class="previews-image" data-index="3">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 25 Img.png" alt="Previews 25" class="previews-image" data-index="4">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 26 Img.png" alt="Previews 26" class="previews-image" data-index="5">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 27 Img.png" alt="Previews 27" class="previews-image" data-index="6">
+                                    </div>
+                                    <!-- TEXTO -->
+                                    <p class="previews-caption">PROCESS PHOTO</p>
+                                    <!-- CONTROLES -->
+                                    <div class="previews-controls">
+                                        <!-- BOTÓN PREVIOUS -->
+                                        <div class="previews-nav-button-1" id="previews-button-prev">
+                                            <div class="previews-nav-button-2">
+                                                <span class="previews-nav-button-text">PREVIOUS</span>
+                                            </div>
+                                        </div>
+                                        <!-- CONTADOR -->
+                                        <span class="previews-counter" id="previews-counter">1 OF 7</span>
+                                        <!-- BOTÓN NEXT -->
+                                        <div class="previews-nav-button-1" id="previews-button-next">
+                                            <div class="previews-nav-button-2">
+                                                <span class="previews-nav-button-text">NEXT</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>               
+                <!-- NOTIFICACIÓN -->
+                <div class="previews-notification-1" id="previews-notification">
+                    <div class="previews-notification-2">                        
+                        <!-- BARRA -->
+                        <div class="previews-notification-bar">
+                            <h2 class="previews-notification-title">ERROR</h2>
+                        </div>                       
+                        <div class="previews-notification-3">
+                            <div class="previews-notification-4">
+                                <!-- INFORMACIÓN -->
+                                <div class="previews-notification-information">
+                                    <p class="previews-notification-text">There are truths that wait in the darkness.</p>
+                                </div>
+                                <!-- BOTÓN PERMANECER -->
+                                <div class="previews-notification-button-1" id="previews-button-stay">
+                                    <div class="previews-notification-button-2">
+                                        <span class="previews-notification-button-text">STAY</span>
+                                    </div>
+                                </div>                                
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN PREVIEWS PC ===== -->
+          
+            <!-- ===== PREVIEWS MOBILE ===== -->
+            <section class="subsection-mobile" id="collection-mobile-previews">
+                <!-- CONTENEDOR -->
+                <div class="previews-container-1-mobile">
+                    <div class="previews-container-2-mobile">                        
+                        <!-- BARRA -->
+                        <div class="previews-bar-mobile">
+                            <h1 class="previews-title-mobile"><a href="#collection-mobile-previews">PREVIEWS</a></h1>
+                            <!-- BOTÓN CERRAR -->
+                            <div class="previews-button-1-mobile" id="previews-button-close-mobile">
+                                <div class="previews-button-2-mobile">
+                                    <span class="previews-button-text-mobile">X</span>
+                                </div>
+                            </div>
+                        </div>                        
+                        <!-- CONTENIDO -->
+                        <div class="previews-container-3-mobile">
+                            <div class="previews-container-4-mobile">
+                                <!-- CARRUSEL -->
+                                <div class="previews-carousel-mobile">
+                                    <!-- IMÁGENES -->
+                                    <div class="previews-image-container-mobile">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 21 Img.png" alt="Previews 21" class="previews-image-mobile active" data-index="0">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 22 Img.png" alt="Previews 22" class="previews-image-mobile" data-index="1">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 23 Img.png" alt="Previews 23" class="previews-image-mobile" data-index="2">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 24 Img.png" alt="Previews 24" class="previews-image-mobile" data-index="3">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 25 Img.png" alt="Previews 25" class="previews-image-mobile" data-index="4">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 26 Img.png" alt="Previews 26" class="previews-image-mobile" data-index="5">
+                                        <img src="assets/AC57 WEBSITE. 2026 - 27 Img.png" alt="Previews 27" class="previews-image-mobile" data-index="6">
+                                    </div>
+                                    <!-- TEXTO -->
+                                    <p class="previews-caption-mobile">PROCESS PHOTO</p>
+                                    <!-- CONTROLES -->
+                                    <div class="previews-controls-mobile">
+                                        <!-- BOTÓN PREVIOUS -->
+                                        <div class="previews-nav-button-1-mobile" id="previews-button-prev-mobile">
+                                            <div class="previews-nav-button-2-mobile">
+                                                <span class="previews-nav-button-text-mobile">PREVIOUS</span>
+                                            </div>
+                                        </div>
+                                        <!-- CONTADOR -->
+                                        <span class="previews-counter-mobile" id="previews-counter-mobile">1 OF 7</span>
+                                        <!-- BOTÓN NEXT -->
+                                        <div class="previews-nav-button-1-mobile" id="previews-button-next-mobile">
+                                            <div class="previews-nav-button-2-mobile">
+                                                <span class="previews-nav-button-text-mobile">NEXT</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+                <!-- NOTIFICACIÓN -->
+                <div class="previews-notification-1-mobile" id="previews-notification-mobile">
+                    <div class="previews-notification-2-mobile">
+                        <!-- BARRA -->
+                        <div class="previews-notification-bar-mobile">
+                            <h2 class="previews-notification-title-mobile">ERROR</h2>
+                        </div>
+                        <!-- CONTENIDO -->
+                        <div class="previews-notification-3-mobile">
+                            <div class="previews-notification-4-mobile">
+                                <!-- INFORMACIÓN -->
+                                <div class="previews-notification-information-mobile">
+                                    <p class="previews-notification-text-mobile">There are truths that wait in the darkness.</p>
+                                </div>
+                                <!-- BOTÓN PERMANECER -->
+                                <div class="previews-notification-button-1-mobile" id="previews-button-stay-mobile">
+                                    <div class="previews-notification-button-2-mobile">
+                                        <span class="previews-notification-button-text-mobile">STAY</span>
+                                    </div>
+                                </div>                                
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN PREVIEWS MOBILE ===== -->
+
+            
+          <!-- ===== CROWDFUNDING PC ===== -->
+            <section class="main-section" id="crowdfunding">
+                <!-- CONTENEDOR -->
+                <div class="crowdfunding-container-1">
+                    <div class="crowdfunding-container-2">                        
+                        <!-- BARRA -->
+                        <div class="crowdfunding-bar">
+                            <h1 class="crowdfunding-title"><a href="#mediumlengthfilm-crowdfunding">CROWDFUNDING</a></h1>
+                            <!-- BOTÓN CERRAR -->
+                            <div class="crowdfunding-button-1" id="crowdfunding-button-close">
+                                <div class="crowdfunding-button-2">
+                                    <span class="crowdfunding-button-text">X</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- CONTENIDO -->
+                        <div class="crowdfunding-container-3">
+                            <div class="crowdfunding-container-4">
+                                <!-- INFORMACIÓN -->
+                                <div class="crowdfunding-information">
+                                    <p class="crowdfunding-text">ANECHOIC CHAMBER 57 is an independent film and fashion project developed by Arlyn Ligeia, bringing together cinema, design and an original creative vision. Your contribution helps support the development, production and realization of this project, while making possible the creation of independent works in the fields of film and fashion. Be part of the project and support the development of independent creative work.</p>
+                                </div>
+                                <!-- FILA DE ICONOS -->
+                                <div class="crowdfunding-icons">
+                                    <!-- PATREON -->
+                                    <div class="crowdfunding-icon">
+                                        <a class="crowdfunding-link" href="https://www.patreon.com/arlynligeia" target="_blank" rel="noopener noreferrer">
+                                            <div class="crowdfunding-folder"></div>
+                                        </a>
+                                        <span class="crowdfunding-text-2">PATREON</span>
+                                    </div>
+                                    <!-- BUY ME A COFFEE -->
+                                    <div class="crowdfunding-icon">
+                                        <a class="crowdfunding-link" href="https://www.buymeacoffee.com/arlynligeia" target="_blank" rel="noopener noreferrer">
+                                            <div class="crowdfunding-folder"></div>
+                                        </a>
+                                        <span class="crowdfunding-text-2">BMC</span>
+                                    </div>
+                                    <!-- KO-FI -->
+                                    <div class="crowdfunding-icon">
+                                        <a class="crowdfunding-link" href="https://www.ko-fi.com/arlynligeia" target="_blank" rel="noopener noreferrer">
+                                            <div class="crowdfunding-folder"></div>
+                                        </a>
+                                        <span class="crowdfunding-text-2">KO-FI</span>
+                                    </div>
+                                    <!-- PAYPAL -->
+                                    <div class="crowdfunding-icon">
+                                        <a class="crowdfunding-link" href="https://www.paypal.com/paypalme/arlynligeia" target="_blank" rel="noopener noreferrer">
+                                            <div class="crowdfunding-folder"></div>
+                                        </a>
+                                        <span class="crowdfunding-text-2">PAYPAL</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>               
+                <!-- NOTIFICACIÓN -->
+                <div class="crowdfunding-notification-1" id="crowdfunding-notification">
+                    <div class="crowdfunding-notification-2">                        
+                        <!-- BARRA -->
+                        <div class="crowdfunding-notification-bar">
+                            <h2 class="crowdfunding-notification-title">ERROR</h2>
+                        </div>                       
+                        <div class="crowdfunding-notification-3">
+                            <div class="crowdfunding-notification-4">
+                                <!-- INFORMACIÓN -->
+                                <div class="crowdfunding-notification-information">
+                                    <p class="crowdfunding-notification-text">Don't be afraid of what you find.</p>
+                                </div>
+                                <!-- BOTÓN PERMANECER -->
+                                <div class="crowdfunding-notification-button-1" id="crowdfunding-button-stay">
+                                    <div class="crowdfunding-notification-button-2">
+                                        <span class="crowdfunding-notification-button-text">STAY</span>
+                                    </div>
+                                </div>                                
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN CROWDFUNDING PC ===== -->
+          
+            <!-- ===== CROWDFUNDING MOBILE ===== -->
+            <section class="main-section-mobile" id="crowdfunding-mobile">
+                <!-- CONTENEDOR -->
+                <div class="crowdfunding-container-1-mobile">
+                    <div class="crowdfunding-container-2-mobile">                        
+                        <!-- BARRA -->
+                        <div class="crowdfunding-bar-mobile">
+                            <h1 class="crowdfunding-title-mobile"><a href="#mediumlengthfilm-mobile-crowdfunding">CROWDFUNDING</a></h1>
+                            <!-- BOTÓN CERRAR -->
+                            <div class="crowdfunding-button-1-mobile" id="crowdfunding-button-close-mobile">
+                                <div class="crowdfunding-button-2-mobile">
+                                    <span class="crowdfunding-button-text-mobile">X</span>
+                                </div>
+                            </div>
+                        </div>                        
+                        <!-- CONTENIDO -->
+                        <div class="crowdfunding-container-3-mobile">
+                            <div class="crowdfunding-container-4-mobile">
+                                <!-- INFORMACIÓN -->
+                                <div class="crowdfunding-information-mobile">
+                                    <p class="crowdfunding-text-mobile">ANECHOIC CHAMBER 57 is an independent film and fashion project developed by Arlyn Ligeia, bringing together cinema, design and an original creative vision. Your contribution helps support the development, production and realization of this project, while making possible the creation of independent works in the fields of film and fashion. Be part of the project and support the development of independent creative work.</p>
+                                </div>
+                                <!-- FILA DE ICONOS -->
+                                <div class="crowdfunding-icons-mobile">
+                                    <!-- PATREON -->
+                                    <div class="crowdfunding-icon-mobile">
+                                        <a class="crowdfunding-link-mobile" href="https://www.patreon.com/arlynligeia" target="_blank" rel="noopener noreferrer">
+                                            <div class="crowdfunding-folder-mobile"></div>
+                                        </a>
+                                        <span class="crowdfunding-text-2-mobile">PATREON</span>
+                                    </div>
+                                    <!-- BUY ME A COFFEE -->
+                                    <div class="crowdfunding-icon-mobile">
+                                        <a class="crowdfunding-link-mobile" href="https://www.buymeacoffee.com/arlynligeia" target="_blank" rel="noopener noreferrer">
+                                            <div class="crowdfunding-folder-mobile"></div>
+                                        </a>
+                                        <span class="crowdfunding-text-2-mobile">BMC</span>
+                                    </div>
+                                    <!-- KO-FI -->
+                                    <div class="crowdfunding-icon-mobile">
+                                        <a class="crowdfunding-link-mobile" href="https://www.ko-fi.com/arlynligeia" target="_blank" rel="noopener noreferrer">
+                                            <div class="crowdfunding-folder-mobile"></div>
+                                        </a>
+                                        <span class="crowdfunding-text-2-mobile">KO-FI</span>
+                                    </div>
+                                    <!-- PAYPAL -->
+                                    <div class="crowdfunding-icon-mobile">
+                                        <a class="crowdfunding-link-mobile" href="https://www.paypal.com/paypalme/arlynligeia" target="_blank" rel="noopener noreferrer">
+                                            <div class="crowdfunding-folder-mobile"></div>
+                                        </a>
+                                        <span class="crowdfunding-text-2-mobile">PAYPAL</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+                <!-- NOTIFICACIÓN -->
+                <div class="crowdfunding-notification-1-mobile" id="crowdfunding-notification-mobile">
+                    <div class="crowdfunding-notification-2-mobile">
+                        <!-- BARRA -->
+                        <div class="crowdfunding-notification-bar-mobile">
+                            <h2 class="crowdfunding-notification-title-mobile">ERROR</h2>
+                        </div>
+                        <!-- CONTENIDO -->
+                        <div class="crowdfunding-notification-3-mobile">
+                            <div class="crowdfunding-notification-4-mobile">
+                                <!-- INFORMACIÓN -->
+                                <div class="crowdfunding-notification-information-mobile">
+                                    <p class="crowdfunding-notification-text-mobile">Don't be afraid of what you find.</p>
+                                </div>
+                                <!-- BOTÓN PERMANECER -->
+                                <div class="crowdfunding-notification-button-1-mobile" id="crowdfunding-button-stay-mobile">
+                                    <div class="crowdfunding-notification-button-2-mobile">
+                                        <span class="crowdfunding-notification-button-text-mobile">STAY</span>
+                                    </div>
+                                </div>                                
+                            </div>
+                        </div>                        
+                    </div>
+                </div>
+            </section>
+            <!-- ===== FIN CROWDFUNDING MOBILE ===== -->
+            
+        </main>
+
+        <!-- ===== FOOTER PC ===== -->
+        <footer class="footer">
+            <!-- ===== LOGO Y COPYRIGHT ===== -->
+            <div class="footer-brand">
+                <div class="footer-brand-logo-film">
+                    <img src="https://raw.githubusercontent.com/arlynligeia/anechoicchamber57/refs/heads/main/assets/AC57%20WS.%20Logo%20Film.svg" alt="Anechoic Chamber 57 Logo">
+                </div>
+                <div class="footer-brand-logo-al">
+                    <img src="https://raw.githubusercontent.com/arlynligeia/anechoicchamber57/refs/heads/main/assets/AC57%20WS.%20Logo%20AL.svg" alt="Arlyn Ligeia Logo">
+                </div>    
+                <div class="footer-brand-allrightreserved">© 2026 Arlyn Ligeia™ - Anechoic Chamber 57.All rights reserved.</div>
+            </div>            
+            <!-- ===== LINKS ===== -->
+            <div class="footer-link">
+                <div class="footer-link-copyright">
+                    <a href="#copyright">Copyright</a>
+                </div>
+            </div>
+            <!-- ===== REDES SOCIALES ===== -->
+            <div class="footer-socialmedia">
+                <!-- TIKTOK -->
+                <div class="footer-socialmedia-icon">
+                    <a class="footer-socialmedia-link" href="https://www.tiktok.com/@arlynligeia" target="_blank" rel="noopener noreferrer">
+                        <div class="footer-socialmedia-folder"></div>
+                    </a>
+                    <span class="footer-socialmedia-text">TikTok</span>
+                </div>
+                <!-- FACEBOOK -->
+                <div class="footer-socialmedia-icon">
+                    <a class="footer-socialmedia-link" href="https://www.facebook.com/arlynligeiacp" target="_blank" rel="noopener noreferrer">
+                        <div class="footer-socialmedia-folder"></div>
+                    </a>
+                    <span class="footer-socialmedia-text">Facebook</span>
+                </div>
+                <!-- INSTAGRAM -->
+                <div class="footer-socialmedia-icon">
+                    <a class="footer-socialmedia-link" href="https://www.instagram.com/arlynligeia" target="_blank" rel="noopener noreferrer">
+                        <div class="footer-socialmedia-folder"></div>
+                    </a>
+                    <span class="footer-socialmedia-text">Instagram</span>
+                </div>
+                <!-- THREADS -->
+                <div class="footer-socialmedia-icon">
+                    <a class="footer-socialmedia-link" href="https://www.threads.net/@arlynligeia" target="_blank" rel="noopener noreferrer">
+                        <div class="footer-socialmedia-folder"></div>
+                    </a>
+                    <span class="footer-socialmedia-text">Threads</span>
+                </div>
+                <!-- X -->
+                <div class="footer-socialmedia-icon">
+                    <a class="footer-socialmedia-link" href="https://www.x.com/arlynligeia" target="_blank" rel="noopener noreferrer">
+                        <div class="footer-socialmedia-folder"></div>
+                    </a>
+                    <span class="footer-socialmedia-text">X</span>
+                </div>
+                <!-- YOUTUBE -->
+                <div class="footer-socialmedia-icon">
+                    <a class="footer-socialmedia-link" href="https://www.youtube.com/@arlynligeia" target="_blank" rel="noopener noreferrer">
+                        <div class="footer-socialmedia-folder"></div>
+                    </a>
+                    <span class="footer-socialmedia-text">YouTube</span>
+                </div>
+            </div>
+            <!-- ===== BOTÓN SCROLL TOP ===== -->
+            <div class="footer-button">
+                <button class="footer-button-scrolltop" type="button">Λ</button>
+            </div>
+        </footer>
+        <!-- ===== FIN FOOTER PC ===== -->
+
+
+
+
+
+
+
+
+        
+        
+        <!-- ===== FOOTER MOBILE ===== -->
+        <footer class="footer-mobile">
+            <!-- ===== LOGO Y COPYRIGHT ===== -->
+            <div class="footer-brand-mobile">
+                <div class="footer-brand-logo-mobile">
+                    <img src="https://raw.githubusercontent.com/arlynligeia/arlynligeia.github.io/refs/heads/main/assets/AL%20SITIO%20WEB%20.%2001%20Imagotype.svg"
+                         alt="Ligeia Logo">
+                </div>
+                <div class="footer-brand-allrightreserved-mobile">© 2026 Arlyn Ligeia™ - Anechoic Chamber 57.<br>All rights reserved.</div>
+            </div>
+            <!-- ===== LINKS ===== -->
+            <div class="footer-link-mobile">
+                <div class="footer-link-copyright-mobile">
+                    <a href="#copyright-mobile">Copyright</a>
+                </div>           
+            </div>
+            <!-- ===== REDES SOCIALES ===== -->
+            <div class="footer-socialmedia-mobile">
+                <!-- TIKTOK -->
+                <div class="footer-socialmedia-icon-mobile">
+                    <a class="footer-socialmedia-link-mobile" href="https://www.tiktok.com/@arlynligeia" target="_blank" rel="noopener noreferrer">
+                        <div class="footer-socialmedia-folder-mobile"></div>
+                    </a>
+                    <span class="footer-socialmedia-text-mobile">TikTok</span>
+                </div>
+                <!-- FACEBOOK -->
+                <div class="footer-socialmedia-icon-mobile">
+                    <a class="footer-socialmedia-link-mobile" href="https://www.facebook.com/arlynligeiacp" target="_blank" rel="noopener noreferrer">
+                        <div class="footer-socialmedia-folder-mobile"></div>
+                    </a>
+                    <span class="footer-socialmedia-text-mobile">Facebook</span>
+                </div>
+                <!-- INSTAGRAM -->
+                <div class="footer-socialmedia-icon-mobile">
+                    <a class="footer-socialmedia-link-mobile" href="https://www.instagram.com/arlynligeia" target="_blank" rel="noopener noreferrer">
+                        <div class="footer-socialmedia-folder-mobile"></div>
+                    </a>
+                    <span class="footer-socialmedia-text-mobile">Instagram</span>
+                </div>
+                <!-- THREADS -->
+                <div class="footer-socialmedia-icon-mobile">
+                    <a class="footer-socialmedia-link-mobile" href="https://www.threads.net/@arlynligeia" target="_blank" rel="noopener noreferrer">
+                        <div class="footer-socialmedia-folder-mobile"></div>
+                    </a>
+                    <span class="footer-socialmedia-text-mobile">Threads</span>
+                </div>
+                <!-- X -->
+                <div class="footer-socialmedia-icon-mobile">
+                    <a class="footer-socialmedia-link-mobile" href="https://www.x.com/arlynligeia" target="_blank" rel="noopener noreferrer">
+                        <div class="footer-socialmedia-folder-mobile"></div>
+                    </a>
+                    <span class="footer-socialmedia-text-mobile">X</span>
+                </div>
+                <!-- YOUTUBE -->
+                <div class="footer-socialmedia-icon-mobile">
+                    <a class="footer-socialmedia-link-mobile" href="https://www.youtube.com/@arlynligeia" target="_blank" rel="noopener noreferrer">
+                        <div class="footer-socialmedia-folder-mobile"></div>
+                    </a>
+                    <span class="footer-socialmedia-text-mobile">YouTube</span>
+                </div>
+            </div>
+            <!-- ===== BOTÓN SCROLL TOP ===== -->
+            <div class="footer-button-mobile">
+                <button class="footer-button-scrolltop-mobile" type="button">Λ</button>
+            </div>
+        </footer>
+        <!-- ===== FIN FOOTER ===== -->
+        
+        <!-- ===== SCRIPT ===== -->
+        <script src="script.js"></script>
+
+    </body>
+
+</html>   
