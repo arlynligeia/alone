@@ -299,7 +299,7 @@ body {
 .home-subtitle-1 {
     display: block;
     font-family: 'Share Tech Mono', monospace;
-    font-size: 1.5rem;
+    font-size: 4rem;
     color: white !important;
     text-decoration: none;
     text-transform: uppercase;
@@ -407,6 +407,13 @@ body {
 ====================================== */
 .home-container { display: block; }
 .home-container-mobile { display: none; }
+
+
+
+
+
+
+
 /* ======================================
    HOME - MOBILE
 ====================================== */
@@ -541,6 +548,25 @@ body {
     .home-container { display: none; }
     .home-container-mobile { display: block; }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 /* ======================================
