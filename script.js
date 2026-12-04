@@ -266,9 +266,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
-
-
-
 /* ======================================
    SCRIPT: NOTIFICACIÓN PROJECTDETAILS - PC
 ====================================== */
@@ -308,33 +305,41 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
-/* ======================================
-   SCRIPT: NOTIFICACIÓN FILM - PC
+//* ======================================
+   SCRIPT: NOTIFICACIÓN DETAILS - PC
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
-    const closeBtn        = document.getElementById('film-button-close');
-    const notification    = document.getElementById('film-button-notification');
-    const notificationBtn = document.getElementById('film-button-stay');
+    const closeBtn        = document.getElementById('details-button-close');
+    const notification    = document.getElementById('details-button-notification');
+    const notificationBtn = document.getElementById('details-button-stay');
+
     if (closeBtn && notification && notificationBtn) {
+        // Al hacer clic en la X → mostrar notificación
         closeBtn.addEventListener('click', () => {
             notification.classList.add('show');
         });
+
+        // Al hacer clic en STAY → ocultar notificación
         notificationBtn.addEventListener('click', () => {
             notification.classList.remove('show');
         });
     }
 });
 /* ======================================
-   SCRIPT: NOTIFICACIÓN FILM - MOBILE
+   SCRIPT: NOTIFICACIÓN DETAILS - MOBILE
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
-    const closeBtnMobile        = document.getElementById('film-button-close-mobile');
-    const notificationMobile    = document.getElementById('film-button-notification-mobile');
-    const notificationBtnMobile = document.getElementById('film-button-stay-mobile');
+    const closeBtnMobile        = document.getElementById('details-button-close-mobile');
+    const notificationMobile    = document.getElementById('details-button-notification-mobile');
+    const notificationBtnMobile = document.getElementById('details-button-stay-mobile');
+
     if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
+        // Al hacer clic en la X → mostrar notificación
         closeBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.add('show');
         });
+
+        // Al hacer clic en STAY → ocultar notificación
         notificationBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.remove('show');
         });
@@ -350,10 +355,14 @@ document.addEventListener('DOMContentLoaded', function () {
     const closeBtn        = document.getElementById('synopsis-button-close');
     const notification    = document.getElementById('synopsis-notification');
     const notificationBtn = document.getElementById('synopsis-button-stay');
+
     if (closeBtn && notification && notificationBtn) {
+        // Al hacer clic en la X → mostrar notificación
         closeBtn.addEventListener('click', () => {
             notification.classList.add('show');
         });
+
+        // Al hacer clic en STAY → ocultar notificación
         notificationBtn.addEventListener('click', () => {
             notification.classList.remove('show');
         });
@@ -366,10 +375,14 @@ document.addEventListener('DOMContentLoaded', function () {
     const closeBtnMobile        = document.getElementById('synopsis-button-close-mobile');
     const notificationMobile    = document.getElementById('synopsis-notification-mobile');
     const notificationBtnMobile = document.getElementById('synopsis-button-stay-mobile');
+
     if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
+        // Al hacer clic en la X → mostrar notificación
         closeBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.add('show');
         });
+
+        // Al hacer clic en STAY → ocultar notificación
         notificationBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.remove('show');
         });
@@ -385,10 +398,14 @@ document.addEventListener('DOMContentLoaded', function () {
     const closeBtn        = document.getElementById('distribution-button-close');
     const notification    = document.getElementById('distribution-notification');
     const notificationBtn = document.getElementById('distribution-button-stay');
+
     if (closeBtn && notification && notificationBtn) {
+        // Al hacer clic en la X → mostrar notificación
         closeBtn.addEventListener('click', () => {
             notification.classList.add('show');
         });
+
+        // Al hacer clic en STAY → ocultar notificación
         notificationBtn.addEventListener('click', () => {
             notification.classList.remove('show');
         });
@@ -401,10 +418,14 @@ document.addEventListener('DOMContentLoaded', function () {
     const closeBtnMobile        = document.getElementById('distribution-button-close-mobile');
     const notificationMobile    = document.getElementById('distribution-notification-mobile');
     const notificationBtnMobile = document.getElementById('distribution-button-stay-mobile');
+
     if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
+        // Al hacer clic en la X → mostrar notificación
         closeBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.add('show');
         });
+
+        // Al hacer clic en STAY → ocultar notificación
         notificationBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.remove('show');
         });
@@ -413,57 +434,41 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* ======================================
-   SCRIPT: NOTIFICACIÓN COLLECTION - PC
+   SCRIPT: NOTIFICACIÓN FINANCING - PC
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
-    const closeBtn        = document.getElementById('collection-button-close');
-    const notification    = document.getElementById('collection-notification');
-    const notificationBtn = document.getElementById('collection-button-stay');
+    const closeBtn        = document.getElementById('financing-button-close');
+    const notification    = document.getElementById('financing-notification');
+    const notificationBtn = document.getElementById('financing-button-stay');
+
     if (closeBtn && notification && notificationBtn) {
+        // Al hacer clic en la X → mostrar notificación
         closeBtn.addEventListener('click', () => {
             notification.classList.add('show');
         });
+
+        // Al hacer clic en STAY → ocultar notificación
         notificationBtn.addEventListener('click', () => {
             notification.classList.remove('show');
         });
     }
 });
 /* ======================================
-   SCRIPT: NOTIFICACIÓN COLLECTION - MOBILE
+   SCRIPT: NOTIFICACIÓN FINANCING - MOBILE
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
-    const closeBtnMobile        = document.getElementById('collection-button-close-mobile');
-    const notificationMobile    = document.getElementById('collection-notification-mobile');
-    const notificationBtnMobile = document.getElementById('collection-button-stay-mobile');
+    const closeBtnMobile        = document.getElementById('financing-button-close-mobile');
+    const notificationMobile    = document.getElementById('financing-notification-mobile');
+    const notificationBtnMobile = document.getElementById('financing-button-stay-mobile');
+
     if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
+        // Al hacer clic en la X → mostrar notificación
         closeBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.add('show');
         });
+
+        // Al hacer clic en STAY → ocultar notificación
         notificationBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.remove('show');
         });
@@ -473,304 +478,43 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 /* ======================================
-   SCRIPT: TEXTURES - PC
+   SCRIPT: NOTIFICACIÓN SPONSORSHIPPACKAGES - PC
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
-    const closeBtn        = document.getElementById('textures-button-close');
-    const notification    = document.getElementById('textures-notification');
-    const notificationBtn = document.getElementById('textures-button-stay');
+    const closeBtn        = document.getElementById('sponsorshippackages-button-close');
+    const notification    = document.getElementById('sponsorshippackages-notification');
+    const notificationBtn = document.getElementById('sponsorshippackages-button-stay');
+
     if (closeBtn && notification && notificationBtn) {
         // Al hacer clic en la X → mostrar notificación
         closeBtn.addEventListener('click', () => {
             notification.classList.add('show');
         });
+
         // Al hacer clic en STAY → ocultar notificación
         notificationBtn.addEventListener('click', () => {
             notification.classList.remove('show');
         });
     }
-    // Carrusel PC
-    const images  = document.querySelectorAll('#collection-textures .textures-image');
-    const prevBtn = document.getElementById('textures-button-prev');
-    const nextBtn = document.getElementById('textures-button-next');
-    const counter = document.getElementById('textures-counter');
-    let currentIndex = 0;
-    function updateCarousel(index) {
-        if (!images.length) return;
-        currentIndex = (index + images.length) % images.length;
-        images.forEach((img, i) => {
-            img.classList.toggle('active', i === currentIndex);
-        });
-
-        if (counter) {
-            counter.textContent = `${currentIndex + 1} OF ${images.length}`;
-        }
-    }
-    if (prevBtn && nextBtn && images.length > 0) {
-        prevBtn.addEventListener('click', () => {
-            updateCarousel(currentIndex - 1);
-        });
-        nextBtn.addEventListener('click', () => {
-            updateCarousel(currentIndex + 1);
-        });
-        updateCarousel(0);
-    }
 });
 /* ======================================
-   SCRIPT: TEXTURES - MOBILE
+   SCRIPT: NOTIFICACIÓN SPONSORSHIPPACKAGES - MOBILE
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
-    const closeBtnMobile        = document.getElementById('textures-button-close-mobile');
-    const notificationMobile    = document.getElementById('textures-notification-mobile');
-    const notificationBtnMobile = document.getElementById('textures-button-stay-mobile');
+    const closeBtnMobile        = document.getElementById('sponsorshippackages-button-close-mobile');
+    const notificationMobile    = document.getElementById('sponsorshippackages-notification-mobile');
+    const notificationBtnMobile = document.getElementById('sponsorshippackages-button-stay-mobile');
+
     if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
         // Al hacer clic en la X → mostrar notificación
         closeBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.add('show');
         });
+
         // Al hacer clic en STAY → ocultar notificación
         notificationBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.remove('show');
         });
-    }
-    // Carrusel Mobile
-    const imagesMobile  = document.querySelectorAll('#collection-mobile-textures .textures-image-mobile');
-    const prevBtnMobile = document.getElementById('textures-button-prev-mobile');
-    const nextBtnMobile = document.getElementById('textures-button-next-mobile');
-    const counterMobile = document.getElementById('textures-counter-mobile');
-    let currentIndexMobile = 0;
-    function updateCarouselMobile(index) {
-        if (!imagesMobile.length) return;
-        currentIndexMobile = (index + imagesMobile.length) % imagesMobile.length;
-        imagesMobile.forEach((img, i) => {
-            img.classList.toggle('active', i === currentIndexMobile);
-        });
-
-        if (counterMobile) {
-            counterMobile.textContent = `${currentIndexMobile + 1} OF ${imagesMobile.length}`;
-        }
-    }
-    if (prevBtnMobile && nextBtnMobile && imagesMobile.length > 0) {
-        prevBtnMobile.addEventListener('click', () => {
-            updateCarouselMobile(currentIndexMobile - 1);
-        });
-        nextBtnMobile.addEventListener('click', () => {
-            updateCarouselMobile(currentIndexMobile + 1);
-        });
-        updateCarouselMobile(0);
-    }
-});
-
-
-
-/* ======================================
-   SCRIPT: FABRICS - PC
-====================================== */
-document.addEventListener('DOMContentLoaded', function () {
-    const closeBtn        = document.getElementById('fabrics-button-close');
-    const notification    = document.getElementById('fabrics-notification');
-    const notificationBtn = document.getElementById('fabrics-button-stay');
-    if (closeBtn && notification && notificationBtn) {
-        // Al hacer clic en la X → mostrar notificación
-        closeBtn.addEventListener('click', () => {
-            notification.classList.add('show');
-        });
-        // Al hacer clic en STAY → ocultar notificación
-        notificationBtn.addEventListener('click', () => {
-            notification.classList.remove('show');
-        });
-    }
-    // Carrusel PC
-    const images  = document.querySelectorAll('#collection-fabrics .fabrics-image');
-    const prevBtn = document.getElementById('fabrics-button-prev');
-    const nextBtn = document.getElementById('fabrics-button-next');
-    const counter = document.getElementById('fabrics-counter');
-    const caption = document.getElementById('fabrics-caption');
-    const fabricNames = [
-        'IRIDESCENT LYCRA',
-        'LILAC METALLIC LYCRA',
-        'FUCHSIA METALLIC LYCRA',
-        'EMERALD GREEN METALLIC LYCRA',
-        'BLUE AMERICAN LYCRA',
-        'NEON FUCHSIA AMERICAN LYCRA',
-        'NEON GREEN AMERICAN LYCRA',
-        'SEQUINED VELVET'
-    ];
-    let currentIndex = 0;
-    function updateCarousel(index) {
-        if (!images.length) return;
-        currentIndex = (index + images.length) % images.length;
-
-        images.forEach((img, i) => {
-            img.classList.toggle('active', i === currentIndex);
-        });
-        if (counter) {
-            counter.textContent = `${currentIndex + 1} OF ${images.length}`;
-        }
-        if (caption) {
-            caption.textContent = fabricNames[currentIndex] || '';
-        }
-    }
-    if (prevBtn && nextBtn && images.length > 0) {
-        prevBtn.addEventListener('click', () => {
-            updateCarousel(currentIndex - 1);
-        });
-        nextBtn.addEventListener('click', () => {
-            updateCarousel(currentIndex + 1);
-        });
-        updateCarousel(0);
-    }
-});
-/* ======================================
-   SCRIPT: FABRICS - MOBILE
-====================================== */
-document.addEventListener('DOMContentLoaded', function () {
-    const closeBtnMobile        = document.getElementById('fabrics-button-close-mobile');
-    const notificationMobile    = document.getElementById('fabrics-notification-mobile');
-    const notificationBtnMobile = document.getElementById('fabrics-button-stay-mobile');
-    if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
-        // Al hacer clic en la X → mostrar notificación
-        closeBtnMobile.addEventListener('click', () => {
-            notificationMobile.classList.add('show');
-        });
-        // Al hacer clic en STAY → ocultar notificación
-        notificationBtnMobile.addEventListener('click', () => {
-            notificationMobile.classList.remove('show');
-        });
-    }
-    // Carrusel Mobile
-    const imagesMobile  = document.querySelectorAll('#collection-mobile-fabrics .fabrics-image-mobile');
-    const prevBtnMobile = document.getElementById('fabrics-button-prev-mobile');
-    const nextBtnMobile = document.getElementById('fabrics-button-next-mobile');
-    const counterMobile = document.getElementById('fabrics-counter-mobile');
-    const captionMobile = document.getElementById('fabrics-caption-mobile');
-    const fabricNamesMobile = [
-        'IRIDESCENT LYCRA',
-        'LILAC METALLIC LYCRA',
-        'FUCHSIA METALLIC LYCRA',
-        'EMERALD GREEN METALLIC LYCRA',
-        'BLUE AMERICAN LYCRA',
-        'NEON FUCHSIA AMERICAN LYCRA',
-        'NEON GREEN AMERICAN LYCRA',
-        'SEQUINED VELVET'
-    ];
-    let currentIndexMobile = 0;
-
-    function updateCarouselMobile(index) {
-        if (!imagesMobile.length) return;
-        currentIndexMobile = (index + imagesMobile.length) % imagesMobile.length;
-
-        imagesMobile.forEach((img, i) => {
-            img.classList.toggle('active', i === currentIndexMobile);
-        });
-
-        if (counterMobile) {
-            counterMobile.textContent = `${currentIndexMobile + 1} OF ${imagesMobile.length}`;
-        }
-
-        if (captionMobile) {
-            captionMobile.textContent = fabricNamesMobile[currentIndexMobile] || '';
-        }
-    }
-    if (prevBtnMobile && nextBtnMobile && imagesMobile.length > 0) {
-        prevBtnMobile.addEventListener('click', () => {
-            updateCarouselMobile(currentIndexMobile - 1);
-        });
-        nextBtnMobile.addEventListener('click', () => {
-            updateCarouselMobile(currentIndexMobile + 1);
-        });
-        updateCarouselMobile(0);
-    }
-});
-
-
-
-/* ======================================
-   SCRIPT: PREVIEWS - PC
-====================================== */
-document.addEventListener('DOMContentLoaded', function () {
-    const closeBtn        = document.getElementById('previews-button-close');
-    const notification    = document.getElementById('previews-notification');
-    const notificationBtn = document.getElementById('previews-button-stay');
-    if (closeBtn && notification && notificationBtn) {
-        // Al hacer clic en la X → mostrar notificación
-        closeBtn.addEventListener('click', () => {
-            notification.classList.add('show');
-        });
-        // Al hacer clic en STAY → ocultar notificación
-        notificationBtn.addEventListener('click', () => {
-            notification.classList.remove('show');
-        });
-    }
-    // Carrusel PC
-    const images  = document.querySelectorAll('#collection-previews .previews-image');
-    const prevBtn = document.getElementById('previews-button-prev');
-    const nextBtn = document.getElementById('previews-button-next');
-    const counter = document.getElementById('previews-counter');
-    let currentIndex = 0;
-    function updateCarousel(index) {
-        if (!images.length) return;
-        currentIndex = (index + images.length) % images.length;
-        images.forEach((img, i) => {
-            img.classList.toggle('active', i === currentIndex);
-        });
-
-        if (counter) {
-            counter.textContent = `${currentIndex + 1} OF ${images.length}`;
-        }
-    }
-    if (prevBtn && nextBtn && images.length > 0) {
-        prevBtn.addEventListener('click', () => {
-            updateCarousel(currentIndex - 1);
-        });
-        nextBtn.addEventListener('click', () => {
-            updateCarousel(currentIndex + 1);
-        });
-        updateCarousel(0);
-    }
-});
-/* ======================================
-   SCRIPT: PREVIEWS - MOBILE
-====================================== */
-document.addEventListener('DOMContentLoaded', function () {
-    const closeBtnMobile        = document.getElementById('previews-button-close-mobile');
-    const notificationMobile    = document.getElementById('previews-notification-mobile');
-    const notificationBtnMobile = document.getElementById('previews-button-stay-mobile');
-    if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
-        // Al hacer clic en la X → mostrar notificación
-        closeBtnMobile.addEventListener('click', () => {
-            notificationMobile.classList.add('show');
-        });
-        // Al hacer clic en STAY → ocultar notificación
-        notificationBtnMobile.addEventListener('click', () => {
-            notificationMobile.classList.remove('show');
-        });
-    }
-    // Carrusel Mobile
-    const imagesMobile  = document.querySelectorAll('#collection-mobile-previews .previews-image-mobile');
-    const prevBtnMobile = document.getElementById('previews-button-prev-mobile');
-    const nextBtnMobile = document.getElementById('previews-button-next-mobile');
-    const counterMobile = document.getElementById('previews-counter-mobile');
-    let currentIndexMobile = 0;
-    function updateCarouselMobile(index) {
-        if (!imagesMobile.length) return;
-        currentIndexMobile = (index + imagesMobile.length) % imagesMobile.length;
-        imagesMobile.forEach((img, i) => {
-            img.classList.toggle('active', i === currentIndexMobile);
-        });
-
-        if (counterMobile) {
-            counterMobile.textContent = `${currentIndexMobile + 1} OF ${imagesMobile.length}`;
-        }
-    }
-    if (prevBtnMobile && nextBtnMobile && imagesMobile.length > 0) {
-        prevBtnMobile.addEventListener('click', () => {
-            updateCarouselMobile(currentIndexMobile - 1);
-        });
-        nextBtnMobile.addEventListener('click', () => {
-            updateCarouselMobile(currentIndexMobile + 1);
-        });
-        updateCarouselMobile(0);
     }
 });
 
@@ -783,11 +527,13 @@ document.addEventListener('DOMContentLoaded', function () {
     const closeBtn        = document.getElementById('crowdfunding-button-close');
     const notification    = document.getElementById('crowdfunding-notification');
     const notificationBtn = document.getElementById('crowdfunding-button-stay');
+
     if (closeBtn && notification && notificationBtn) {
         // Al hacer clic en la X → mostrar notificación
         closeBtn.addEventListener('click', () => {
             notification.classList.add('show');
         });
+
         // Al hacer clic en STAY → ocultar notificación
         notificationBtn.addEventListener('click', () => {
             notification.classList.remove('show');
@@ -801,14 +547,18 @@ document.addEventListener('DOMContentLoaded', function () {
     const closeBtnMobile        = document.getElementById('crowdfunding-button-close-mobile');
     const notificationMobile    = document.getElementById('crowdfunding-notification-mobile');
     const notificationBtnMobile = document.getElementById('crowdfunding-button-stay-mobile');
+
     if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
         // Al hacer clic en la X → mostrar notificación
         closeBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.add('show');
         });
+
         // Al hacer clic en STAY → ocultar notificación
         notificationBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.remove('show');
         });
     }
 });
+
+
