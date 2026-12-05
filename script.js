@@ -265,37 +265,40 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
+
+
+
 /* ======================================
-   SCRIPT: NOTIFICACIÓN PROJECTDETAILS - PC
+   SCRIPT: NOTIFICATION PROJECTDETAILS - PC
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
     const closeBtn        = document.getElementById('projectdetails-button-close');
     const notification    = document.getElementById('projectdetails-notification');
     const notificationBtn = document.getElementById('projectdetails-button-stay');
     if (closeBtn && notification && notificationBtn) {
-        // Al hacer clic en la X → mostrar notificación
+        // Mostrar notificación
         closeBtn.addEventListener('click', () => {
             notification.classList.add('show');
         });
-        // Al hacer clic en STAY → ocultar notificación
+        // Ocultar notificación
         notificationBtn.addEventListener('click', () => {
             notification.classList.remove('show');
         });
     }
 });
 /* ======================================
-   SCRIPT: NOTIFICACIÓN PROJECTDETAILS - MOBILE
+   SCRIPT: NOTIFICATION PROJECTDETAILS - MOBILE
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
     const closeBtnMobile        = document.getElementById('projectdetails-button-close-mobile');
     const notificationMobile    = document.getElementById('projectdetails-notification-mobile');
     const notificationBtnMobile = document.getElementById('projectdetails-button-stay-mobile');
     if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
-        // Al hacer clic en la X → mostrar notificación
+        // Mostrar notificación
         closeBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.add('show');
         });
-        // Al hacer clic en STAY → ocultar notificación
+        // Ocultar notificación
         notificationBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.remove('show');
         });
@@ -304,44 +307,37 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
-
-
-
-
-
-
-
 /* ======================================
-   SCRIPT: NOTIFICACIÓN DETAILS - PC
+   SCRIPT: NOTIFICATION DETAILS - PC
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
     const closeBtn        = document.getElementById('details-button-close');
     const notification    = document.getElementById('details-notification');
     const notificationBtn = document.getElementById('details-button-stay');
     if (closeBtn && notification && notificationBtn) {
-        // Al hacer clic en la X → mostrar notificación
+        // Mostrar notificación
         closeBtn.addEventListener('click', () => {
             notification.classList.add('show');
         });
-        // Al hacer clic en STAY → ocultar notificación
+        // Ocultar notificación
         notificationBtn.addEventListener('click', () => {
             notification.classList.remove('show');
         });
     }
 });
 /* ======================================
-   SCRIPT: NOTIFICACIÓN DETAILS - MOBILE
+   SCRIPT: NOTIFICATION DETAILS - MOBILE
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
     const closeBtnMobile        = document.getElementById('details-button-close-mobile');
     const notificationMobile    = document.getElementById('details-notification-mobile');
     const notificationBtnMobile = document.getElementById('details-button-stay-mobile');
     if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
-        // Al hacer clic en la X → mostrar notificación
+        // Mostrar notificación
         closeBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.add('show');
         });
-        // Al hacer clic en STAY → ocultar notificación
+        // Ocultar notificación
         notificationBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.remove('show');
         });
@@ -350,43 +346,37 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
-
-
 /* ======================================
-   SCRIPT: NOTIFICACIÓN SYNOPSIS - PC
+   SCRIPT: NOTIFICATION SYNOPSIS - PC
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
     const closeBtn        = document.getElementById('synopsis-button-close');
     const notification    = document.getElementById('synopsis-notification');
     const notificationBtn = document.getElementById('synopsis-button-stay');
-
     if (closeBtn && notification && notificationBtn) {
-        // Al hacer clic en la X → mostrar notificación
+        // Mostrar notificación
         closeBtn.addEventListener('click', () => {
             notification.classList.add('show');
         });
-
-        // Al hacer clic en STAY → ocultar notificación
+        // Ocultar notificación
         notificationBtn.addEventListener('click', () => {
             notification.classList.remove('show');
         });
     }
 });
 /* ======================================
-   SCRIPT: NOTIFICACIÓN SYNOPSIS - MOBILE
+   SCRIPT: NOTIFICATION SYNOPSIS - MOBILE
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
     const closeBtnMobile        = document.getElementById('synopsis-button-close-mobile');
     const notificationMobile    = document.getElementById('synopsis-notification-mobile');
     const notificationBtnMobile = document.getElementById('synopsis-button-stay-mobile');
-
     if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
-        // Al hacer clic en la X → mostrar notificación
+        // Mostrar notificación
         closeBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.add('show');
         });
-
-        // Al hacer clic en STAY → ocultar notificación
+        // Ocultar notificación
         notificationBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.remove('show');
         });
@@ -395,11 +385,42 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
-
-
-
-
-
+/* ======================================
+   SCRIPT: NOTIFICATION DISTRIBUTION - PC
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtn        = document.getElementById('distribution-button-close');
+    const notification    = document.getElementById('distribution-notification');
+    const notificationBtn = document.getElementById('distribution-button-stay');
+    if (closeBtn && notification && notificationBtn) {
+        // Mostrar notificación
+        closeBtn.addEventListener('click', () => {
+            notification.classList.add('show');
+        });
+        // Ocultar notificación
+        notificationBtn.addEventListener('click', () => {
+            notification.classList.remove('show');
+        });
+    }
+});
+/* ======================================
+   SCRIPT: NOTIFICATION DISTRIBUTION - MOBILE
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtnMobile        = document.getElementById('distribution-button-close-mobile');
+    const notificationMobile    = document.getElementById('distribution-notification-mobile');
+    const notificationBtnMobile = document.getElementById('distribution-button-stay-mobile');
+    if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
+        // Mostrar notificación
+        closeBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.add('show');
+        });
+        // Ocultar notificación
+        notificationBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.remove('show');
+        });
+    }
+});
 
 
 
