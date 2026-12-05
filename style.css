@@ -1209,8 +1209,8 @@ body.is-section .logo {
 .projectdetails-notification-bar-mobile { display: none; }
 .projectdetails-notification-information { display: block; }
 .projectdetails-notification-information-mobile { display: none; }
-.projectdetails-notification-button-text { display: block; }
-.projectdetails-notification-button-text-mobile { display: none; }
+.projectdetails-notification-button-2 { display: block; }
+.projectdetails-notification-button-2-mobile { display: none; }
 /* ======================================
    PROJECTDETAILS - RESPONSIVE
 ====================================== */
@@ -1597,8 +1597,8 @@ body.is-section .logo {
     .projectdetails-notification-bar-mobile { display: block; }
     .projectdetails-notification-information { display: none; }
     .projectdetails-notification-information-mobile { display: block; }
-    .projectdetails-notification-button-text { display: none; }
-    .projectdetails-notification-button-text-mobile { display: block; }
+    .projectdetails-notification-button-2 { display: none; }
+    .projectdetails-notification-button-2-mobile { display: block; }
 }
 @media (max-width: 360px) {
     .projectdetails-title-mobile { font-size: 1.5rem; }
