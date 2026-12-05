@@ -2006,8 +2006,8 @@ body.is-section .logo {
 .details-notification-bar-mobile { display: none; }
 .details-notification-information { display: block; }
 .details-notification-information-mobile { display: none; }
-.details-notification-button-text { display: block; }
-.details-notification-button-text-mobile { display: none; }
+.details-notification-button-2 { display: block; }
+.details-notification-button-2-mobile { display: none; }
 /* ======================================
    RESPONSIVE: DETAILS
 ====================================== */
@@ -2402,8 +2402,8 @@ body.is-section .logo {
 .details-notification-bar-mobile { display: block; }
 .details-notification-information { display: none; }
 .details-notification-information-mobile { display: block; }
-.details-notification-button-text { display: none; }
-.details-notification-button-text-mobile { display: block; }
+.details-notification-button-2 { display: none; }
+.details-notification-button-2-mobile { display: block; }
 }
 @media (max-width: 360px) {
     .details-title-mobile { font-size: 1.5rem; }
@@ -2769,8 +2769,8 @@ body.is-section .logo {
 .synopsis-notification-bar-mobile { display: none; }
 .synopsis-notification-information { display: block; }
 .synopsis-notification-information-mobile { display: none; }
-.synopsis-notification-button-text { display: block; }
-.synopsis-notification-button-text-mobile { display: none; }
+.synopsis-notification-button-2 { display: block; }
+.synopsis-notification-button-2-mobile { display: none; }
 /* ======================================
    SYNOPSIS - RESPONSIVE
 ====================================== */
@@ -3125,8 +3125,9 @@ body.is-section .logo {
 .synopsis-notification-bar-mobile { display: block; }
 .synopsis-notification-information { display: none; }
 .synopsis-notification-information-mobile { display: block; }
-.synopsis-notification-button-text { display: none; }
-.synopsis-notification-button-text-mobile { display: block; }
+    
+.synopsis-notification-button-2 { display: none; }
+.synopsis-notification-button-2-mobile { display: block; }
 }
 @media (max-width: 360px) {
     .synopsis-title-mobile { font-size: 1.5rem; }
