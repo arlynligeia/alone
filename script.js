@@ -424,5 +424,118 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
+/* ======================================
+   SCRIPT: NOTIFICATION FINANCING - PC
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtn        = document.getElementById('financing-button-close');
+    const notification    = document.getElementById('financing-notification');
+    const notificationBtn = document.getElementById('financing-button-stay');
+    if (closeBtn && notification && notificationBtn) {
+        // Mostrar notificación
+        closeBtn.addEventListener('click', () => {
+            notification.classList.add('show');
+        });
+        // Ocultar notificación
+        notificationBtn.addEventListener('click', () => {
+            notification.classList.remove('show');
+        });
+    }
+});
+/* ======================================
+   SCRIPT: NOTIFICATION FINANCING - MOBILE
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtnMobile        = document.getElementById('financing-button-close-mobile');
+    const notificationMobile    = document.getElementById('financing-notification-mobile');
+    const notificationBtnMobile = document.getElementById('financing-button-stay-mobile');
+    if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
+        // Mostrar notificación
+        closeBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.add('show');
+        });
+        // Ocultar notificación
+        notificationBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.remove('show');
+        });
+    }
+});
 
+
+
+/* ======================================
+   SCRIPT: NOTIFICATION SPONSORSHIPPACKAGES - PC
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtn        = document.getElementById('sponsorshippackages-button-close');
+    const notification    = document.getElementById('sponsorshippackages-notification');
+    const notificationBtn = document.getElementById('sponsorshippackages-button-stay');
+    if (closeBtn && notification && notificationBtn) {
+        // Mostrar notificación
+        closeBtn.addEventListener('click', () => {
+            notification.classList.add('show');
+        });
+        // Ocultar notificación
+        notificationBtn.addEventListener('click', () => {
+            notification.classList.remove('show');
+        });
+    }
+});
+/* ======================================
+   SCRIPT: NOTIFICATION SPONSORSHIPPACKAGES - MOBILE
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtnMobile        = document.getElementById('sponsorshippackages-button-close-mobile');
+    const notificationMobile    = document.getElementById('sponsorshippackages-notification-mobile');
+    const notificationBtnMobile = document.getElementById('sponsorshippackages-button-stay-mobile');
+    if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
+        // Mostrar notificación
+        closeBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.add('show');
+        });
+        // Ocultar notificación
+        notificationBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.remove('show');
+        });
+    }
+});
+
+
+
+/* ======================================
+   SCRIPT: NOTIFICATION CROWDFUNDING - PC
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtn        = document.getElementById('crowdfunding-button-close');
+    const notification    = document.getElementById('crowdfunding-notification');
+    const notificationBtn = document.getElementById('crowdfunding-button-stay');
+    if (closeBtn && notification && notificationBtn) {
+        // Mostrar notificación
+        closeBtn.addEventListener('click', () => {
+            notification.classList.add('show');
+        });
+        // Ocultar notificación
+        notificationBtn.addEventListener('click', () => {
+            notification.classList.remove('show');
+        });
+    }
+});
+/* ======================================
+   SCRIPT: NOTIFICATION CROWDFUNDING - MOBILE
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtnMobile        = document.getElementById('crowdfunding-button-close-mobile');
+    const notificationMobile    = document.getElementById('crowdfunding-notification-mobile');
+    const notificationBtnMobile = document.getElementById('crowdfunding-button-stay-mobile');
+    if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
+        // Mostrar notificación
+        closeBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.add('show');
+        });
+        // Ocultar notificación
+        notificationBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.remove('show');
+        });
+    }
+});
 
