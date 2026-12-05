@@ -308,13 +308,16 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
+
+
+
 /* ======================================
-   SCRIPT: NOTIFICACIÓN UNIVERSE - PC
+   SCRIPT: NOTIFICACIÓN DETAILS - PC
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
-    const closeBtn        = document.getElementById('universe-button-close');
-    const notification    = document.getElementById('universe-notification');
-    const notificationBtn = document.getElementById('universe-button-stay');
+    const closeBtn        = document.getElementById('details-button-close');
+    const notification    = document.getElementById('details-notification');
+    const notificationBtn = document.getElementById('details-button-stay');
     if (closeBtn && notification && notificationBtn) {
         // Al hacer clic en la X → mostrar notificación
         closeBtn.addEventListener('click', () => {
@@ -327,12 +330,12 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 });
 /* ======================================
-   SCRIPT: NOTIFICACIÓN UNIVERSE - MOBILE
+   SCRIPT: NOTIFICACIÓN DETAILS - MOBILE
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
-    const closeBtnMobile        = document.getElementById('universe-button-close-mobile');
-    const notificationMobile    = document.getElementById('universe-notification-mobile');
-    const notificationBtnMobile = document.getElementById('universe-button-stay-mobile');
+    const closeBtnMobile        = document.getElementById('details-button-close-mobile');
+    const notificationMobile    = document.getElementById('details-notification-mobile');
+    const notificationBtnMobile = document.getElementById('details-button-stay-mobile');
     if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
         // Al hacer clic en la X → mostrar notificación
         closeBtnMobile.addEventListener('click', () => {
@@ -344,10 +347,6 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 });
-
-
-
-
 
 
 
