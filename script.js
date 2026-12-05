@@ -305,20 +305,21 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
-//* ======================================
-   SCRIPT: NOTIFICACIÓN DETAILS - PC
+
+
+
+/* ======================================
+   SCRIPT: NOTIFICACIÓN UNIVERSE - PC
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
-    const closeBtn        = document.getElementById('details-button-close');
-    const notification    = document.getElementById('details-button-notification');
-    const notificationBtn = document.getElementById('details-button-stay');
-
+    const closeBtn        = document.getElementById('universe-button-close');
+    const notification    = document.getElementById('universe-notification');
+    const notificationBtn = document.getElementById('universe-button-stay');
     if (closeBtn && notification && notificationBtn) {
         // Al hacer clic en la X → mostrar notificación
         closeBtn.addEventListener('click', () => {
             notification.classList.add('show');
         });
-
         // Al hacer clic en STAY → ocultar notificación
         notificationBtn.addEventListener('click', () => {
             notification.classList.remove('show');
@@ -326,27 +327,23 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 });
 /* ======================================
-   SCRIPT: NOTIFICACIÓN DETAILS - MOBILE
+   SCRIPT: NOTIFICACIÓN UNIVERSE - MOBILE
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
-    const closeBtnMobile        = document.getElementById('details-button-close-mobile');
-    const notificationMobile    = document.getElementById('details-button-notification-mobile');
-    const notificationBtnMobile = document.getElementById('details-button-stay-mobile');
-
+    const closeBtnMobile        = document.getElementById('universe-button-close-mobile');
+    const notificationMobile    = document.getElementById('universe-notification-mobile');
+    const notificationBtnMobile = document.getElementById('universe-button-stay-mobile');
     if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
         // Al hacer clic en la X → mostrar notificación
         closeBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.add('show');
         });
-
         // Al hacer clic en STAY → ocultar notificación
         notificationBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.remove('show');
         });
     }
 });
-
-
 
 
 
