@@ -835,7 +835,7 @@ body.is-section .logo {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 2.5rem;
-    color: #ccff00 !important;
+    color: white !important;
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
@@ -844,7 +844,7 @@ body.is-section .logo {
     padding: 0px;
 }
 .projectdetails-title a {
-    color: #ccff00 !important;
+    color: white !important;
     text-decoration: none;
 }
 /* BOTÓN - CERRAR */
@@ -959,10 +959,10 @@ body.is-section .logo {
     display: block;
     width: 100%;
     height: auto;
-    border-top: 2px solid #860094;
-    border-left: 2px solid #860094;
-    border-right: 2px solid #FFC2EA;
-    border-bottom: 2px solid #FFC2EA;
+    border-top: 2px solid #1f043d;
+    border-left: 2px solid #1f043d;
+    border-right: 2px solid #9857e3;
+    border-bottom: 2px solid #9857e3;
     border-radius: 0px;
     margin: 0px;
     padding: 0px;
