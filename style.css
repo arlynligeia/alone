@@ -985,7 +985,7 @@ body.is-section .logo {
 .projectdetails-text {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.25rem;
-    color: black !important;
+    color: #006D58 !important;
     text-decoration: none;
     text-align: left;
     line-height: 1.5;
