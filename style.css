@@ -856,20 +856,20 @@ body.is-section .logo {
     justify-content: center;
     align-items: center;
     background: transparent !important;
-    border-top: 2px solid #FFC2EA;
-    border-left: 2px solid #FFC2EA;
-    border-right: 2px solid #860094;
-    border-bottom: 2px solid #860094;
+    border-top: 2px solid #9857e3;
+    border-left: 2px solid #9857e3;
+    border-right: 2px solid #1f043d;
+    border-bottom: 2px solid #1f043d;
     border-radius: 0px;
     margin: 0px;
     padding: 0px;
     transition: border-color 0.15s ease;
 }
 .projectdetails-button-1:hover {
-    border-top-color: #860094;
-    border-left-color: #860094;
-    border-right-color: #FFC2EA;
-    border-bottom-color: #FFC2EA;
+    border-top-color: #1f043d;
+    border-left-color: #1f043d;
+    border-right-color: #9857e3;
+    border-bottom-color: #9857e3;
 }
 .projectdetails-button-2 {
     display: flex;
@@ -878,21 +878,21 @@ body.is-section .logo {
     box-sizing: border-box;
     justify-content: center;
     align-items: center;
-    background: #7dd3fc !important;
-    border-top: 2px solid #FF4DB8;
-    border-left: 2px solid #FF4DB8;
-    border-right: 2px solid #520075;
-    border-bottom: 2px solid #520075;
+    background: #5411a2 !important;
+    border-top: 2px solid #742ec4;
+    border-left: 2px solid #742ec4;
+    border-right: 2px solid #370a6b;
+    border-bottom: 2px solid #370a6b;
     border-radius: 0px;
     margin: 0px;
     padding: 10px;
     transition: border-color 0.15s ease;
 }
 .projectdetails-button-2:hover {
-    border-top-color: #520075;
-    border-left-color: #520075;
-    border-right-color: #FF4DB8;
-    border-bottom-color: #FF4DB8;
+    border-top-color: #370a6b;
+    border-left-color: #370a6b;
+    border-right-color: #742ec4;
+    border-bottom-color: #742ec4;
 }
 /* BOTÓN CERRAR - TEXT */
 .projectdetails-button-text {
@@ -900,7 +900,7 @@ body.is-section .logo {
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
     font-weight: bold;
-    color: #0A0412 !important;
+    color: white !important;
     background: transparent;
     border: none;
     text-decoration: none;
@@ -936,13 +936,6 @@ body.is-section .logo {
     margin: 0px;
     padding: 30px;
 }
-
-
-
-
-
-
-
 /* COLUMNAS */
 .projectdetails-columns {
     position: relative;
@@ -992,7 +985,7 @@ body.is-section .logo {
 .projectdetails-text {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.25rem;
-    color: #E5E4E2 !important;
+    color: black !important;
     text-decoration: none;
     text-align: left;
     line-height: 1.5;
@@ -1023,7 +1016,7 @@ body.is-section .logo {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
-    color: #7dd3fc !important;
+    color: #ccff00 !important;
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
@@ -1034,7 +1027,7 @@ body.is-section .logo {
 .projectdetails-colums-2-text {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.25rem;
-    color: #E5E4E2 !important;
+    color: black !important;
     text-decoration: none;
     text-align: left;
     line-height: 1.5;
@@ -1043,6 +1036,12 @@ body.is-section .logo {
     word-break: break-word;
     overflow-wrap: break-word;
 }
+
+
+
+
+
+
 /* NOTIFICACIÓN - CONTENEDOR */
 .projectdetails-notification-1 {
     position: fixed;
