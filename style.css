@@ -8954,7 +8954,7 @@ body.is-section .logo {
     position: relative;
     width: 100%;
     box-sizing: border-box;
-    background: #ff00a9 !important;
+    background: black !important;
     margin-top: auto;
     padding: 30px;
 }
@@ -9194,6 +9194,20 @@ body.is-section .logo {
 ====================================== */
 .footer { display: block; }
 .footer-mobile { display: none; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* ======================================
    RESPONSIVE: FOOTER
 ====================================== */
