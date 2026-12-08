@@ -539,3 +539,140 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 });
 
+
+
+
+
+/* ======================================
+   SCRIPT: NOTIFICATION TERMSANDCONDITIONS - PC
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtn        = document.getElementById('termsandconditions-button-close');
+    const notification    = document.getElementById('termsandconditions-notification');
+    const notificationBtn = document.getElementById('termsandconditions-button-stay');
+    if (closeBtn && notification && notificationBtn) {
+        // Mostrar notificación
+        closeBtn.addEventListener('click', () => {
+            notification.classList.add('show');
+        });
+        // Ocultar notificación
+        notificationBtn.addEventListener('click', () => {
+            notification.classList.remove('show');
+        });
+    }
+});
+/* ======================================
+   SCRIPT: NOTIFICATION TERMSANDCONDITIONS - MOBILE
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtnMobile        = document.getElementById('termsandconditions-button-close-mobile');
+    const notificationMobile    = document.getElementById('termsandconditions-notification-mobile');
+    const notificationBtnMobile = document.getElementById('termsandconditions-button-stay-mobile');
+    if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
+        // Mostrar notificación
+        closeBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.add('show');
+        });
+        // Ocultar notificación
+        notificationBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.remove('show');
+        });
+    }
+});
+
+
+
+
+/* ======================================
+   SCRIPT: NOTIFICATION PRIVACYPOLICY - PC
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtn        = document.getElementById('privacypolicy-button-close');
+    const notification    = document.getElementById('privacypolicy-notification');
+    const notificationBtn = document.getElementById('privacypolicy-button-stay');
+    if (closeBtn && notification && notificationBtn) {
+        // Mostrar notificación
+        closeBtn.addEventListener('click', () => {
+            notification.classList.add('show');
+        });
+        // Ocultar notificación
+        notificationBtn.addEventListener('click', () => {
+            notification.classList.remove('show');
+        });
+    }
+});
+/* ======================================
+   SCRIPT: NOTIFICATION PRIVACYPOLICY - MOBILE
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtnMobile        = document.getElementById('privacypolicy-button-close-mobile');
+    const notificationMobile    = document.getElementById('privacypolicy-notification-mobile');
+    const notificationBtnMobile = document.getElementById('privacypolicy-button-stay-mobile');
+    if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
+        // Mostrar notificación
+        closeBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.add('show');
+        });
+        // Ocultar notificación
+        notificationBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.remove('show');
+        });
+    }
+});
+
+
+
+
+/* ======================================
+   SCRIPT: NOTIFICATION COOKIEPOLICY - PC
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtn        = document.getElementById('cookiepolicy-button-close');
+    const notification    = document.getElementById('cookiepolicy-notification');
+    const notificationBtn = document.getElementById('cookiepolicy-button-stay');
+    if (closeBtn && notification && notificationBtn) {
+        // Mostrar notificación
+        closeBtn.addEventListener('click', () => {
+            notification.classList.add('show');
+        });
+        // Ocultar notificación
+        notificationBtn.addEventListener('click', () => {
+            notification.classList.remove('show');
+        });
+    }
+});
+/* ======================================
+   SCRIPT: NOTIFICATION COOKIEPOLICY - MOBILE
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtnMobile        = document.getElementById('cookiepolicy-button-close-mobile');
+    const notificationMobile    = document.getElementById('cookiepolicy-notification-mobile');
+    const notificationBtnMobile = document.getElementById('cookiepolicy-button-stay-mobile');
+    if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
+        // Mostrar notificación
+        closeBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.add('show');
+        });
+        // Ocultar notificación
+        notificationBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.remove('show');
+        });
+    }
+});
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
