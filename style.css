@@ -927,7 +927,7 @@ body.is-section .logo {
 .projectdetails-container-4 {
     width: 100%;
     box-sizing: border-box;
-    background: #9c15e3 !important;
+    background: black !important;
     border-top: 2px solid #1f043d;
     border-left: 2px solid #1f043d;
     border-right: 2px solid #9857e3;
@@ -1027,7 +1027,7 @@ body.is-section .logo {
 .projectdetails-colums-2-text {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.25rem;
-    color: black !important;
+    color: #006D58 !important;
     text-decoration: none;
     text-align: left;
     line-height: 1.5;
