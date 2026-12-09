@@ -1420,7 +1420,7 @@ body.is-section .logo {
     .projectdetails-text-end-mobile {
         font-family: 'Share Tech Mono', monospace;
         font-size: 1.05rem;
-        color: #E5E4E2 !important;
+        color: #006D58 !important;
         text-decoration: none;
         text-align: left;
         line-height: 1.5;
@@ -1829,7 +1829,7 @@ body.is-section .logo {
     display: block;
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.25rem;
-    color: white !important;
+    color: #006D58 !important;
     text-decoration: none;
     text-align: right;
     line-height: 1.5;
@@ -2226,7 +2226,7 @@ body.is-section .logo {
         display: block;
         font-family: 'Share Tech Mono', monospace;
         font-size: 0.8rem;
-        color: white !important;
+        color: #006D58 !important;
         text-decoration: none;
         text-align: right;
         line-height: 1.5;
@@ -2614,7 +2614,7 @@ body.is-section .logo {
 .synopsis-text {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.25rem;
-    color: white !important;
+    color: #006D58 !important;
     text-decoration: none;
     text-align: left;
     line-height: 1.5;
@@ -2973,7 +2973,7 @@ body.is-section .logo {
     .synopsis-text-mobile {
         font-family: 'Share Tech Mono', monospace;
         font-size: 1.05rem;
-        color: white !important;
+        color: #006D58 !important;
         text-decoration: none;
         text-align: left;
         line-height: 1.5;        
@@ -3337,7 +3337,7 @@ body.is-section .logo {
 .distribution-text {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.25rem;
-    color: white !important;
+    color: #006D58 !important;
     text-decoration: none;
     text-align: left;
     line-height: 1.5;
@@ -3754,7 +3754,7 @@ body.is-section .logo {
     .distribution-text-mobile {
         font-family: 'Share Tech Mono', monospace;
         font-size: 1.05rem;
-        color: white !important;
+        color: #006D58 !important;
         text-decoration: none;
         text-align: left;
         line-height: 1.5;
@@ -4176,7 +4176,7 @@ body.is-section .logo {
 .financing-text {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.25rem;
-    color: white !important;
+    color: #006D58 !important;
     text-decoration: none;
     text-align: left;
     line-height: 1.5;
@@ -4593,7 +4593,7 @@ body.is-section .logo {
     .financing-text-mobile {
         font-family: 'Share Tech Mono', monospace;
         font-size: 1.05rem;
-        color: white !important;
+        color: #006D58 !important;
         text-decoration: none;
         text-align: left;
         line-height: 1.5;
@@ -5015,7 +5015,7 @@ body.is-section .logo {
 .sponsorshippackages-text {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.25rem;
-    color: white !important;
+    color: #006D58 !important;
     text-decoration: none;
     text-align: left;
     line-height: 1.5;
@@ -5127,7 +5127,7 @@ body.is-section .logo {
 .sponsorshippackages-package-text {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.15rem;
-    color: white !important;
+    color: #006D58 !important;
     text-decoration: none;
     text-align: left;
     line-height: 1.5;
@@ -5137,7 +5137,7 @@ body.is-section .logo {
 .sponsorshippackages-package-text-2 {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.15rem;
-    color: #FF71CE !important;
+    color: #006D58 !important;
     text-decoration: none;
     text-align: right;
     line-height: 1.5;
@@ -5554,7 +5554,7 @@ body.is-section .logo {
     .sponsorshippackages-text-mobile {
         font-family: 'Share Tech Mono', monospace;
         font-size: 1.05rem;
-        color: white !important;
+        color: #006D58 !important;
         text-decoration: none;
         text-align: left;
         line-height: 1.5;
@@ -5666,7 +5666,7 @@ body.is-section .logo {
     .sponsorshippackages-package-text-mobile {
         font-family: 'Share Tech Mono', monospace;
         font-size: 1rem;
-        color: white !important;
+        color: #006D58 !important;
         text-decoration: none;
         text-align: left;
         line-height: 1.5;
@@ -5676,7 +5676,7 @@ body.is-section .logo {
     .sponsorshippackages-package-text-2-mobile {
         font-family: 'Share Tech Mono', monospace;
         font-size: 1rem;
-        color: #FF71CE !important;
+        color: #006D58 !important;
         text-decoration: none;
         text-align: right;
         line-height: 1.5;
@@ -6099,7 +6099,7 @@ body.is-section .logo {
 .crowdfunding-text {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.25rem;
-    color: white !important;
+    color: #006D58 !important;
     text-decoration: none;
     text-align: left;
     line-height: 1.5;
@@ -6516,7 +6516,7 @@ body.is-section .logo {
     .crowdfunding-text-mobile {
         font-family: 'Share Tech Mono', monospace;
         font-size: 1.05rem;
-        color: white !important;
+        color: #006D58 !important;
         text-decoration: none;
         text-align: left;
         line-height: 1.5;
@@ -6935,7 +6935,7 @@ body.is-section .logo {
 .termsandconditions-text-end {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.25rem;
-    color: #00FF00 !important;
+    color: #006D58 !important;
     text-decoration: none;
     text-align: left;
     line-height: 1.5;
@@ -7290,7 +7290,7 @@ body.is-section .logo {
     .termsandconditions-text-end-mobile {
         font-family: 'Share Tech Mono', monospace;
         font-size: 1.05rem;
-        color: #00FF00 !important;
+        color: #006D58 !important;
         text-decoration: none;
         text-align: left;
         line-height: 1.5;
@@ -7650,7 +7650,7 @@ body.is-section .logo {
 .privacypolicy-text-end {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.25rem;
-    color: #00FF00 !important;
+    color: #006D58 !important;
     text-decoration: none;
     text-align: left;
     line-height: 1.5;
@@ -8005,7 +8005,7 @@ body.is-section .logo {
     .privacypolicy-text-end-mobile {
         font-family: 'Share Tech Mono', monospace;
         font-size: 1.05rem;
-        color: #00FF00 !important;
+        color: #006D58 !important;
         text-decoration: none;
         text-align: left;
         line-height: 1.5;
@@ -8365,7 +8365,7 @@ body.is-section .logo {
 .cookiepolicy-text-end {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.25rem;
-    color: #00FF00 !important;
+    color: #006D58 !important;
     text-decoration: none;
     text-align: left;
     line-height: 1.5;
@@ -8720,7 +8720,7 @@ body.is-section .logo {
     .cookiepolicy-text-end-mobile {
         font-family: 'Share Tech Mono', monospace;
         font-size: 1.05rem;
-        color: #00FF00 !important;
+        color: #006D58 !important;
         text-decoration: none;
         text-align: left;
         line-height: 1.5;
