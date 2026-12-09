@@ -544,7 +544,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 /* ======================================
-   SCRIPT: NOTIFICATION TERMSANDCONDITIONS - PC
+   SCRIPT: NOTIFICATION TERMS AND CONDITIONS - PC
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
     const closeBtn        = document.getElementById('termsandconditions-button-close');
@@ -562,7 +562,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 });
 /* ======================================
-   SCRIPT: NOTIFICATION TERMSANDCONDITIONS - MOBILE
+   SCRIPT: NOTIFICATION TERMS AND CONDITIONS - MOBILE
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
     const closeBtnMobile        = document.getElementById('termsandconditions-button-close-mobile');
@@ -584,7 +584,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 /* ======================================
-   SCRIPT: NOTIFICATION PRIVACYPOLICY - PC
+   SCRIPT: NOTIFICATION PRIVACY POLICY - PC
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
     const closeBtn        = document.getElementById('privacypolicy-button-close');
@@ -602,7 +602,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 });
 /* ======================================
-   SCRIPT: NOTIFICATION PRIVACYPOLICY - MOBILE
+   SCRIPT: NOTIFICATION PRIVACY POLICY - MOBILE
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
     const closeBtnMobile        = document.getElementById('privacypolicy-button-close-mobile');
@@ -622,9 +622,8 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
-
 /* ======================================
-   SCRIPT: NOTIFICATION COOKIEPOLICY - PC
+   SCRIPT: NOTIFICATION COOKIE POLICY - PC
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
     const closeBtn        = document.getElementById('cookiepolicy-button-close');
@@ -642,7 +641,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 });
 /* ======================================
-   SCRIPT: NOTIFICATION COOKIEPOLICY - MOBILE
+   SCRIPT: NOTIFICATION COOKIE POLICY - MOBILE
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
     const closeBtnMobile        = document.getElementById('cookiepolicy-button-close-mobile');
@@ -659,7 +658,6 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 });
-
 
 
 
