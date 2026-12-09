@@ -6707,6 +6707,8 @@ body {
 
 
 
+
+
 /* ======================================
    TERMS AND CONDITIONS - PC
 ====================================== */
@@ -6766,7 +6768,7 @@ body {
     text-decoration: none;
 }
 /* BOTÓN CERRAR */
-.termsandconditions-button-close-1 {
+.termsandconditions-button-1 {
     display: flex;
     width: 40px;
     height: 40px;
@@ -6783,13 +6785,13 @@ body {
     padding: 0px;
     transition: border-color 0.15s ease;    
 }
-.termsandconditions-button-close-1:hover {
+.termsandconditions-button-1:hover {
     border-top-color:    #1f043d;
     border-left-color:   #1f043d;
     border-right-color:  #9857e3;
     border-bottom-color: #9857e3;
 }
-.termsandconditions-button-close-2 {
+.termsandconditions-button-2 {
     display: flex;
     width: 100%;
     height: 100%;
@@ -6806,14 +6808,14 @@ body {
     padding: 10px;
     transition: border-color 0.15s ease;    
 }
-.termsandconditions-button-close-2:hover {
+.termsandconditions-button-2:hover {
     border-top-color:    #370a6b;
     border-left-color:   #370a6b;
     border-right-color:  #742ec4;
     border-bottom-color: #742ec4;
 }
 /* BOTÓN - CERRAR - TEXTO */
-.termsandconditions-button-close-text {
+.termsandconditions-button-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
@@ -6826,7 +6828,7 @@ body {
     cursor: pointer;
     transition: filter 0.15s ease;    
 }
-.termsandconditions-button-close-text:hover {
+.termsandconditions-button-text:hover {
     filter: brightness(1.1);
 }
 /* CONTENEDOR */
@@ -6983,7 +6985,7 @@ body {
     padding: 0px;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER */
-.termsandconditions-notification-button-stay-1 {
+.termsandconditions-notification-button-1 {
     display: block;
     width: fit-content;
     box-sizing: border-box;
@@ -6998,13 +7000,13 @@ body {
     padding: 0px;
     transition: border-color 0.15s ease;
 }
-.termsandconditions-notification-button-stay-1:hover {
+.termsandconditions-notification-button-1:hover {
     border-top-color:    #002921;
     border-left-color:   #002921;
     border-right-color:  #5CD6BE;
     border-bottom-color: #5CD6BE;
 }
-.termsandconditions-notification-button-stay-2 {
+.termsandconditions-notification-button-2 {
     display: block;
     width: fit-content;
     box-sizing: border-box;
@@ -7019,14 +7021,14 @@ body {
     padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
-.termsandconditions-notification-button-stay-2:hover {
+.termsandconditions-notification-button-2:hover {
     border-top-color:    #004739;
     border-left-color:   #004739;
     border-right-color:  #00A888;
     border-bottom-color: #00A888;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
-.termsandconditions-notification-button-stay-text {
+.termsandconditions-notification-button-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
@@ -7041,7 +7043,7 @@ body {
     cursor: pointer;
     transition: filter 0.15s ease;
 }
-.termsandconditions-notification-button-stay-text:hover {
+.termsandconditions-notification-button-text:hover {
     filter: brightness(1.1);
 }
 /* ======================================
@@ -7055,8 +7057,8 @@ body {
 .termsandconditions-notification-bar-mobile { display: none; }
 .termsandconditions-notification-information { display: block; }
 .termsandconditions-notification-information-mobile { display: none; }
-.termsandconditions-notification-button-stay-2 { display: block; }
-.termsandconditions-notification-button-stay-2-mobile { display: none; }
+.termsandconditions-notification-button-2 { display: block; }
+.termsandconditions-notification-button-2-mobile { display: none; }
 /* ======================================
    RESPONSIVE: TERMS AND CONDITIONS
 ====================================== */
@@ -7118,7 +7120,7 @@ body {
         text-decoration: none;
     }
     /* BOTÓN CERRAR */
-    .termsandconditions-button-close-1-mobile {
+    .termsandconditions-button-1-mobile {
         position: relative;
         display: flex;
         width: 35px;
@@ -7136,13 +7138,13 @@ body {
         padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .termsandconditions-button-close-1-mobile:hover {
+    .termsandconditions-button-1-mobile:hover {
         border-top-color:    #1f043d;
         border-left-color:   #1f043d;
         border-right-color:  #9857e3;
         border-bottom-color: #9857e3;
     }
-    .termsandconditions-button-close-2-mobile {
+    .termsandconditions-button-2-mobile {
         position: relative;
         display: flex;
         width: 100%;
@@ -7160,14 +7162,14 @@ body {
         padding: 10px;
         transition: border-color 0.15s ease;
     }
-    .termsandconditions-button-close-2-mobile:hover {
+    .termsandconditions-button-2-mobile:hover {
         border-top-color:    #370a6b;
         border-left-color:   #370a6b;
         border-right-color:  #742ec4;
         border-bottom-color: #742ec4;
     }
     /* BOTÓN CERRAR - TEXTO */
-    .termsandconditions-button-close-text-mobile {
+    .termsandconditions-button-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
@@ -7181,7 +7183,7 @@ body {
         padding: 0px;        
         transition: filter 0.15s ease;
     }
-    .termsandconditions-button-close-text-mobile:hover {
+    .termsandconditions-button-text-mobile:hover {
         filter: brightness(1.1);
     }
     /* CONTENEDOR */
@@ -7338,7 +7340,7 @@ body {
         padding: 0px;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER */
-    .termsandconditions-notification-button-stay-1-mobile {
+    .termsandconditions-notification-button-1-mobile {
         display: block;
         width: fit-content;
         box-sizing: border-box;
@@ -7353,13 +7355,13 @@ body {
         padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .termsandconditions-notification-button-stay-1-mobile:hover {
+    .termsandconditions-notification-button-1-mobile:hover {
         border-top-color:    #002921;
         border-left-color:   #002921;
         border-right-color:  #5CD6BE;
         border-bottom-color: #5CD6BE;
     }
-    .termsandconditions-notification-button-stay-2-mobile {
+    .termsandconditions-notification-button-2-mobile {
         display: block;
         width: fit-content;
         box-sizing: border-box;
@@ -7374,14 +7376,14 @@ body {
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
-    .termsandconditions-notification-button-stay-2-mobile:hover {
+    .termsandconditions-notification-button-2-mobile:hover {
         border-top-color:    #004739;
         border-left-color:   #004739;
         border-right-color:  #00A888;
         border-bottom-color: #00A888;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER -TEXTO */
-    .termsandconditions-notification-button-stay-text-mobile {
+    .termsandconditions-notification-button-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
@@ -7396,7 +7398,7 @@ body {
         cursor: pointer;
         transition: filter 0.15s ease;
     }
-    .termsandconditions-notification-button-stay-text-mobile:hover {
+    .termsandconditions-notification-button-text-mobile:hover {
         filter: brightness(1.1);
     }
 /* ======================================
@@ -7410,8 +7412,8 @@ body {
 .termsandconditions-notification-bar-mobile { display: block; }
 .termsandconditions-notification-information { display: none; }
 .termsandconditions-notification-information-mobile { display: block; }
-.termsandconditions-notification-button-stay-2 { display: none; }
-.termsandconditions-notification-button-stay-2-mobile { display: block; }
+.termsandconditions-notification-button-2 { display: none; }
+.termsandconditions-notification-button-2-mobile { display: block; }
 }
 @media (max-width: 360px) {
     .termsandconditions-title-mobile { font-size: 1.5rem; }
@@ -7420,6 +7422,7 @@ body {
     .termsandconditions-title-mobile { font-size: 1.3rem; }
     .termsandconditions-text-mobile { font-size: 0.8rem; }
 }
+
 
 
 /* ======================================
@@ -7481,7 +7484,7 @@ body {
     text-decoration: none;
 }
 /* BOTÓN CERRAR */
-.privacypolicy-button-close-1 {
+.privacypolicy-button-1 {
     display: flex;
     width: 40px;
     height: 40px;
@@ -7498,13 +7501,13 @@ body {
     padding: 0px;
     transition: border-color 0.15s ease;    
 }
-.privacypolicy-button-close-1:hover {
+.privacypolicy-button-1:hover {
     border-top-color:    #1f043d;
     border-left-color:   #1f043d;
     border-right-color:  #9857e3;
     border-bottom-color: #9857e3;
 }
-.privacypolicy-button-close-2 {
+.privacypolicy-button-2 {
     display: flex;
     width: 100%;
     height: 100%;
@@ -7521,14 +7524,14 @@ body {
     padding: 10px;
     transition: border-color 0.15s ease;    
 }
-.privacypolicy-button-close-2:hover {
+.privacypolicy-button-2:hover {
     border-top-color:    #370a6b;
     border-left-color:   #370a6b;
     border-right-color:  #742ec4;
     border-bottom-color: #742ec4;
 }
 /* BOTÓN - CERRAR - TEXTO */
-.privacypolicy-button-close-text {
+.privacypolicy-button-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
@@ -7541,7 +7544,7 @@ body {
     cursor: pointer;
     transition: filter 0.15s ease;    
 }
-.privacypolicy-button-close-text:hover {
+.privacypolicy-button-text:hover {
     filter: brightness(1.1);
 }
 /* CONTENEDOR */
@@ -7698,7 +7701,7 @@ body {
     padding: 0px;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER */
-.privacypolicy-notification-button-stay-1 {
+.privacypolicy-notification-button-1 {
     display: block;
     width: fit-content;
     box-sizing: border-box;
@@ -7713,13 +7716,13 @@ body {
     padding: 0px;
     transition: border-color 0.15s ease;
 }
-.privacypolicy-notification-button-stay-1:hover {
+.privacypolicy-notification-button-1:hover {
     border-top-color:    #002921;
     border-left-color:   #002921;
     border-right-color:  #5CD6BE;
     border-bottom-color: #5CD6BE;
 }
-.privacypolicy-notification-button-stay-2 {
+.privacypolicy-notification-button-2 {
     display: block;
     width: fit-content;
     box-sizing: border-box;
@@ -7734,14 +7737,14 @@ body {
     padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
-.privacypolicy-notification-button-stay-2:hover {
+.privacypolicy-notification-button-2:hover {
     border-top-color:    #004739;
     border-left-color:   #004739;
     border-right-color:  #00A888;
     border-bottom-color: #00A888;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
-.privacypolicy-notification-button-stay-text {
+.privacypolicy-notification-button-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
@@ -7756,7 +7759,7 @@ body {
     cursor: pointer;
     transition: filter 0.15s ease;
 }
-.privacypolicy-notification-button-stay-text:hover {
+.privacypolicy-notification-button-text:hover {
     filter: brightness(1.1);
 }
 /* ======================================
@@ -7770,8 +7773,8 @@ body {
 .privacypolicy-notification-bar-mobile { display: none; }
 .privacypolicy-notification-information { display: block; }
 .privacypolicy-notification-information-mobile { display: none; }
-.privacypolicy-notification-button-stay-2 { display: block; }
-.privacypolicy-notification-button-stay-2-mobile { display: none; }
+.privacypolicy-notification-button-2 { display: block; }
+.privacypolicy-notification-button-2-mobile { display: none; }
 /* ======================================
    RESPONSIVE: PRIVACY POLICY
 ====================================== */
@@ -7833,7 +7836,7 @@ body {
         text-decoration: none;
     }
     /* BOTÓN CERRAR */
-    .privacypolicy-button-close-1-mobile {
+    .privacypolicy-button-1-mobile {
         position: relative;
         display: flex;
         width: 35px;
@@ -7851,13 +7854,13 @@ body {
         padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .privacypolicy-button-close-1-mobile:hover {
+    .privacypolicy-button-1-mobile:hover {
         border-top-color:    #1f043d;
         border-left-color:   #1f043d;
         border-right-color:  #9857e3;
         border-bottom-color: #9857e3;
     }
-    .privacypolicy-button-close-2-mobile {
+    .privacypolicy-button-2-mobile {
         position: relative;
         display: flex;
         width: 100%;
@@ -7875,14 +7878,14 @@ body {
         padding: 10px;
         transition: border-color 0.15s ease;
     }
-    .privacypolicy-button-close-2-mobile:hover {
+    .privacypolicy-button-2-mobile:hover {
         border-top-color:    #370a6b;
         border-left-color:   #370a6b;
         border-right-color:  #742ec4;
         border-bottom-color: #742ec4;
     }
     /* BOTÓN CERRAR - TEXTO */
-    .privacypolicy-button-close-text-mobile {
+    .privacypolicy-button-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
@@ -7896,7 +7899,7 @@ body {
         padding: 0px;        
         transition: filter 0.15s ease;
     }
-    .privacypolicy-button-close-text-mobile:hover {
+    .privacypolicy-button-text-mobile:hover {
         filter: brightness(1.1);
     }
     /* CONTENEDOR */
@@ -8053,7 +8056,7 @@ body {
         padding: 0px;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER */
-    .privacypolicy-notification-button-stay-1-mobile {
+    .privacypolicy-notification-button-1-mobile {
         display: block;
         width: fit-content;
         box-sizing: border-box;
@@ -8068,13 +8071,13 @@ body {
         padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .privacypolicy-notification-button-stay-1-mobile:hover {
+    .privacypolicy-notification-button-1-mobile:hover {
         border-top-color:    #002921;
         border-left-color:   #002921;
         border-right-color:  #5CD6BE;
         border-bottom-color: #5CD6BE;
     }
-    .privacypolicy-notification-button-stay-2-mobile {
+    .privacypolicy-notification-button-2-mobile {
         display: block;
         width: fit-content;
         box-sizing: border-box;
@@ -8089,14 +8092,14 @@ body {
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
-    .privacypolicy-notification-button-stay-2-mobile:hover {
+    .privacypolicy-notification-button-2-mobile:hover {
         border-top-color:    #004739;
         border-left-color:   #004739;
         border-right-color:  #00A888;
         border-bottom-color: #00A888;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER -TEXTO */
-    .privacypolicy-notification-button-stay-text-mobile {
+    .privacypolicy-notification-button-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
@@ -8111,7 +8114,7 @@ body {
         cursor: pointer;
         transition: filter 0.15s ease;
     }
-    .privacypolicy-notification-button-stay-text-mobile:hover {
+    .privacypolicy-notification-button-text-mobile:hover {
         filter: brightness(1.1);
     }
 /* ======================================
@@ -8125,8 +8128,8 @@ body {
 .privacypolicy-notification-bar-mobile { display: block; }
 .privacypolicy-notification-information { display: none; }
 .privacypolicy-notification-information-mobile { display: block; }
-.privacypolicy-notification-button-stay-2 { display: none; }
-.privacypolicy-notification-button-stay-2-mobile { display: block; }
+.privacypolicy-notification-button-2 { display: none; }
+.privacypolicy-notification-button-2-mobile { display: block; }
 }
 @media (max-width: 360px) {
     .privacypolicy-title-mobile { font-size: 1.5rem; }
@@ -8135,6 +8138,7 @@ body {
     .privacypolicy-title-mobile { font-size: 1.3rem; }
     .privacypolicy-text-mobile { font-size: 0.8rem; }
 }
+
 
 
 /* ======================================
@@ -8196,7 +8200,7 @@ body {
     text-decoration: none;
 }
 /* BOTÓN CERRAR */
-.cookiepolicy-button-close-1 {
+.cookiepolicy-button-1 {
     display: flex;
     width: 40px;
     height: 40px;
@@ -8213,13 +8217,13 @@ body {
     padding: 0px;
     transition: border-color 0.15s ease;    
 }
-.cookiepolicy-button-close-1:hover {
+.cookiepolicy-button-1:hover {
     border-top-color:    #1f043d;
     border-left-color:   #1f043d;
     border-right-color:  #9857e3;
     border-bottom-color: #9857e3;
 }
-.cookiepolicy-button-close-2 {
+.cookiepolicy-button-2 {
     display: flex;
     width: 100%;
     height: 100%;
@@ -8236,14 +8240,14 @@ body {
     padding: 10px;
     transition: border-color 0.15s ease;    
 }
-.cookiepolicy-button-close-2:hover {
+.cookiepolicy-button-2:hover {
     border-top-color:    #370a6b;
     border-left-color:   #370a6b;
     border-right-color:  #742ec4;
     border-bottom-color: #742ec4;
 }
 /* BOTÓN - CERRAR - TEXTO */
-.cookiepolicy-button-close-text {
+.cookiepolicy-button-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
@@ -8256,7 +8260,7 @@ body {
     cursor: pointer;
     transition: filter 0.15s ease;    
 }
-.cookiepolicy-button-close-text:hover {
+.cookiepolicy-button-text:hover {
     filter: brightness(1.1);
 }
 /* CONTENEDOR */
@@ -8413,7 +8417,7 @@ body {
     padding: 0px;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER */
-.cookiepolicy-notification-button-stay-1 {
+.cookiepolicy-notification-button-1 {
     display: block;
     width: fit-content;
     box-sizing: border-box;
@@ -8428,13 +8432,13 @@ body {
     padding: 0px;
     transition: border-color 0.15s ease;
 }
-.cookiepolicy-notification-button-stay-1:hover {
+.cookiepolicy-notification-button-1:hover {
     border-top-color:    #002921;
     border-left-color:   #002921;
     border-right-color:  #5CD6BE;
     border-bottom-color: #5CD6BE;
 }
-.cookiepolicy-notification-button-stay-2 {
+.cookiepolicy-notification-button-2 {
     display: block;
     width: fit-content;
     box-sizing: border-box;
@@ -8449,14 +8453,14 @@ body {
     padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
-.cookiepolicy-notification-button-stay-2:hover {
+.cookiepolicy-notification-button-2:hover {
     border-top-color:    #004739;
     border-left-color:   #004739;
     border-right-color:  #00A888;
     border-bottom-color: #00A888;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
-.cookiepolicy-notification-button-stay-text {
+.cookiepolicy-notification-button-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
@@ -8471,7 +8475,7 @@ body {
     cursor: pointer;
     transition: filter 0.15s ease;
 }
-.cookiepolicy-notification-button-stay-text:hover {
+.cookiepolicy-notification-button-text:hover {
     filter: brightness(1.1);
 }
 /* ======================================
@@ -8485,8 +8489,8 @@ body {
 .cookiepolicy-notification-bar-mobile { display: none; }
 .cookiepolicy-notification-information { display: block; }
 .cookiepolicy-notification-information-mobile { display: none; }
-.cookiepolicy-notification-button-stay-2 { display: block; }
-.cookiepolicy-notification-button-stay-2-mobile { display: none; }
+.cookiepolicy-notification-button-2 { display: block; }
+.cookiepolicy-notification-button-2-mobile { display: none; }
 /* ======================================
    RESPONSIVE: COOKIE POLICY
 ====================================== */
@@ -8548,7 +8552,7 @@ body {
         text-decoration: none;
     }
     /* BOTÓN CERRAR */
-    .cookiepolicy-button-close-1-mobile {
+    .cookiepolicy-button-1-mobile {
         position: relative;
         display: flex;
         width: 35px;
@@ -8566,13 +8570,13 @@ body {
         padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .cookiepolicy-button-close-1-mobile:hover {
+    .cookiepolicy-button-1-mobile:hover {
         border-top-color:    #1f043d;
         border-left-color:   #1f043d;
         border-right-color:  #9857e3;
         border-bottom-color: #9857e3;
     }
-    .cookiepolicy-button-close-2-mobile {
+    .cookiepolicy-button-2-mobile {
         position: relative;
         display: flex;
         width: 100%;
@@ -8590,14 +8594,14 @@ body {
         padding: 10px;
         transition: border-color 0.15s ease;
     }
-    .cookiepolicy-button-close-2-mobile:hover {
+    .cookiepolicy-button-2-mobile:hover {
         border-top-color:    #370a6b;
         border-left-color:   #370a6b;
         border-right-color:  #742ec4;
         border-bottom-color: #742ec4;
     }
     /* BOTÓN CERRAR - TEXTO */
-    .cookiepolicy-button-close-text-mobile {
+    .cookiepolicy-button-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
@@ -8611,7 +8615,7 @@ body {
         padding: 0px;        
         transition: filter 0.15s ease;
     }
-    .cookiepolicy-button-close-text-mobile:hover {
+    .cookiepolicy-button-text-mobile:hover {
         filter: brightness(1.1);
     }
     /* CONTENEDOR */
@@ -8768,7 +8772,7 @@ body {
         padding: 0px;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER */
-    .cookiepolicy-notification-button-stay-1-mobile {
+    .cookiepolicy-notification-button-1-mobile {
         display: block;
         width: fit-content;
         box-sizing: border-box;
@@ -8783,13 +8787,13 @@ body {
         padding: 0px;
         transition: border-color 0.15s ease;
     }
-    .cookiepolicy-notification-button-stay-1-mobile:hover {
+    .cookiepolicy-notification-button-1-mobile:hover {
         border-top-color:    #002921;
         border-left-color:   #002921;
         border-right-color:  #5CD6BE;
         border-bottom-color: #5CD6BE;
     }
-    .cookiepolicy-notification-button-stay-2-mobile {
+    .cookiepolicy-notification-button-2-mobile {
         display: block;
         width: fit-content;
         box-sizing: border-box;
@@ -8804,14 +8808,14 @@ body {
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
-    .cookiepolicy-notification-button-stay-2-mobile:hover {
+    .cookiepolicy-notification-button-2-mobile:hover {
         border-top-color:    #004739;
         border-left-color:   #004739;
         border-right-color:  #00A888;
         border-bottom-color: #00A888;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER -TEXTO */
-    .cookiepolicy-notification-button-stay-text-mobile {
+    .cookiepolicy-notification-button-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
@@ -8826,7 +8830,7 @@ body {
         cursor: pointer;
         transition: filter 0.15s ease;
     }
-    .cookiepolicy-notification-button-stay-text-mobile:hover {
+    .cookiepolicy-notification-button-text-mobile:hover {
         filter: brightness(1.1);
     }
 /* ======================================
@@ -8840,8 +8844,8 @@ body {
 .cookiepolicy-notification-bar-mobile { display: block; }
 .cookiepolicy-notification-information { display: none; }
 .cookiepolicy-notification-information-mobile { display: block; }
-.cookiepolicy-notification-button-stay-2 { display: none; }
-.cookiepolicy-notification-button-stay-2-mobile { display: block; }
+.cookiepolicy-notification-button-2 { display: none; }
+.cookiepolicy-notification-button-2-mobile { display: block; }
 }
 @media (max-width: 360px) {
     .cookiepolicy-title-mobile { font-size: 1.5rem; }
@@ -8850,6 +8854,9 @@ body {
     .cookiepolicy-title-mobile { font-size: 1.3rem; }
     .cookiepolicy-text-mobile { font-size: 0.8rem; }
 }
+
+
+
 
 
 
