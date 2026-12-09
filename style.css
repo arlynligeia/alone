@@ -255,7 +255,7 @@ body {
     border: transparent !important;
     border-radius: 0px;
     margin: 250px auto 50px auto;
-    padding: 30px;
+    padding: 30px 0px;
 }
 /* INFORMACIÓN */
 .home-information {
@@ -387,7 +387,7 @@ body {
         border: transparent !important;
         border-radius: 0px;
         margin: 400px auto 50px auto;
-        padding: 20px;
+        padding: 20px 0px;
     }
     /* INFORMACIÓN */
     .home-information-mobile {
@@ -511,6 +511,13 @@ body {
 }
 
 
+
+
+
+
+
+
+
 /* ======================================
    SOCIALMEDIA - PC
 ====================================== */
@@ -554,8 +561,8 @@ body {
     transition: background 0.15s ease, border-color 0.15s ease;
 }
 .socialmedia-icon:hover {
-    background: rgba(255, 113, 206, 0.15);
-    border-color: #FF71CE;
+    background: rgba(0, 255, 255, 0.15);
+    border-color: #00FFFF;
 }
 .socialmedia-link {
     display: block;
@@ -576,7 +583,7 @@ body {
     display: block;
     width: 64px;
     height: 48px;
-    background: #C94FA8;
+    background: #00B8B8;
     clip-path: polygon(0 4px, 4px 0, 24px 0, 28px 4px, 60px 4px, 64px 8px, 64px 48px, 0 48px);
     transition: filter 0.15s ease;
 }
@@ -584,7 +591,7 @@ body {
     position: absolute;
     inset: 0;
     content: "";
-    background: #FF71CE;
+    background: #00FFFF;
     clip-path: polygon(2px 5px, 4px 2px, 23px 2px, 27px 6px, 59px 6px, 62px 9px, 62px 46px, 2px 46px);
 }
 .socialmedia-folder::after {
@@ -595,9 +602,9 @@ body {
     height: 32px;
     box-sizing: border-box;
     content: "";
-    background: #FFB3E6;
-    border-top: 2px solid #C94FA8;
-    box-shadow: inset 2px 2px 0 #FFE6F5, inset -2px -2px 0 #FF9DDB;
+    background: #A8FFFF;
+    border-top: 2px solid #00B8B8;
+    box-shadow: inset 2px 2px 0 #FFFFFF, inset -2px -2px 0 #7FFFD4;
 }
 .socialmedia-link:hover .socialmedia-folder {
     filter: brightness(1.2);
@@ -607,7 +614,7 @@ body {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 0.8rem;
-    color: #FF71CE !important;
+    color: #00FFFF !important;
     text-decoration: none;
     text-transform: uppercase;
     text-align: center;
@@ -666,8 +673,8 @@ body {
         transition: background 0.15s ease, border-color 0.15s ease;
     }
     .socialmedia-icon-mobile:hover {
-        background: rgba(255, 113, 206, 0.15);
-        border-color: #FF71CE;
+        background: rgba(0, 255, 255, 0.15);
+        border-color: #00FFFF;
     }
     .socialmedia-link-mobile {
         display: block;
@@ -688,7 +695,7 @@ body {
         display: block;
         width: 64px;
         height: 48px;
-        background: #C94FA8;
+        background: #00B8B8;
         margin: -6px -8px;
         clip-path: polygon(0 4px, 4px 0, 24px 0, 28px 4px, 60px 4px, 64px 8px, 64px 48px, 0 48px);
         transition: filter 0.15s ease;
@@ -697,7 +704,7 @@ body {
         position: absolute;
         inset: 0;
         content: "";
-        background: #FF71CE;
+        background: #00FFFF;
         clip-path: polygon(2px 5px, 4px 2px, 23px 2px, 27px 6px, 59px 6px, 62px 9px, 62px 46px, 2px 46px);
     }
     .socialmedia-folder-mobile::after {
@@ -708,9 +715,9 @@ body {
         height: 32px;
         box-sizing: border-box;
         content: "";
-        background: #FFB3E6;
-        border-top: 2px solid #C94FA8;
-        box-shadow: inset 2px 2px 0 #FFE6F5, inset -2px -2px 0 #FF9DDB;
+        background: #A8FFFF;
+        border-top: 2px solid #00B8B8;
+        box-shadow: inset 2px 2px 0 #FFFFFF, inset -2px -2px 0 #7FFFD4;
     }
     .socialmedia-link-mobile:hover .socialmedia-folder-mobile {
         filter: brightness(1.2);
@@ -719,7 +726,7 @@ body {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 0.6rem;
-        color: #FF71CE !important;
+        color: #00FFFF !important;
         text-decoration: none;
         text-transform: uppercase;
         text-align: center;
