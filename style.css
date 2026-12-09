@@ -6776,9 +6776,9 @@ body {
     justify-content: center;
     align-items: center;
     background: transparent !important;
-    border-top:    2px solid #9857e3;
-    border-left:   2px solid #9857e3;
-    border-right:  2px solid #1f043d;
+    border-top: 2px solid #9857e3;
+    border-left: 2px solid #9857e3;
+    border-right: 2px solid #1f043d;
     border-bottom: 2px solid #1f043d;
     border-radius: 0px;
     margin: 0px;
@@ -6786,9 +6786,9 @@ body {
     transition: border-color 0.15s ease;    
 }
 .termsandconditions-button-1:hover {
-    border-top-color:    #1f043d;
-    border-left-color:   #1f043d;
-    border-right-color:  #9857e3;
+    border-top-color: #1f043d;
+    border-left-color: #1f043d;
+    border-right-color: #9857e3;
     border-bottom-color: #9857e3;
 }
 .termsandconditions-button-2 {
@@ -6798,20 +6798,20 @@ body {
     box-sizing: border-box;
     justify-content: center;
     align-items: center;
-    background: #5411a2;
-    border-top:    2px solid #742ec4;
-    border-left:   2px solid #742ec4;
-    border-right:  2px solid #370a6b;
+    background: #5411a2 !important;
+    border-top: 2px solid #742ec4;
+    border-left: 2px solid #742ec4;
+    border-right: 2px solid #370a6b;
     border-bottom: 2px solid #370a6b;
     border-radius: 0px;
     margin: 0px;
     padding: 10px;
-    transition: border-color 0.15s ease;    
+    transition: border-color 0.15s ease;  
 }
 .termsandconditions-button-2:hover {
-    border-top-color:    #370a6b;
-    border-left-color:   #370a6b;
-    border-right-color:  #742ec4;
+    border-top-color: #370a6b;
+    border-left-color: #370a6b;
+    border-right-color: #742ec4;
     border-bottom-color: #742ec4;
 }
 /* BOTÓN - CERRAR - TEXTO */
@@ -6819,14 +6819,17 @@ body {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
+    font-weight: bold;
     color: white !important;
+    background: transparent;
+    border: none;
     text-decoration: none;
     text-transform: uppercase;
-    line-height: 1;
+    text-align: center;
     margin: 0px;
-    padding: 0px;    
+    padding: 0px;
     cursor: pointer;
-    transition: filter 0.15s ease;    
+    transition: filter 0.15s ease; 
 }
 .termsandconditions-button-text:hover {
     filter: brightness(1.1);
@@ -6986,14 +6989,15 @@ body {
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER */
 .termsandconditions-notification-button-1 {
-    display: block;
+    display: flex;
     width: fit-content;
     box-sizing: border-box;
+    justify-content: center;
     align-items: center;
     background: transparent !important;
-    border-top:    2px solid #5CD6BE;
-    border-left:   2px solid #5CD6BE;
-    border-right:  2px solid #002921;
+    border-top: 2px solid #5CD6BE;
+    border-left: 2px solid #5CD6BE;
+    border-right: 2px solid #002921;
     border-bottom: 2px solid #002921;
     border-radius: 0px;
     margin: 0px auto;
@@ -7001,20 +7005,22 @@ body {
     transition: border-color 0.15s ease;
 }
 .termsandconditions-notification-button-1:hover {
-    border-top-color:    #002921;
-    border-left-color:   #002921;
-    border-right-color:  #5CD6BE;
+    border-top-color: #002921;
+    border-left-color: #002921;
+    border-right-color: #5CD6BE;
     border-bottom-color: #5CD6BE;
 }
 .termsandconditions-notification-button-2 {
-    display: block;
-    width: fit-content;
+    display: flex;
+    width: 100%;
+    height: 100%;
     box-sizing: border-box;
+    justify-content: center;
     align-items: center;
     background: #1EB76C !important;
-    border-top:    2px solid #00A888;
-    border-left:   2px solid #00A888;
-    border-right:  2px solid #004739;
+    border-top: 2px solid #00A888;
+    border-left: 2px solid #00A888;
+    border-right: 2px solid #004739;
     border-bottom: 2px solid #004739;
     border-radius: 0px;
     margin: 0px;
@@ -7022,9 +7028,9 @@ body {
     transition: border-color 0.15s ease;
 }
 .termsandconditions-notification-button-2:hover {
-    border-top-color:    #004739;
-    border-left-color:   #004739;
-    border-right-color:  #00A888;
+    border-top-color: #004739;
+    border-left-color: #004739;
+    border-right-color: #00A888;
     border-bottom-color: #00A888;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
@@ -7032,14 +7038,14 @@ body {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
-    font-weight: bold;
     color: #211D53 !important;
-    text-decoration: none;
+    background: transparent;
+    border: none;
     text-transform: uppercase;
     text-align: center;
     line-height: 1;
     margin: 0px;
-    padding: 0px;    
+    padding: 0px;
     cursor: pointer;
     transition: filter 0.15s ease;
 }
@@ -7129,9 +7135,9 @@ body {
         justify-content: center;
         align-items: center;
         background: transparent !important;
-        border-top:    2px solid #9857e3;
-        border-left:   2px solid #9857e3;
-        border-right:  2px solid #1f043d;
+        border-top: 2px solid #9857e3;
+        border-left: 2px solid #9857e3;
+        border-right: 2px solid #1f043d;
         border-bottom: 2px solid #1f043d;
         border-radius: 0px;
         margin: 0px;
@@ -7139,9 +7145,9 @@ body {
         transition: border-color 0.15s ease;
     }
     .termsandconditions-button-1-mobile:hover {
-        border-top-color:    #1f043d;
-        border-left-color:   #1f043d;
-        border-right-color:  #9857e3;
+        border-top-color: #1f043d;
+        border-left-color: #1f043d;
+        border-right-color: #9857e3;
         border-bottom-color: #9857e3;
     }
     .termsandconditions-button-2-mobile {
@@ -7153,9 +7159,9 @@ body {
         justify-content: center;
         align-items: center;
         background: #5411a2 !important;
-        border-top:    2px solid #742ec4;
-        border-left:   2px solid #742ec4;
-        border-right:  2px solid #370a6b;
+        border-top: 2px solid #742ec4;
+        border-left: 2px solid #742ec4;
+        border-right: 2px solid #370a6b;
         border-bottom: 2px solid #370a6b;
         border-radius: 0px;
         margin: 0px;
@@ -7163,9 +7169,9 @@ body {
         transition: border-color 0.15s ease;
     }
     .termsandconditions-button-2-mobile:hover {
-        border-top-color:    #370a6b;
-        border-left-color:   #370a6b;
-        border-right-color:  #742ec4;
+        border-top-color: #370a6b;
+        border-left-color: #370a6b;
+        border-right-color: #742ec4;
         border-bottom-color: #742ec4;
     }
     /* BOTÓN CERRAR - TEXTO */
@@ -7173,14 +7179,14 @@ body {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
-        font-weight: bold;
         color: white !important;
+        background: transparent;
+        border: none;
         text-decoration: none;
         text-transform: uppercase;
         text-align: center;
         line-height: 1;
-        margin: 0px;
-        padding: 0px;        
+        cursor: pointer;
         transition: filter 0.15s ease;
     }
     .termsandconditions-button-text-mobile:hover {
@@ -7341,45 +7347,48 @@ body {
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER */
     .termsandconditions-notification-button-1-mobile {
-        display: block;
+        display: flex;
         width: fit-content;
         box-sizing: border-box;
+        justify-content: center;
         align-items: center;
         background: transparent !important;
-        border-top:    2px solid #5CD6BE;
-        border-left:   2px solid #5CD6BE;
-        border-right:  2px solid #002921;
+        border-top: 2px solid #5CD6BE;
+        border-left: 2px solid #5CD6BE;
+        border-right: 2px solid #002921;
         border-bottom: 2px solid #002921;
         border-radius: 0px;
-        margin: 0px auto;
-        padding: 0px;
+        margin: 0 auto;
+        padding: 0;
         transition: border-color 0.15s ease;
     }
     .termsandconditions-notification-button-1-mobile:hover {
-        border-top-color:    #002921;
-        border-left-color:   #002921;
-        border-right-color:  #5CD6BE;
+        border-top-color: #002921;
+        border-left-color: #002921;
+        border-right-color: #5CD6BE;
         border-bottom-color: #5CD6BE;
     }
     .termsandconditions-notification-button-2-mobile {
-        display: block;
-        width: fit-content;
+        display: flex;
+        width: 100%;
+        height: 100%;
         box-sizing: border-box;
+        justify-content: center;
         align-items: center;
         background: #1EB76C !important;
-        border-top:    2px solid #00A888;
-        border-left:   2px solid #00A888;
-        border-right:  2px solid #004739;
+        border-top: 2px solid #00A888;
+        border-left: 2px solid #00A888;
+        border-right: 2px solid #004739;
         border-bottom: 2px solid #004739;
         border-radius: 0px;
-        margin: 0px;
+        margin: 0;
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
     .termsandconditions-notification-button-2-mobile:hover {
-        border-top-color:    #004739;
-        border-left-color:   #004739;
-        border-right-color:  #00A888;
+        border-top-color: #004739;
+        border-left-color: #004739;
+        border-right-color: #00A888;
         border-bottom-color: #00A888;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER -TEXTO */
@@ -7387,14 +7396,13 @@ body {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
-        font-weight: bold;     
         color: #211D53 !important;
+        background: transparent;
+        border: none;
         text-decoration: none;
         text-transform: uppercase;
         text-align: center;
         line-height: 1;
-        margin: 0px;
-        padding: 0px;        
         cursor: pointer;
         transition: filter 0.15s ease;
     }
@@ -7492,9 +7500,9 @@ body {
     justify-content: center;
     align-items: center;
     background: transparent !important;
-    border-top:    2px solid #9857e3;
-    border-left:   2px solid #9857e3;
-    border-right:  2px solid #1f043d;
+    border-top: 2px solid #9857e3;
+    border-left: 2px solid #9857e3;
+    border-right: 2px solid #1f043d;
     border-bottom: 2px solid #1f043d;
     border-radius: 0px;
     margin: 0px;
@@ -7502,9 +7510,9 @@ body {
     transition: border-color 0.15s ease;    
 }
 .privacypolicy-button-1:hover {
-    border-top-color:    #1f043d;
-    border-left-color:   #1f043d;
-    border-right-color:  #9857e3;
+    border-top-color: #1f043d;
+    border-left-color: #1f043d;
+    border-right-color: #9857e3;
     border-bottom-color: #9857e3;
 }
 .privacypolicy-button-2 {
@@ -7514,20 +7522,20 @@ body {
     box-sizing: border-box;
     justify-content: center;
     align-items: center;
-    background: #5411a2;
-    border-top:    2px solid #742ec4;
-    border-left:   2px solid #742ec4;
-    border-right:  2px solid #370a6b;
+    background: #5411a2 !important;
+    border-top: 2px solid #742ec4;
+    border-left: 2px solid #742ec4;
+    border-right: 2px solid #370a6b;
     border-bottom: 2px solid #370a6b;
     border-radius: 0px;
     margin: 0px;
     padding: 10px;
-    transition: border-color 0.15s ease;    
+    transition: border-color 0.15s ease;  
 }
 .privacypolicy-button-2:hover {
-    border-top-color:    #370a6b;
-    border-left-color:   #370a6b;
-    border-right-color:  #742ec4;
+    border-top-color: #370a6b;
+    border-left-color: #370a6b;
+    border-right-color: #742ec4;
     border-bottom-color: #742ec4;
 }
 /* BOTÓN - CERRAR - TEXTO */
@@ -7535,14 +7543,17 @@ body {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
+    font-weight: bold;
     color: white !important;
+    background: transparent;
+    border: none;
     text-decoration: none;
     text-transform: uppercase;
-    line-height: 1;
+    text-align: center;
     margin: 0px;
-    padding: 0px;    
+    padding: 0px;
     cursor: pointer;
-    transition: filter 0.15s ease;    
+    transition: filter 0.15s ease; 
 }
 .privacypolicy-button-text:hover {
     filter: brightness(1.1);
@@ -7702,14 +7713,15 @@ body {
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER */
 .privacypolicy-notification-button-1 {
-    display: block;
+    display: flex;
     width: fit-content;
     box-sizing: border-box;
+    justify-content: center;
     align-items: center;
     background: transparent !important;
-    border-top:    2px solid #5CD6BE;
-    border-left:   2px solid #5CD6BE;
-    border-right:  2px solid #002921;
+    border-top: 2px solid #5CD6BE;
+    border-left: 2px solid #5CD6BE;
+    border-right: 2px solid #002921;
     border-bottom: 2px solid #002921;
     border-radius: 0px;
     margin: 0px auto;
@@ -7717,20 +7729,22 @@ body {
     transition: border-color 0.15s ease;
 }
 .privacypolicy-notification-button-1:hover {
-    border-top-color:    #002921;
-    border-left-color:   #002921;
-    border-right-color:  #5CD6BE;
+    border-top-color: #002921;
+    border-left-color: #002921;
+    border-right-color: #5CD6BE;
     border-bottom-color: #5CD6BE;
 }
 .privacypolicy-notification-button-2 {
-    display: block;
-    width: fit-content;
+    display: flex;
+    width: 100%;
+    height: 100%;
     box-sizing: border-box;
+    justify-content: center;
     align-items: center;
     background: #1EB76C !important;
-    border-top:    2px solid #00A888;
-    border-left:   2px solid #00A888;
-    border-right:  2px solid #004739;
+    border-top: 2px solid #00A888;
+    border-left: 2px solid #00A888;
+    border-right: 2px solid #004739;
     border-bottom: 2px solid #004739;
     border-radius: 0px;
     margin: 0px;
@@ -7738,9 +7752,9 @@ body {
     transition: border-color 0.15s ease;
 }
 .privacypolicy-notification-button-2:hover {
-    border-top-color:    #004739;
-    border-left-color:   #004739;
-    border-right-color:  #00A888;
+    border-top-color: #004739;
+    border-left-color: #004739;
+    border-right-color: #00A888;
     border-bottom-color: #00A888;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
@@ -7748,14 +7762,14 @@ body {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
-    font-weight: bold;
     color: #211D53 !important;
-    text-decoration: none;
+    background: transparent;
+    border: none;
     text-transform: uppercase;
     text-align: center;
     line-height: 1;
     margin: 0px;
-    padding: 0px;    
+    padding: 0px;
     cursor: pointer;
     transition: filter 0.15s ease;
 }
@@ -7845,9 +7859,9 @@ body {
         justify-content: center;
         align-items: center;
         background: transparent !important;
-        border-top:    2px solid #9857e3;
-        border-left:   2px solid #9857e3;
-        border-right:  2px solid #1f043d;
+        border-top: 2px solid #9857e3;
+        border-left: 2px solid #9857e3;
+        border-right: 2px solid #1f043d;
         border-bottom: 2px solid #1f043d;
         border-radius: 0px;
         margin: 0px;
@@ -7855,9 +7869,9 @@ body {
         transition: border-color 0.15s ease;
     }
     .privacypolicy-button-1-mobile:hover {
-        border-top-color:    #1f043d;
-        border-left-color:   #1f043d;
-        border-right-color:  #9857e3;
+        border-top-color: #1f043d;
+        border-left-color: #1f043d;
+        border-right-color: #9857e3;
         border-bottom-color: #9857e3;
     }
     .privacypolicy-button-2-mobile {
@@ -7869,9 +7883,9 @@ body {
         justify-content: center;
         align-items: center;
         background: #5411a2 !important;
-        border-top:    2px solid #742ec4;
-        border-left:   2px solid #742ec4;
-        border-right:  2px solid #370a6b;
+        border-top: 2px solid #742ec4;
+        border-left: 2px solid #742ec4;
+        border-right: 2px solid #370a6b;
         border-bottom: 2px solid #370a6b;
         border-radius: 0px;
         margin: 0px;
@@ -7879,9 +7893,9 @@ body {
         transition: border-color 0.15s ease;
     }
     .privacypolicy-button-2-mobile:hover {
-        border-top-color:    #370a6b;
-        border-left-color:   #370a6b;
-        border-right-color:  #742ec4;
+        border-top-color: #370a6b;
+        border-left-color: #370a6b;
+        border-right-color: #742ec4;
         border-bottom-color: #742ec4;
     }
     /* BOTÓN CERRAR - TEXTO */
@@ -7889,14 +7903,14 @@ body {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
-        font-weight: bold;
         color: white !important;
+        background: transparent;
+        border: none;
         text-decoration: none;
         text-transform: uppercase;
         text-align: center;
         line-height: 1;
-        margin: 0px;
-        padding: 0px;        
+        cursor: pointer;
         transition: filter 0.15s ease;
     }
     .privacypolicy-button-text-mobile:hover {
@@ -8057,45 +8071,48 @@ body {
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER */
     .privacypolicy-notification-button-1-mobile {
-        display: block;
+        display: flex;
         width: fit-content;
         box-sizing: border-box;
+        justify-content: center;
         align-items: center;
         background: transparent !important;
-        border-top:    2px solid #5CD6BE;
-        border-left:   2px solid #5CD6BE;
-        border-right:  2px solid #002921;
+        border-top: 2px solid #5CD6BE;
+        border-left: 2px solid #5CD6BE;
+        border-right: 2px solid #002921;
         border-bottom: 2px solid #002921;
         border-radius: 0px;
-        margin: 0px auto;
-        padding: 0px;
+        margin: 0 auto;
+        padding: 0;
         transition: border-color 0.15s ease;
     }
     .privacypolicy-notification-button-1-mobile:hover {
-        border-top-color:    #002921;
-        border-left-color:   #002921;
-        border-right-color:  #5CD6BE;
+        border-top-color: #002921;
+        border-left-color: #002921;
+        border-right-color: #5CD6BE;
         border-bottom-color: #5CD6BE;
     }
     .privacypolicy-notification-button-2-mobile {
-        display: block;
-        width: fit-content;
+        display: flex;
+        width: 100%;
+        height: 100%;
         box-sizing: border-box;
+        justify-content: center;
         align-items: center;
         background: #1EB76C !important;
-        border-top:    2px solid #00A888;
-        border-left:   2px solid #00A888;
-        border-right:  2px solid #004739;
+        border-top: 2px solid #00A888;
+        border-left: 2px solid #00A888;
+        border-right: 2px solid #004739;
         border-bottom: 2px solid #004739;
         border-radius: 0px;
-        margin: 0px;
+        margin: 0;
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
     .privacypolicy-notification-button-2-mobile:hover {
-        border-top-color:    #004739;
-        border-left-color:   #004739;
-        border-right-color:  #00A888;
+        border-top-color: #004739;
+        border-left-color: #004739;
+        border-right-color: #00A888;
         border-bottom-color: #00A888;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER -TEXTO */
@@ -8103,14 +8120,13 @@ body {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
-        font-weight: bold;     
         color: #211D53 !important;
+        background: transparent;
+        border: none;
         text-decoration: none;
         text-transform: uppercase;
         text-align: center;
         line-height: 1;
-        margin: 0px;
-        padding: 0px;        
         cursor: pointer;
         transition: filter 0.15s ease;
     }
@@ -8138,7 +8154,6 @@ body {
     .privacypolicy-title-mobile { font-size: 1.3rem; }
     .privacypolicy-text-mobile { font-size: 0.8rem; }
 }
-
 
 
 
@@ -8202,8 +8217,6 @@ body {
     color: white !important;
     text-decoration: none;
 }
-
-
 /* BOTÓN CERRAR */
 .cookiepolicy-button-1 {
     display: flex;
