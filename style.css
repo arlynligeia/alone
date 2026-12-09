@@ -256,7 +256,7 @@ body {
     background: transparent !important;
     border: transparent !important;
     border-radius: 0px;
-    margin: 250px auto 50px auto;
+    margin: 350px auto 50px auto;
     padding: 0px;
 }
 /* INFORMACIÓN */
@@ -388,7 +388,7 @@ body {
         background: transparent !important;
         border: transparent !important;
         border-radius: 0px;
-        margin: 400px auto 50px auto;
+        margin: 450px auto 50px auto;
         padding: 0px;
     }
     /* INFORMACIÓN */
@@ -734,9 +734,6 @@ body {
     .socialmedia-container { display: none; }
     .socialmedia-container-mobile { display: block; }
 }
-
-
-
 
 
 
@@ -1571,6 +1568,7 @@ body {
     .projectdetails-title-mobile { font-size: 1.3rem; }
     .projectdetails-text-mobile { font-size: 0.8rem; }
 }
+
 
 
 /* ======================================
@@ -3076,16 +3074,16 @@ body {
 /* ======================================
    CONTROL
 ====================================== */
-.synopsis-container-1 { display: block; }
-.synopsis-container-1-mobile { display: none; }
-.synopsis-notification-1 { display: block; }
-.synopsis-notification-1-mobile { display: none; }
-.synopsis-notification-bar { display: block; }
-.synopsis-notification-bar-mobile { display: none; }
-.synopsis-notification-information { display: block; }
-.synopsis-notification-information-mobile { display: none; }
-.synopsis-notification-button-2 { display: block; }
-.synopsis-notification-button-2-mobile { display: none; }
+.synopsis-container-1-mobile { display: block; }
+.synopsis-container-1 { display: none; }
+.synopsis-notification-1-mobile { display: block; }
+.synopsis-notification-1 { display: none; }
+.synopsis-notification-bar-mobile { display: block; }
+.synopsis-notification-bar { display: none; }
+.synopsis-notification-information-mobile { display: block; }
+.synopsis-notification-information { display: none; }
+.synopsis-notification-button-2-mobile { display: block; }
+.synopsis-notification-button-2 { display: none; }
 }
 @media (max-width: 360px) {
     .synopsis-title-mobile { font-size: 1.5rem; }
@@ -3914,16 +3912,16 @@ body {
 /* ======================================
    CONTROL
 ====================================== */
-.distribution-container-1 { display: block; }
-.distribution-container-1-mobile { display: none; }
-.distribution-notification-1 { display: block; }
-.distribution-notification-1-mobile { display: none; }
-.distribution-notification-bar { display: block; }
-.distribution-notification-bar-mobile { display: none; }
-.distribution-notification-information { display: block; }
-.distribution-notification-information-mobile { display: none; }
-.distribution-notification-button-2 { display: block; }
-.distribution-notification-button-2-mobile { display: none; }
+.distribution-container-1-mobile { display: block; }
+.distribution-container-1 { display: none; }
+.distribution-notification-1-mobile { display: block; }
+.distribution-notification-1 { display: none; }
+.distribution-notification-bar-mobile { display: block; }
+.distribution-notification-bar { display: none; }
+.distribution-notification-information-mobile { display: block; }
+.distribution-notification-information { display: none; }
+.distribution-notification-button-2-mobile { display: block; }
+.distribution-notification-button-2 { display: none; }
 }
 @media (max-width: 360px) {
     .distribution-title-mobile { font-size: 1.5rem; }
@@ -4362,7 +4360,7 @@ body {
         border-right:  2px solid #430566;
         border-bottom: 2px solid #430566;
         border-radius: 0px;
-        margin: 40px auto 40px auto;
+        margin: 80px auto 40px auto;
         padding: 0px;
     }
     .financing-container-2-mobile {
@@ -4772,6 +4770,7 @@ body {
     .financing-title-mobile { font-size: 1.3rem; }
     .financing-text-mobile { font-size: 0.8rem; }
 }
+
 
 
 /* ======================================
@@ -6318,7 +6317,7 @@ body {
     .crowdfunding-title-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
-        font-size: 2rem;
+        font-size: 1.5rem;
         color: white !important;
         text-decoration: none;
         text-transform: uppercase;
@@ -6697,6 +6696,17 @@ body {
 }
 
 
+
+
+
+
+
+
+
+
+
+
+
 /* ======================================
    TERMS AND CONDITIONS - PC
 ====================================== */
@@ -7061,7 +7071,7 @@ body {
         border-right:  2px solid #430566;
         border-bottom: 2px solid #430566;
         border-radius: 0px;
-        margin: 40px auto 40px auto;
+        margin: 80px auto 40px auto;
         padding: 0px;
     }
     .termsandconditions-container-2-mobile {
@@ -7776,7 +7786,7 @@ body {
         border-right:  2px solid #430566;
         border-bottom: 2px solid #430566;
         border-radius: 0px;
-        margin: 40px auto 40px auto;
+        margin: 80px auto 40px auto;
         padding: 0px;
     }
     .privacypolicy-container-2-mobile {
@@ -8491,7 +8501,7 @@ body {
         border-right:  2px solid #430566;
         border-bottom: 2px solid #430566;
         border-radius: 0px;
-        margin: 40px auto 40px auto;
+        margin: 80px auto 40px auto;
         padding: 0px;
     }
     .cookiepolicy-container-2-mobile {
@@ -8840,6 +8850,17 @@ body {
     .cookiepolicy-title-mobile { font-size: 1.3rem; }
     .cookiepolicy-text-mobile { font-size: 0.8rem; }
 }
+
+
+
+
+
+
+
+
+
+
+
 
 
 /* ======================================
