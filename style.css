@@ -10,12 +10,12 @@ body {
 /* ======================================
    RESPONSIVE — FONDO
 ====================================== */
-@media (max-width: 768px) {
+@media (max-width: 600px) {
     body {
         background-image: url("assets/ALONE WS. 02 - 2026 Background Mobile.png");
+        box-sizing: border-box;
     }
 }
-
 
 
 /* ======================================
@@ -245,6 +245,8 @@ body {
 
 
 
+
+
 /* ======================================
    HOME - PC
 ====================================== */
@@ -255,7 +257,7 @@ body {
     border: transparent !important;
     border-radius: 0px;
     margin: 250px auto 50px auto;
-    padding: 30px 0px;
+    padding: 0px;
 }
 /* INFORMACIÓN */
 .home-information {
@@ -337,7 +339,7 @@ body {
     display: block;
     width: fit-content;
     box-sizing: border-box;
-    background: #FF71CE !important;
+    background: #5411a2 !important;
     border-top:    2px solid #742ec4;
     border-left:   2px solid #742ec4;
     border-right:  2px solid #370a6b;
@@ -359,7 +361,7 @@ body {
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
     font-weight: bold;
-    color: black !important;
+    color: white !important;
     text-decoration: none;
     text-transform: uppercase;
     text-align: center;
@@ -387,7 +389,7 @@ body {
         border: transparent !important;
         border-radius: 0px;
         margin: 400px auto 50px auto;
-        padding: 20px 0px;
+        padding: 0px;
     }
     /* INFORMACIÓN */
     .home-information-mobile {
@@ -469,7 +471,7 @@ body {
         display: block;
         width: fit-content;
         box-sizing: border-box;
-        background: #FF71CE !important;
+        background: #5411a2 !important;
         border-top:    2px solid #742ec4;
         border-left:   2px solid #742ec4;
         border-right:  2px solid #370a6b;
@@ -491,7 +493,7 @@ body {
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
         font-weight: bold;
-        color: black !important;
+        color: white !important;
         text-decoration: none;
         text-transform: uppercase;
         text-align: center;
@@ -509,13 +511,6 @@ body {
     .home-container { display: none; }
     .home-container-mobile { display: block; }
 }
-
-
-
-
-
-
-
 
 
 /* ======================================
