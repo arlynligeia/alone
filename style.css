@@ -109,16 +109,6 @@ body {
         display: none;
     }
 }
-
-
-
-
-
-
-
-
-
-
 /* ======================================
    MENÚ MOBILE
 ====================================== */
@@ -255,46 +245,6 @@ body {
 
 
 
-
-
-
-
-
-
-
-/* ======================================
-   LOGO PC
-====================================== */
-.logo {
-    display: block;
-    background: transparent !important;
-    text-align: center;
-    margin: 40px 0;
-    padding: 250px 20px 20px 20px;
-}
-.logo img {
-    display: inline-block;
-    width: 90%;
-    max-width: none;
-    height: auto;
-    box-sizing: border-box;
-}
-body.is-section .logo {
-    display: none;
-}
-.logo.hidden {
-    display: none !important;
-}
-/* ======================================
-   RESPONSIVE — OCULTAR EN MOBILE
-====================================== */
-@media (max-width: 768px) {
-    .logo { display: none; }
-}
-
-
-
-
 /* ======================================
    HOME - PC
 ====================================== */
@@ -368,40 +318,40 @@ body.is-section .logo {
     width: fit-content;
     box-sizing: border-box;
     background: transparent !important;
-    border-top: 2px solid #e0f7ff;
-    border-left: 2px solid #e0f7ff;
-    border-right: 2px solid #2563eb;
-    border-bottom: 2px solid #2563eb;
+    border-top:    2px solid #9857e3;
+    border-left:   2px solid #9857e3;
+    border-right:  2px solid #1f043d;
+    border-bottom: 2px solid #1f043d;
     border-radius: 0px;
     margin: 0px;
     padding: 0px;
     transition: border-color 0.15s ease;
 }
 .home-button-1:hover {
-    border-top-color: #2563eb;
-    border-left-color: #2563eb;
-    border-right-color: #e0f7ff;
-    border-bottom-color: #e0f7ff;
+    border-top-color:    #1f043d;
+    border-left-color:   #1f043d;
+    border-right-color:  #9857e3;
+    border-bottom-color: #9857e3;
 }
 .home-button-2 {
     display: block;
     width: fit-content;
     box-sizing: border-box;
     background: #FF71CE !important;
-    border-top: 2px solid #bae6fd;
-    border-left: 2px solid #bae6fd;
-    border-right: 2px solid #3b82f6;
-    border-bottom: 2px solid #3b82f6;
+    border-top:    2px solid #742ec4;
+    border-left:   2px solid #742ec4;
+    border-right:  2px solid #370a6b;
+    border-bottom: 2px solid #370a6b;
     border-radius: 0px;
     margin: 0px;
     padding: 10px 10px;
     transition: border-color 0.15s ease;
 }
 .home-button-2:hover {
-    border-top-color: #3b82f6;
-    border-left-color: #3b82f6;
-    border-right-color: #bae6fd;
-    border-bottom-color: #bae6fd;
+    border-top-color:    #370a6b;
+    border-left-color:   #370a6b;
+    border-right-color:  #742ec4;
+    border-bottom-color: #742ec4;
 }
 /* BOTÓN - TEXTO */
 .home-button-text {
@@ -436,10 +386,9 @@ body.is-section .logo {
         background: transparent !important;
         border: transparent !important;
         border-radius: 0px;
-        margin: 350px auto 50px auto;
+        margin: 400px auto 50px auto;
         padding: 20px;
     }
-
     /* INFORMACIÓN */
     .home-information-mobile {
         width: 100%;
@@ -455,7 +404,7 @@ body.is-section .logo {
         color: white !important;
         text-decoration: none;
         text-transform: uppercase;
-        text-align: left;
+        text-align: center;
         line-height: 1;
         margin: 0px 0px 5px 0px;
         padding: 0px;
@@ -467,7 +416,7 @@ body.is-section .logo {
         color: white !important;
         text-decoration: none;
         text-transform: uppercase;
-        text-align: left;
+        text-align: center;
         line-height: 1;
         margin: 5px 0px 10px 0px;
         padding: 0px;
@@ -482,11 +431,11 @@ body.is-section .logo {
     .home-title-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
-        font-size: 3rem;
+        font-size: 5rem;
         color: white !important;
         text-decoration: none;
         text-transform: uppercase;
-        text-align: left;
+        text-align: center;
         line-height: 1;
         margin: 0px;
         padding: 0px;
@@ -501,40 +450,40 @@ body.is-section .logo {
         width: fit-content;
         box-sizing: border-box;
         background: transparent !important;
-        border-top: 2px solid #e0f7ff;
-        border-left: 2px solid #e0f7ff;
-        border-right: 2px solid #2563eb;
-        border-bottom: 2px solid #2563eb;
+        border-top:    2px solid #9857e3;
+        border-left:   2px solid #9857e3;
+        border-right:  2px solid #1f043d;
+        border-bottom: 2px solid #1f043d;
         border-radius: 0px;
-        margin: 0px;
+        margin: 0px auto;
         padding: 0px;
         transition: border-color 0.15s ease;
     }
     .home-button-1-mobile:hover {
-        border-top-color: #2563eb;
-        border-left-color: #2563eb;
-        border-right-color: #e0f7ff;
-        border-bottom-color: #e0f7ff;
+        border-top-color:    #1f043d;
+        border-left-color:   #1f043d;
+        border-right-color:  #9857e3;
+        border-bottom-color: #9857e3;
     }
     .home-button-2-mobile {
         display: block;
         width: fit-content;
         box-sizing: border-box;
         background: #FF71CE !important;
-        border-top: 2px solid #bae6fd;
-        border-left: 2px solid #bae6fd;
-        border-right: 2px solid #3b82f6;
-        border-bottom: 2px solid #3b82f6;
+        border-top:    2px solid #742ec4;
+        border-left:   2px solid #742ec4;
+        border-right:  2px solid #370a6b;
+        border-bottom: 2px solid #370a6b;
         border-radius: 0px;
         margin: 0px;
         padding: 10px 10px;
         transition: border-color 0.15s ease;
     }
     .home-button-2-mobile:hover {
-        border-top-color: #3b82f6;
-        border-left-color: #3b82f6;
-        border-right-color: #bae6fd;
-        border-bottom-color: #bae6fd;
+        border-top-color:    #370a6b;
+        border-left-color:   #370a6b;
+        border-right-color:  #742ec4;
+        border-bottom-color: #742ec4;
     }
     /* BOTÓN - TEXTO */
     .home-button-text-mobile {
@@ -686,23 +635,27 @@ body.is-section .logo {
     }
     .socialmedia-icons-mobile {
         display: flex;
-        flex-direction: column;
-        flex-wrap: nowrap;
-        gap: 5px;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
         width: 100%;
         box-sizing: border-box;
         justify-content: center;
-        align-items: flex-end;
+        align-items: flex-start;
         background: transparent !important;
-        margin: 0px;
+        margin: 0px 0px 12px 0px;
         padding: 0px;
+    }
+    .socialmedia-icons-mobile:last-child {
+        margin-bottom: 0px;
     }
     .socialmedia-icon-mobile {
         position: relative;
         display: flex;
+        flex: 0 0 auto;
         flex-direction: column;
-        width: 80px;
-        height: 80px;
+        width: 76px;
+        height: 76px;
         box-sizing: border-box;
         justify-content: center;
         align-items: center;
@@ -779,6 +732,9 @@ body.is-section .logo {
     .socialmedia-container { display: none; }
     .socialmedia-container-mobile { display: block; }
 }
+
+
+
 
 
 
