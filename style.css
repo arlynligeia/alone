@@ -736,6 +736,10 @@ body {
 }
 
 
+
+
+
+
 /* ======================================
    PROJECTDETAILS - PC
 ====================================== */
@@ -963,7 +967,7 @@ body {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
-    color: #00FFFF !important;
+    color: #9c15e3 !important;
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
@@ -983,10 +987,6 @@ body {
     margin: 0px;
     padding: 0px;
 }
-
-
-
-
 /* NOTIFICACIÓN - CONTENEDOR */
 .projectdetails-notification-1 {
     position: fixed;
@@ -1097,9 +1097,6 @@ body {
     margin: 0 0 10px 0;
     padding: 0px;
 }
-
-
-
 /* NOTIFICACIÓN - BOTÓN PERMANECER */
 .projectdetails-notification-button-1 {
     display: flex;
@@ -1178,18 +1175,6 @@ body {
 .projectdetails-notification-information-mobile { display: none; }
 .projectdetails-notification-button-2 { display: block; }
 .projectdetails-notification-button-2-mobile { display: none; }
-
-
-
-
-
-
-
-
-
-
-
-
 /* ======================================
    PROJECTDETAILS - RESPONSIVE
 ====================================== */
@@ -1370,7 +1355,7 @@ body {
     .projectdetails-text-end-mobile {
         font-family: 'Share Tech Mono', monospace;
         font-size: 1.05rem;
-        color: #006D58 !important;
+        color: #00FFFF !important;
         text-decoration: none;
         text-align: left;
         line-height: 1.5;
@@ -1384,7 +1369,7 @@ body {
     .projectdetails-subtitle-mobile {
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
-        color: #00FFFF !important;
+        color: #9c15e3 !important;
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
@@ -1403,10 +1388,10 @@ body {
         max-width: 400px;
         box-sizing: border-box;
         background: transparent !important;
-        border-top: 2px solid #9c15e3;
-        border-left: 2px solid #9c15e3;
-        border-right: 2px solid #211d53;
-        border-bottom: 2px solid #211d53;
+        border-top: 2px solid #5CD6BE;
+        border-left: 2px solid #5CD6BE;
+        border-right: 2px solid #002921;
+        border-bottom: 2px solid #002921;
         border-radius: 0px;
         padding: 0px;
         opacity: 0;
@@ -1423,10 +1408,10 @@ body {
         width: 100%;
         box-sizing: border-box;
         background: transparent !important;
-        border-top: 2px solid #a31fdb;
-        border-left: 2px solid #a31fdb;
-        border-right: 2px solid #302779;
-        border-bottom: 2px solid #302779;
+        border-top: 2px solid #00A888;
+        border-left: 2px solid #00A888;
+        border-right: 2px solid #004739;
+        border-bottom: 2px solid #004739;
         border-radius: 0px;
         margin: 0px;
         padding: 0px;
@@ -1438,7 +1423,7 @@ body {
         box-sizing: border-box;
         justify-content: space-between;
         align-items: center;
-        background: #1eb76c !important;
+        background: #1EB76C !important;
         border: 4px solid #006D58;
         border-radius: 0px;
         margin: 0px;
@@ -1449,7 +1434,7 @@ body {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
-        color: #211d53 !important;
+        color: #211D53 !important;
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
@@ -1458,7 +1443,7 @@ body {
         padding: 0px;
     }
     .projectdetails-notification-title-mobile a {
-        color: #211d53 !important;
+        color: #211D53 !important;
         text-decoration: none;
     }
     /* NOTIFICACIÓN - CONTENEDOR */
@@ -1474,11 +1459,11 @@ body {
     .projectdetails-notification-4-mobile {
         width: 100%;
         box-sizing: border-box;
-        background: #211d53 !important;
-        border-top: 2px solid #302779;
-        border-left: 2px solid #302779;
-        border-right: 2px solid #a31fdb;
-        border-bottom: 2px solid #a31fdb;
+        background: #211D53 !important;
+        border-top: 2px solid #002921;
+        border-left: 2px solid #002921;
+        border-right: 2px solid #5CD6BE;
+        border-bottom: 2px solid #5CD6BE;
         border-radius: 0px;
         margin: 0px;
         padding: 15px;
@@ -1509,20 +1494,20 @@ body {
         justify-content: center;
         align-items: center;
         background: transparent !important;
-        border-top: 2px solid #4399d2;
-        border-left: 2px solid #4399d2;
-        border-right: 2px solid #302779;
-        border-bottom: 2px solid #302779;
+        border-top: 2px solid #5CD6BE;
+        border-left: 2px solid #5CD6BE;
+        border-right: 2px solid #002921;
+        border-bottom: 2px solid #002921;
         border-radius: 0px;
         margin: 0 auto;
         padding: 0;
         transition: border-color 0.15s ease;
     }
     .projectdetails-notification-button-1-mobile:hover {
-        border-top-color: #302779;
-        border-left-color: #302779;
-        border-right-color: #4399d2;
-        border-bottom-color: #4399d2;
+        border-top-color: #002921;
+        border-left-color: #002921;
+        border-right-color: #5CD6BE;
+        border-bottom-color: #5CD6BE;
     }
     .projectdetails-notification-button-2-mobile {
         display: flex;
@@ -1531,28 +1516,28 @@ body {
         box-sizing: border-box;
         justify-content: center;
         align-items: center;
-        background: #4399d2 !important;
-        border-top: 2px solid #a31fdb;
-        border-left: 2px solid #a31fdb;
-        border-right: 2px solid #211d53;
-        border-bottom: 2px solid #211d53;
+        background: #1EB76C !important;
+        border-top: 2px solid #00A888;
+        border-left: 2px solid #00A888;
+        border-right: 2px solid #004739;
+        border-bottom: 2px solid #004739;
         border-radius: 0px;
         margin: 0;
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
     .projectdetails-notification-button-2-mobile:hover {
-        border-top-color: #211d53;
-        border-left-color: #211d53;
-        border-right-color: #a31fdb;
-        border-bottom-color: #a31fdb;
+        border-top-color: #004739;
+        border-left-color: #004739;
+        border-right-color: #00A888;
+        border-bottom-color: #00A888;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
     .projectdetails-notification-button-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
-        color: #211d53 !important;
+        color: #211D53 !important;
         background: transparent;
         border: none;
         text-decoration: none;
@@ -1586,21 +1571,6 @@ body {
     .projectdetails-title-mobile { font-size: 1.3rem; }
     .projectdetails-text-mobile { font-size: 0.8rem; }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 /* ======================================
@@ -1779,7 +1749,7 @@ body {
     display: block;
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.25rem;
-    color: #006D58 !important;
+    color: #9c15e3 !important;
     text-decoration: none;
     text-align: right;
     line-height: 1.5;
@@ -1819,10 +1789,10 @@ body {
     max-width: 400px;
     box-sizing: border-box;
     background: transparent !important;
-    border-top: 2px solid #9c15e3;
-    border-left: 2px solid #9c15e3;
-    border-right: 2px solid #211d53;
-    border-bottom: 2px solid #211d53;
+    border-top: 2px solid #5CD6BE;
+    border-left: 2px solid #5CD6BE;
+    border-right: 2px solid #002921;
+    border-bottom: 2px solid #002921;
     border-radius: 0px;
     margin: 0px;
     padding: 0px;
@@ -1840,10 +1810,10 @@ body {
     width: 100%;
     box-sizing: border-box;
     background: transparent !important;
-    border-top: 2px solid #a31fdb;
-    border-left: 2px solid #a31fdb;
-    border-right: 2px solid #302779;
-    border-bottom: 2px solid #302779;
+    border-top: 2px solid #00A888;
+    border-left: 2px solid #00A888;
+    border-right: 2px solid #004739;
+    border-bottom: 2px solid #004739;
     border-radius: 0px;
     margin: 0px;
     padding: 0px;
@@ -1855,7 +1825,7 @@ body {
     box-sizing: border-box;
     justify-content: space-between;
     align-items: center;
-    background: #1eb76c !important;
+    background: #1EB76C !important;
     border: 4px solid #006D58;
     border-radius: 0px;
     margin: 0px;
@@ -1866,7 +1836,7 @@ body {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
-    color: #211d53 !important;
+    color: #211D53 !important;
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
@@ -1875,7 +1845,7 @@ body {
     padding: 0px;
 }
 .details-notification-title a {
-    color: #211d53 !important;
+    color: #211D53 !important;
     text-decoration: none;
 }
 /* NOTIFICACIÓN - CONTENEDOR */
@@ -1891,11 +1861,11 @@ body {
 .details-notification-4 {
     width: 100%;
     box-sizing: border-box;
-    background: #211d53 !important;
-    border-top: 2px solid #302779;
-    border-left: 2px solid #302779;
-    border-right: 2px solid #a31fdb;
-    border-bottom: 2px solid #a31fdb;
+    background: #211D53 !important;
+    border-top: 2px solid #002921;
+    border-left: 2px solid #002921;
+    border-right: 2px solid #5CD6BE;
+    border-bottom: 2px solid #5CD6BE;
     border-radius: 0px;
     margin: 0px;
     padding: 15px;
@@ -1927,20 +1897,20 @@ body {
     justify-content: center;
     align-items: center;
     background: transparent !important;
-    border-top: 2px solid #4399d2;
-    border-left: 2px solid #4399d2;
-    border-right: 2px solid #302779;
-    border-bottom: 2px solid #302779;
+    border-top: 2px solid #5CD6BE;
+    border-left: 2px solid #5CD6BE;
+    border-right: 2px solid #002921;
+    border-bottom: 2px solid #002921;
     border-radius: 0px;
     margin: 0px auto;
     padding: 0px;
     transition: border-color 0.15s ease;
 }
 .details-notification-button-1:hover {
-    border-top-color: #302779;
-    border-left-color: #302779;
-    border-right-color: #4399d2;
-    border-bottom-color: #4399d2;
+    border-top-color: #002921;
+    border-left-color: #002921;
+    border-right-color: #5CD6BE;
+    border-bottom-color: #5CD6BE;
 }
 .details-notification-button-2 {
     display: flex;
@@ -1949,28 +1919,28 @@ body {
     box-sizing: border-box;
     justify-content: center;
     align-items: center;
-    background: #4399d2 !important;
-    border-top: 2px solid #a31fdb;
-    border-left: 2px solid #a31fdb;
-    border-right: 2px solid #211d53;
-    border-bottom: 2px solid #211d53;
+    background: #1EB76C !important;
+    border-top: 2px solid #00A888;
+    border-left: 2px solid #00A888;
+    border-right: 2px solid #004739;
+    border-bottom: 2px solid #004739;
     border-radius: 0px;
     margin: 0px;
     padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
 .details-notification-button-2:hover {
-    border-top-color: #211d53;
-    border-left-color: #211d53;
-    border-right-color: #a31fdb;
-    border-bottom-color: #a31fdb;
+    border-top-color: #004739;
+    border-left-color: #004739;
+    border-right-color: #00A888;
+    border-bottom-color: #00A888;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXT */
 .details-notification-button-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
-    color: #211d53 !important;
+    color: #211D53 !important;
     background: transparent;
     border: none;
     text-decoration: none;
@@ -2176,7 +2146,7 @@ body {
         display: block;
         font-family: 'Share Tech Mono', monospace;
         font-size: 0.8rem;
-        color: #006D58 !important;
+        color: #9c15e3 !important;
         text-decoration: none;
         text-align: right;
         line-height: 1.5;
@@ -2216,10 +2186,10 @@ body {
         max-width: 400px;
         box-sizing: border-box;
         background: transparent !important;
-        border-top: 2px solid #9c15e3;
-        border-left: 2px solid #9c15e3;
-        border-right: 2px solid #211d53;
-        border-bottom: 2px solid #211d53;
+        border-top: 2px solid #5CD6BE;
+        border-left: 2px solid #5CD6BE;
+        border-right: 2px solid #002921;
+        border-bottom: 2px solid #002921;
         border-radius: 0px;
         margin: 0px;
         padding: 0px;
@@ -2237,10 +2207,10 @@ body {
         width: 100%;
         box-sizing: border-box;
         background: transparent !important;
-        border-top: 2px solid #a31fdb;
-        border-left: 2px solid #a31fdb;
-        border-right: 2px solid #302779;
-        border-bottom: 2px solid #302779;
+        border-top: 2px solid #00A888;
+        border-left: 2px solid #00A888;
+        border-right: 2px solid #004739;
+        border-bottom: 2px solid #004739;
         border-radius: 0px;
         margin: 0px;
         padding: 0px;
@@ -2252,7 +2222,7 @@ body {
         box-sizing: border-box;
         justify-content: space-between;
         align-items: center;
-        background: #1eb76c !important;
+        background: #1EB76C !important;
         border: 4px solid #006D58;
         border-radius: 0px;
         margin: 0px;
@@ -2263,7 +2233,7 @@ body {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
-        color: #211d53 !important;
+        color: #211D53 !important;
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
@@ -2272,7 +2242,7 @@ body {
         padding: 0px;
     }
     .details-notification-title-mobile a {
-        color: #211d53 !important;
+        color: #211D53 !important;
         text-decoration: none;
     }
     /* NOTIFICACIÓN - CONTENIDO */
@@ -2288,11 +2258,11 @@ body {
     .details-notification-4-mobile {
         width: 100%;
         box-sizing: border-box;
-        background: #211d53 !important;
-        border-top: 2px solid #302779;
-        border-left: 2px solid #302779;
-        border-right: 2px solid #a31fdb;
-        border-bottom: 2px solid #a31fdb;
+        background: #211D53 !important;
+        border-top: 2px solid #002921;
+        border-left: 2px solid #002921;
+        border-right: 2px solid #5CD6BE;
+        border-bottom: 2px solid #5CD6BE;
         border-radius: 0px;
         margin: 0px;
         padding: 15px;
@@ -2323,20 +2293,20 @@ body {
         justify-content: center;
         align-items: center;
         background: transparent !important;
-        border-top: 2px solid #4399d2;
-        border-left: 2px solid #4399d2;
-        border-right: 2px solid #302779;
-        border-bottom: 2px solid #302779;
+        border-top: 2px solid #5CD6BE;
+        border-left: 2px solid #5CD6BE;
+        border-right: 2px solid #002921;
+        border-bottom: 2px solid #002921;
         border-radius: 0px;
         margin: 0px auto;
         padding: 0px;
         transition: border-color 0.15s ease;
     }
     .details-notification-button-1-mobile:hover {
-        border-top-color: #302779;
-        border-left-color: #302779;
-        border-right-color: #4399d2;
-        border-bottom-color: #4399d2;
+        border-top-color: #002921;
+        border-left-color: #002921;
+        border-right-color: #5CD6BE;
+        border-bottom-color: #5CD6BE;
     }
     .details-notification-button-2-mobile {
         display: flex;
@@ -2345,28 +2315,28 @@ body {
         box-sizing: border-box;
         justify-content: center;
         align-items: center;
-        background: #4399d2 !important;
-        border-top: 2px solid #a31fdb;
-        border-left: 2px solid #a31fdb;
-        border-right: 2px solid #211d53;
-        border-bottom: 2px solid #211d53;
+        background: #1EB76C !important;
+        border-top: 2px solid #00A888;
+        border-left: 2px solid #00A888;
+        border-right: 2px solid #004739;
+        border-bottom: 2px solid #004739;
         border-radius: 0px;
         margin: 0px;
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
     .details-notification-button-2-mobile:hover {
-        border-top-color: #211d53;
-        border-left-color: #211d53;
-        border-right-color: #a31fdb;
-        border-bottom-color: #a31fdb;
+        border-top-color: #004739;
+        border-left-color: #004739;
+        border-right-color: #00A888;
+        border-bottom-color: #00A888;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXT */
     .details-notification-button-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
-        color: #211d53 !important;
+        color: #211D53 !important;
         background: transparent;
         border: none;
         text-decoration: none;
@@ -2403,7 +2373,6 @@ body {
     .details-text-1-mobile,
     .details-text-2-mobile { font-size: 0.8rem; }
 }
-
 
 
 /* ======================================
@@ -2564,7 +2533,7 @@ body {
 .synopsis-text {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.25rem;
-    color: #006D58 !important;
+    color: #00FFFF !important;
     text-decoration: none;
     text-align: left;
     line-height: 1.5;
@@ -2582,10 +2551,10 @@ body {
     max-width: 400px;
     box-sizing: border-box;
     background: transparent !important;
-    border-top:    2px solid #9c15e3;
-    border-left:   2px solid #9c15e3;
-    border-right:  2px solid #211d53;
-    border-bottom: 2px solid #211d53;
+    border-top:    2px solid #5CD6BE;
+    border-left:   2px solid #5CD6BE;
+    border-right:  2px solid #002921;
+    border-bottom: 2px solid #002921;
     border-radius: 0px;
     margin: 0px;
     padding: 0px;
@@ -2603,10 +2572,10 @@ body {
     width: 100%;
     box-sizing: border-box;
     background: transparent !important;
-    border-top:    2px solid #a31fdb;
-    border-left:   2px solid #a31fdb;
-    border-right:  2px solid #302779;
-    border-bottom: 2px solid #302779;
+    border-top:    2px solid #00A888;
+    border-left:   2px solid #00A888;
+    border-right:  2px solid #004739;
+    border-bottom: 2px solid #004739;
     border-radius: 0px;
     margin: 0px;
     padding: 0px;
@@ -2618,7 +2587,7 @@ body {
     box-sizing: border-box;
     justify-content: space-between;
     align-items: center;
-    background: #1eb76c !important;
+    background: #1EB76C !important;
     border: 4px solid #006D58;
     border-radius: 0px;
     margin: 0px;
@@ -2629,7 +2598,7 @@ body {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
-    color: #211d53 !important;
+    color: #211D53 !important;
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
@@ -2638,7 +2607,7 @@ body {
     padding: 0px;
 }
 .synopsis-notification-title a {
-    color: #211d53 !important;
+    color: #211D53 !important;
     text-decoration: none;
 }
 /* NOTIFICACIÓN - CONTENEDOR */
@@ -2654,11 +2623,11 @@ body {
 .synopsis-notification-4 {
     width: 100%;
     box-sizing: border-box;
-    background: #211d53 !important;
-    border-top:    2px solid #302779;
-    border-left:   2px solid #302779;
-    border-right:  2px solid #a31fdb;
-    border-bottom: 2px solid #a31fdb;
+    background: #211D53 !important;
+    border-top:    2px solid #002921;
+    border-left:   2px solid #002921;
+    border-right:  2px solid #5CD6BE;
+    border-bottom: 2px solid #5CD6BE;
     border-radius: 0px;
     margin: 0px;
     padding: 15px;
@@ -2690,20 +2659,20 @@ body {
     justify-content: center;
     align-items: center;
     background: transparent !important;
-    border-top:    2px solid #4399d2;
-    border-left:   2px solid #4399d2;
-    border-right:  2px solid #302779;
-    border-bottom: 2px solid #302779;
+    border-top:    2px solid #5CD6BE;
+    border-left:   2px solid #5CD6BE;
+    border-right:  2px solid #002921;
+    border-bottom: 2px solid #002921;
     border-radius: 0px;
     margin: 0px auto;
     padding: 0px;
     transition: border-color 0.15s ease;
 }
 .synopsis-notification-button-1:hover {
-    border-top-color:    #302779;
-    border-left-color:   #302779;
-    border-right-color:  #4399d2;
-    border-bottom-color: #4399d2;
+    border-top-color:    #002921;
+    border-left-color:   #002921;
+    border-right-color:  #5CD6BE;
+    border-bottom-color: #5CD6BE;
 }
 .synopsis-notification-button-2 {
     display: flex;
@@ -2712,28 +2681,28 @@ body {
     box-sizing: border-box;
     justify-content: center;
     align-items: center;
-    background: #4399d2 !important;
-    border-top:    2px solid #a31fdb;
-    border-left:   2px solid #a31fdb;
-    border-right:  2px solid #211d53;
-    border-bottom: 2px solid #211d53;
+    background: #1EB76C !important;
+    border-top:    2px solid #00A888;
+    border-left:   2px solid #00A888;
+    border-right:  2px solid #004739;
+    border-bottom: 2px solid #004739;
     border-radius: 0px;
     margin: 0px;
     padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
 .synopsis-notification-button-2:hover {
-    border-top-color:    #211d53;
-    border-left-color:   #211d53;
-    border-right-color:  #a31fdb;
-    border-bottom-color: #a31fdb;
+    border-top-color:    #004739;
+    border-left-color:   #004739;
+    border-right-color:  #00A888;
+    border-bottom-color: #00A888;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
 .synopsis-notification-button-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
-    color: #211d53 !important;
+    color: #211D53 !important;
     background: transparent;
     border: none;
     text-decoration: none;
@@ -2923,7 +2892,7 @@ body {
     .synopsis-text-mobile {
         font-family: 'Share Tech Mono', monospace;
         font-size: 1.05rem;
-        color: #006D58 !important;
+        color: #00FFFF !important;
         text-decoration: none;
         text-align: left;
         line-height: 1.5;        
@@ -2941,10 +2910,10 @@ body {
         max-width: 400px;
         box-sizing: border-box;
         background: transparent !important;
-        border-top:    2px solid #9c15e3;
-        border-left:   2px solid #9c15e3;
-        border-right:  2px solid #211d53;
-        border-bottom: 2px solid #211d53;
+        border-top:    2px solid #5CD6BE;
+        border-left:   2px solid #5CD6BE;
+        border-right:  2px solid #002921;
+        border-bottom: 2px solid #002921;
         border-radius: 0px;
         padding: 0px;
         opacity: 0;
@@ -2961,10 +2930,10 @@ body {
         width: 100%;
         box-sizing: border-box;
         background: transparent !important;
-        border-top:    2px solid #a31fdb;
-        border-left:   2px solid #a31fdb;
-        border-right:  2px solid #302779;
-        border-bottom: 2px solid #302779;
+        border-top:    2px solid #00A888;
+        border-left:   2px solid #00A888;
+        border-right:  2px solid #004739;
+        border-bottom: 2px solid #004739;
         border-radius: 0px;
         margin: 0px;
         padding: 0px;
@@ -2976,7 +2945,7 @@ body {
         box-sizing: border-box;
         justify-content: space-between;
         align-items: center;
-        background: #1eb76c !important;
+        background: #1EB76C !important;
         border: 4px solid #006D58;
         border-radius: 0px;
         margin: 0px;
@@ -2987,7 +2956,7 @@ body {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
-        color: #211d53 !important;
+        color: #211D53 !important;
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
@@ -2996,7 +2965,7 @@ body {
         padding: 0px;
     }
     .synopsis-notification-title-mobile a {
-        color: #211d53 !important;
+        color: #211D53 !important;
         text-decoration: none;
     }
     /* NOTIFICACIÓN - CONTENEDOR */
@@ -3012,11 +2981,11 @@ body {
     .synopsis-notification-4-mobile {
         width: 100%;
         box-sizing: border-box;
-        background: #211d53 !important;
-        border-top:    2px solid #302779;
-        border-left:   2px solid #302779;
-        border-right:  2px solid #a31fdb;
-        border-bottom: 2px solid #a31fdb;
+        background: #211D53 !important;
+        border-top:    2px solid #002921;
+        border-left:   2px solid #002921;
+        border-right:  2px solid #5CD6BE;
+        border-bottom: 2px solid #5CD6BE;
         border-radius: 0px;
         margin: 0px;
         padding: 15px;
@@ -3048,20 +3017,20 @@ body {
         justify-content: center;
         align-items: center;
         background: transparent !important;
-        border-top:    2px solid #4399d2;
-        border-left:   2px solid #4399d2;
-        border-right:  2px solid #302779;
-        border-bottom: 2px solid #302779;
+        border-top:    2px solid #5CD6BE;
+        border-left:   2px solid #5CD6BE;
+        border-right:  2px solid #002921;
+        border-bottom: 2px solid #002921;
         border-radius: 0px;
         margin: 0 auto;
         padding: 0;
         transition: border-color 0.15s ease;
     }
     .synopsis-notification-button-1-mobile:hover {
-        border-top-color:    #302779;
-        border-left-color:   #302779;
-        border-right-color:  #4399d2;
-        border-bottom-color: #4399d2;
+        border-top-color:    #002921;
+        border-left-color:   #002921;
+        border-right-color:  #5CD6BE;
+        border-bottom-color: #5CD6BE;
     }
     .synopsis-notification-button-2-mobile {
         display: flex;
@@ -3070,28 +3039,28 @@ body {
         box-sizing: border-box;
         justify-content: center;
         align-items: center;
-        background: #4399d2 !important;
-        border-top:    2px solid #a31fdb;
-        border-left:   2px solid #a31fdb;
-        border-right:  2px solid #211d53;
-        border-bottom: 2px solid #211d53;
+        background: #1EB76C !important;
+        border-top:    2px solid #00A888;
+        border-left:   2px solid #00A888;
+        border-right:  2px solid #004739;
+        border-bottom: 2px solid #004739;
         border-radius: 0px;
         margin: 0;
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
     .synopsis-notification-button-2-mobile:hover {
-        border-top-color:    #211d53;
-        border-left-color:   #211d53;
-        border-right-color:  #a31fdb;
-        border-bottom-color: #a31fdb;
+        border-top-color:    #004739;
+        border-left-color:   #004739;
+        border-right-color:  #00A888;
+        border-bottom-color: #00A888;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
     .synopsis-notification-button-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
-        color: #211d53 !important;
+        color: #211D53 !important;
         background: transparent;
         border: none;
         text-decoration: none;
@@ -3107,17 +3076,16 @@ body {
 /* ======================================
    CONTROL
 ====================================== */
-.synopsis-container-1 { display: none; }
-.synopsis-container-1-mobile { display: block; }
-.synopsis-notification-1 { display: none; }
-.synopsis-notification-1-mobile { display: block; }
-.synopsis-notification-bar { display: none; }
-.synopsis-notification-bar-mobile { display: block; }
-.synopsis-notification-information { display: none; }
-.synopsis-notification-information-mobile { display: block; }
-    
-.synopsis-notification-button-2 { display: none; }
-.synopsis-notification-button-2-mobile { display: block; }
+.synopsis-container-1 { display: block; }
+.synopsis-container-1-mobile { display: none; }
+.synopsis-notification-1 { display: block; }
+.synopsis-notification-1-mobile { display: none; }
+.synopsis-notification-bar { display: block; }
+.synopsis-notification-bar-mobile { display: none; }
+.synopsis-notification-information { display: block; }
+.synopsis-notification-information-mobile { display: none; }
+.synopsis-notification-button-2 { display: block; }
+.synopsis-notification-button-2-mobile { display: none; }
 }
 @media (max-width: 360px) {
     .synopsis-title-mobile { font-size: 1.5rem; }
@@ -3126,7 +3094,6 @@ body {
     .synopsis-title-mobile { font-size: 1.3rem; }
     .synopsis-text-mobile { font-size: 0.8rem; }
 }
-
 
 
 /* ======================================
@@ -3287,7 +3254,7 @@ body {
 .distribution-text {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.25rem;
-    color: #006D58 !important;
+    color: #00FFFF !important;
     text-decoration: none;
     text-align: left;
     line-height: 1.5;
@@ -3326,7 +3293,7 @@ body {
     border-bottom: 2px solid #370a6b;
     border-radius: 0px;
     margin: 0px;
-    padding: 10px;
+    padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
 .distribution-button-channel-2:hover {
@@ -3364,10 +3331,10 @@ body {
     max-width: 400px;
     box-sizing: border-box;
     background: transparent !important;
-    border-top:    2px solid #9c15e3;
-    border-left:   2px solid #9c15e3;
-    border-right:  2px solid #211d53;
-    border-bottom: 2px solid #211d53;
+    border-top:    2px solid #5CD6BE;
+    border-left:   2px solid #5CD6BE;
+    border-right:  2px solid #002921;
+    border-bottom: 2px solid #002921;
     border-radius: 0px;
     margin: 0px;
     padding: 0px;
@@ -3385,10 +3352,10 @@ body {
     width: 100%;
     box-sizing: border-box;
     background: transparent !important;
-    border-top:    2px solid #a31fdb;
-    border-left:   2px solid #a31fdb;
-    border-right:  2px solid #302779;
-    border-bottom: 2px solid #302779;
+    border-top:    2px solid #00A888;
+    border-left:   2px solid #00A888;
+    border-right:  2px solid #004739;
+    border-bottom: 2px solid #004739;
     border-radius: 0px;
     margin: 0px;
     padding: 0px;
@@ -3400,7 +3367,7 @@ body {
     box-sizing: border-box;
     justify-content: space-between;
     align-items: center;
-    background: #1eb76c !important;
+    background: #1EB76C !important;
     border: 4px solid #006D58;
     border-radius: 0px;
     margin: 0px;
@@ -3411,7 +3378,7 @@ body {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
-    color: #211d53 !important;
+    color: #211D53 !important;
     text-decoration: none;
     text-transform: uppercase;
     text-align: left;
@@ -3420,7 +3387,7 @@ body {
     padding: 0px;
 }
 .distribution-notification-title a {
-    color: #211d53 !important;
+    color: #211D53 !important;
     text-decoration: none;
 }
 /* NOTIFICACIÓN - CONTENEDOR */
@@ -3436,11 +3403,11 @@ body {
 .distribution-notification-4 {
     width: 100%;
     box-sizing: border-box;
-    background: #211d53 !important;
-    border-top:    2px solid #302779;
-    border-left:   2px solid #302779;
-    border-right:  2px solid #a31fdb;
-    border-bottom: 2px solid #a31fdb;
+    background: #211D53 !important;
+    border-top:    2px solid #002921;
+    border-left:   2px solid #002921;
+    border-right:  2px solid #5CD6BE;
+    border-bottom: 2px solid #5CD6BE;
     border-radius: 0px;
     margin: 0px;
     padding: 15px;
@@ -3472,20 +3439,20 @@ body {
     justify-content: center;
     align-items: center;
     background: transparent !important;
-    border-top:    2px solid #4399d2;
-    border-left:   2px solid #4399d2;
-    border-right:  2px solid #302779;
-    border-bottom: 2px solid #302779;
+    border-top:    2px solid #5CD6BE;
+    border-left:   2px solid #5CD6BE;
+    border-right:  2px solid #002921;
+    border-bottom: 2px solid #002921;
     border-radius: 0px;
     margin: 0px auto;
     padding: 0px;
     transition: border-color 0.15s ease;
 }
 .distribution-notification-button-1:hover {
-    border-top-color:    #302779;
-    border-left-color:   #302779;
-    border-right-color:  #4399d2;
-    border-bottom-color: #4399d2;
+    border-top-color:    #002921;
+    border-left-color:   #002921;
+    border-right-color:  #5CD6BE;
+    border-bottom-color: #5CD6BE;
 }
 .distribution-notification-button-2 {
     display: flex;
@@ -3494,28 +3461,28 @@ body {
     box-sizing: border-box;
     justify-content: center;
     align-items: center;
-    background: #4399d2 !important;
-    border-top:    2px solid #a31fdb;
-    border-left:   2px solid #a31fdb;
-    border-right:  2px solid #211d53;
-    border-bottom: 2px solid #211d53;
+    background: #1EB76C !important;
+    border-top:    2px solid #00A888;
+    border-left:   2px solid #00A888;
+    border-right:  2px solid #004739;
+    border-bottom: 2px solid #004739;
     border-radius: 0px;
     margin: 0px;
     padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
 .distribution-notification-button-2:hover {
-    border-top-color:    #211d53;
-    border-left-color:   #211d53;
-    border-right-color:  #a31fdb;
-    border-bottom-color: #a31fdb;
+    border-top-color:    #004739;
+    border-left-color:   #004739;
+    border-right-color:  #00A888;
+    border-bottom-color: #00A888;
 }
 /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
 .distribution-notification-button-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.2rem;
-    color: #211d53 !important;
+    color: #211D53 !important;
     background: transparent;
     border: none;
     text-decoration: none;
@@ -3704,7 +3671,7 @@ body {
     .distribution-text-mobile {
         font-family: 'Share Tech Mono', monospace;
         font-size: 1.05rem;
-        color: #006D58 !important;
+        color: #00FFFF !important;
         text-decoration: none;
         text-align: left;
         line-height: 1.5;
@@ -3743,7 +3710,7 @@ body {
         border-bottom: 2px solid #370a6b;
         border-radius: 0px;
         margin: 0px;
-        padding: 10px;
+        padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
     .distribution-button-channel-2-mobile:hover {
@@ -3781,10 +3748,10 @@ body {
         max-width: 400px;
         box-sizing: border-box;
         background: transparent !important;
-        border-top:    2px solid #9c15e3;
-        border-left:   2px solid #9c15e3;
-        border-right:  2px solid #211d53;
-        border-bottom: 2px solid #211d53;
+        border-top:    2px solid #5CD6BE;
+        border-left:   2px solid #5CD6BE;
+        border-right:  2px solid #002921;
+        border-bottom: 2px solid #002921;
         border-radius: 0px;
         padding: 0px;
         opacity: 0;
@@ -3801,10 +3768,10 @@ body {
         width: 100%;
         box-sizing: border-box;
         background: transparent !important;
-        border-top:    2px solid #a31fdb;
-        border-left:   2px solid #a31fdb;
-        border-right:  2px solid #302779;
-        border-bottom: 2px solid #302779;
+        border-top:    2px solid #00A888;
+        border-left:   2px solid #00A888;
+        border-right:  2px solid #004739;
+        border-bottom: 2px solid #004739;
         border-radius: 0px;
         margin: 0px;
         padding: 0px;
@@ -3816,7 +3783,7 @@ body {
         box-sizing: border-box;
         justify-content: space-between;
         align-items: center;
-        background: #1eb76c !important;
+        background: #1EB76C !important;
         border: 4px solid #006D58;
         border-radius: 0px;
         margin: 0px;
@@ -3827,7 +3794,7 @@ body {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
-        color: #211d53 !important;
+        color: #211D53 !important;
         text-decoration: none;
         text-transform: uppercase;
         text-align: left;
@@ -3836,7 +3803,7 @@ body {
         padding: 0px;
     }
     .distribution-notification-title-mobile a {
-        color: #211d53 !important;
+        color: #211D53 !important;
         text-decoration: none;
     }
     /* NOTIFICACIÓN - CONTENEDOR */
@@ -3852,11 +3819,11 @@ body {
     .distribution-notification-4-mobile {
         width: 100%;
         box-sizing: border-box;
-        background: #211d53 !important;
-        border-top:    2px solid #302779;
-        border-left:   2px solid #302779;
-        border-right:  2px solid #a31fdb;
-        border-bottom: 2px solid #a31fdb;
+        background: #211D53 !important;
+        border-top:    2px solid #002921;
+        border-left:   2px solid #002921;
+        border-right:  2px solid #5CD6BE;
+        border-bottom: 2px solid #5CD6BE;
         border-radius: 0px;
         margin: 0px;
         padding: 15px;
@@ -3888,20 +3855,20 @@ body {
         justify-content: center;
         align-items: center;
         background: transparent !important;
-        border-top:    2px solid #4399d2;
-        border-left:   2px solid #4399d2;
-        border-right:  2px solid #302779;
-        border-bottom: 2px solid #302779;
+        border-top:    2px solid #5CD6BE;
+        border-left:   2px solid #5CD6BE;
+        border-right:  2px solid #002921;
+        border-bottom: 2px solid #002921;
         border-radius: 0px;
         margin: 0 auto;
         padding: 0;
         transition: border-color 0.15s ease;
     }
     .distribution-notification-button-1-mobile:hover {
-        border-top-color:    #302779;
-        border-left-color:   #302779;
-        border-right-color:  #4399d2;
-        border-bottom-color: #4399d2;
+        border-top-color:    #002921;
+        border-left-color:   #002921;
+        border-right-color:  #5CD6BE;
+        border-bottom-color: #5CD6BE;
     }
     .distribution-notification-button-2-mobile {
         display: flex;
@@ -3910,28 +3877,28 @@ body {
         box-sizing: border-box;
         justify-content: center;
         align-items: center;
-        background: #4399d2 !important;
-        border-top:    2px solid #a31fdb;
-        border-left:   2px solid #a31fdb;
-        border-right:  2px solid #211d53;
-        border-bottom: 2px solid #211d53;
+        background: #1EB76C !important;
+        border-top:    2px solid #00A888;
+        border-left:   2px solid #00A888;
+        border-right:  2px solid #004739;
+        border-bottom: 2px solid #004739;
         border-radius: 0px;
         margin: 0;
         padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
     .distribution-notification-button-2-mobile:hover {
-        border-top-color:    #211d53;
-        border-left-color:   #211d53;
-        border-right-color:  #a31fdb;
-        border-bottom-color: #a31fdb;
+        border-top-color:    #004739;
+        border-left-color:   #004739;
+        border-right-color:  #00A888;
+        border-bottom-color: #00A888;
     }
     /* NOTIFICACIÓN - BOTÓN PERMANECER - TEXTO */
     .distribution-notification-button-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
         font-size: 1rem;
-        color: #211d53 !important;
+        color: #211D53 !important;
         background: transparent;
         border: none;
         text-decoration: none;
@@ -3947,16 +3914,16 @@ body {
 /* ======================================
    CONTROL
 ====================================== */
-.distribution-container-1 { display: none; }
-.distribution-container-1-mobile { display: block; }
-.distribution-notification-1 { display: none; }
-.distribution-notification-1-mobile { display: block; }
-.distribution-notification-bar { display: none; }
-.distribution-notification-bar-mobile { display: block; }
-.distribution-notification-information { display: none; }
-.distribution-notification-information-mobile { display: block; }
-.distribution-notification-button-2 { display: none; }
-.distribution-notification-button-2-mobile { display: block; }
+.distribution-container-1 { display: block; }
+.distribution-container-1-mobile { display: none; }
+.distribution-notification-1 { display: block; }
+.distribution-notification-1-mobile { display: none; }
+.distribution-notification-bar { display: block; }
+.distribution-notification-bar-mobile { display: none; }
+.distribution-notification-information { display: block; }
+.distribution-notification-information-mobile { display: none; }
+.distribution-notification-button-2 { display: block; }
+.distribution-notification-button-2-mobile { display: none; }
 }
 @media (max-width: 360px) {
     .distribution-title-mobile { font-size: 1.5rem; }
@@ -3965,6 +3932,29 @@ body {
     .distribution-title-mobile { font-size: 1.3rem; }
     .distribution-text-mobile { font-size: 0.8rem; }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
