@@ -256,7 +256,7 @@ body {
     background: transparent !important;
     border: transparent !important;
     border-radius: 0px;
-    margin: 350px auto 50px auto;
+    margin: 300px auto 50px auto;
     padding: 0px;
 }
 /* INFORMACIÓN */
@@ -346,7 +346,7 @@ body {
     border-bottom: 2px solid #370a6b;
     border-radius: 0px;
     margin: 0px;
-    padding: 10px 10px;
+    padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
 .home-button-2:hover {
@@ -478,7 +478,7 @@ body {
         border-bottom: 2px solid #370a6b;
         border-radius: 0px;
         margin: 0px;
-        padding: 10px 10px;
+        padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
     .home-button-2-mobile:hover {
@@ -632,7 +632,7 @@ body {
         background: transparent !important;
         border: none;
         border-radius: 0px;
-        margin: 80px auto 40px auto;
+        margin: 40px auto 40px auto;
         padding: 0px;
     }
     .socialmedia-icons-mobile {
@@ -3094,6 +3094,7 @@ body {
 }
 
 
+
 /* ======================================
    DISTRIBUTION - PC
 ====================================== */
@@ -3249,7 +3250,8 @@ body {
     padding: 0px;
 }
 /* TEXTO */
-.distribution-text {
+.distribution-text,
+.distribution-text-end {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.25rem;
     color: #00FFFF !important;
@@ -3258,6 +3260,9 @@ body {
     line-height: 1.5;
     margin: 0 0 20px 0;
     padding: 0px;
+}
+.distribution-text-end {
+    margin-bottom: 0px;
 }
 /* BOTÓN CANAL */
 .distribution-button-channel-1 {
@@ -3522,7 +3527,7 @@ body {
         border-right:  2px solid #430566;
         border-bottom: 2px solid #430566;
         border-radius: 0px;
-        margin: 40px auto 40px auto;
+        margin: 80px auto 40px auto;
         padding: 0px;
     }
     .distribution-container-2-mobile {
@@ -3666,7 +3671,8 @@ body {
         padding: 0px;
     }
     /* TEXTO DESCRIPTIVO MOBILE */
-    .distribution-text-mobile {
+    .distribution-text-mobile,
+    .distribution-text-end-mobile {
         font-family: 'Share Tech Mono', monospace;
         font-size: 1.05rem;
         color: #00FFFF !important;
@@ -3676,6 +3682,9 @@ body {
         margin: 0 0 15px 0;
         padding: 0px;
     }
+   .distribution-text-end-mobile {
+       margin-bottom: 0px;
+   }    
     /* BOTÓN CANAL MOBILE */
     .distribution-button-channel-1-mobile {
         display: block;
@@ -3932,6 +3941,7 @@ body {
 }
 
 
+
 /* ======================================
    FINANCING - PC
 ====================================== */
@@ -4087,7 +4097,8 @@ body {
     padding: 0px;
 }
 /* TEXTO */
-.financing-text {
+.financing-text,
+.financing-text-end {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.25rem;
     color: #00FFFF !important;
@@ -4096,6 +4107,9 @@ body {
     line-height: 1.5;
     margin: 0 0 20px 0;
     padding: 0px;
+}
+.financing-text-end {
+    margin-bottom: 0px;
 }
 /* BOTÓN CANAL */
 .financing-button-channel-1 {
@@ -4504,7 +4518,8 @@ body {
         padding: 0px;
     }
     /* TEXTO DESCRIPTIVO MOBILE */
-    .financing-text-mobile {
+    .financing-text-mobile,
+    .financing-text-end-mobile {
         font-family: 'Share Tech Mono', monospace;
         font-size: 1.05rem;
         color: #00FFFF !important;
@@ -4513,6 +4528,9 @@ body {
         line-height: 1.5;
         margin: 0 0 15px 0;
         padding: 0px;
+    }
+    .financing-text-end-mobile {
+      margin-bottom: 0px;
     }
     /* BOTÓN CANAL MOBILE */
     .financing-button-channel-1-mobile {
@@ -4938,68 +4956,7 @@ body {
     margin: 0 0 20px 0;
     padding: 0px;
 }
-/* BOTÓN CANAL */
-.sponsorshippackages-button-channel-1 {
-    display: block;
-    width: fit-content;
-    box-sizing: border-box;
-    background: transparent !important;
-    border-top:    2px solid #9857e3;
-    border-left:   2px solid #9857e3;
-    border-right:  2px solid #1f043d;
-    border-bottom: 2px solid #1f043d;
-    border-radius: 0px;
-    margin: 0px auto 0px auto;
-    padding: 0px;
-    transition: border-color 0.15s ease;
-}
-.sponsorshippackages-button-channel-1:hover {
-    border-top-color:    #1f043d;
-    border-left-color:   #1f043d;
-    border-right-color:  #9857e3;
-    border-bottom-color: #9857e3;
-}
-.sponsorshippackages-button-channel-2 {
-    display: block;
-    width: fit-content;
-    box-sizing: border-box;
-    background: #5411a2 !important;
-    border-top:    2px solid #742ec4;
-    border-left:   2px solid #742ec4;
-    border-right:  2px solid #370a6b;
-    border-bottom: 2px solid #370a6b;
-    border-radius: 0px;
-    margin: 0px;
-    padding: 10px;
-    transition: border-color 0.15s ease;
-}
-.sponsorshippackages-button-channel-2:hover {
-    border-top-color:    #370a6b;
-    border-left-color:   #370a6b;
-    border-right-color:  #742ec4;
-    border-bottom-color: #742ec4;
-}
-/* BOTÓN CANAL - TEXTO */
-.sponsorshippackages-button-channel-text {
-    display: block;
-    font-family: 'Orbitron', sans-serif;
-    font-size: 1.2rem;
-    font-weight: bold;
-    color: white !important;
-    text-decoration: none;
-    text-transform: uppercase;
-    text-align: center;
-    margin: 0px;
-    padding: 0px;
-    cursor: pointer;
-    transition: filter 0.15s ease;
-}
-.sponsorshippackages-button-channel-text:hover {
-    filter: brightness(1.1);
-}
-/* ======================================
-   PAQUETES (NUEVO)
-====================================== */
+/* PAQUETES (NUEVO) */
 .sponsorshippackages-package {
     width: 100%;
     box-sizing: border-box;
@@ -5013,9 +4970,9 @@ body {
     color: #9c15e3 !important;
     text-decoration: none;
     text-transform: uppercase;
-    text-align: left;
-    line-height: 1.2;
-    margin: 0 0 15px 0;
+    text-align: center;
+    line-height: 1;
+    margin: 0 0 10px 0;
     padding: 0px;
 }
 .sponsorshippackages-package-columns {
@@ -5053,7 +5010,7 @@ body {
 .sponsorshippackages-package-text-2 {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1.15rem;
-    color: #00FFFF !important;
+    color: #9c15e3 !important;
     text-decoration: none;
     text-align: right;
     line-height: 1.5;
@@ -5092,7 +5049,7 @@ body {
     border-bottom: 2px solid #370a6b;
     border-radius: 0px;
     margin: 0px;
-    padding: 10px;
+    padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
 .sponsorshippackages-button-store-2:hover {
@@ -5477,68 +5434,7 @@ body {
         margin: 0 0 15px 0;
         padding: 0px;
     }
-    /* BOTÓN CANAL MOBILE */
-    .sponsorshippackages-button-channel-1-mobile {
-        display: block;
-        width: fit-content;
-        box-sizing: border-box;
-        background: transparent !important;
-        border-top:    2px solid #9857e3;
-        border-left:   2px solid #9857e3;
-        border-right:  2px solid #1f043d;
-        border-bottom: 2px solid #1f043d;
-        border-radius: 0px;
-        margin: 0px auto 0px auto;
-        padding: 0px;
-        transition: border-color 0.15s ease;
-    }
-    .sponsorshippackages-button-channel-1-mobile:hover {
-        border-top-color:    #1f043d;
-        border-left-color:   #1f043d;
-        border-right-color:  #9857e3;
-        border-bottom-color: #9857e3;
-    }
-    .sponsorshippackages-button-channel-2-mobile {
-        display: block;
-        width: fit-content;
-        box-sizing: border-box;
-        background: #5411a2 !important;
-        border-top:    2px solid #742ec4;
-        border-left:   2px solid #742ec4;
-        border-right:  2px solid #370a6b;
-        border-bottom: 2px solid #370a6b;
-        border-radius: 0px;
-        margin: 0px;
-        padding: 10px;
-        transition: border-color 0.15s ease;
-    }
-    .sponsorshippackages-button-channel-2-mobile:hover {
-        border-top-color:    #370a6b;
-        border-left-color:   #370a6b;
-        border-right-color:  #742ec4;
-        border-bottom-color: #742ec4;
-    }
-    /* BOTÓN CANAL - TEXTO MOBILE */
-    .sponsorshippackages-button-channel-text-mobile {
-        display: block;
-        font-family: 'Orbitron', sans-serif;
-        font-size: 1rem;
-        font-weight: bold;
-        color: white !important;
-        text-decoration: none;
-        text-transform: uppercase;
-        text-align: center;
-        margin: 0px;
-        padding: 0px;
-        cursor: pointer;
-        transition: filter 0.15s ease;
-    }
-    .sponsorshippackages-button-channel-text-mobile:hover {
-        filter: brightness(1.1);
-    }
-    /* ======================================
-       PAQUETES MOBILE
-    ====================================== */
+    /* PAQUETES MOBILE */
     .sponsorshippackages-package-mobile {
         width: 100%;
         box-sizing: border-box;
@@ -5552,9 +5448,9 @@ body {
         color: #9c15e3 !important;
         text-decoration: none;
         text-transform: uppercase;
-        text-align: left;
-        line-height: 1.2;
-        margin: 0 0 12px 0;
+        text-align: center;
+        line-height: 1;
+        margin: 0 0 10px 0;
         padding: 0px;
     }
     .sponsorshippackages-package-columns-mobile {
@@ -5592,7 +5488,7 @@ body {
     .sponsorshippackages-package-text-2-mobile {
         font-family: 'Share Tech Mono', monospace;
         font-size: 1rem;
-        color: #00FFFF !important;
+        color: #9c15e3 !important;
         text-decoration: none;
         text-align: right;
         line-height: 1.5;
@@ -5631,7 +5527,7 @@ body {
         border-bottom: 2px solid #370a6b;
         border-radius: 0px;
         margin: 0px;
-        padding: 10px;
+        padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
     .sponsorshippackages-button-store-2-mobile:hover {
@@ -5856,6 +5752,7 @@ body {
 }
 
 
+
 /* ======================================
    CROWDFUNDING - PC
 ====================================== */
@@ -6053,7 +5950,7 @@ body {
     border-bottom: 2px solid #370a6b;
     border-radius: 0px;
     margin: 0px;
-    padding: 10px;
+    padding: 10px 20px;
     transition: border-color 0.15s ease;
 }
 .crowdfunding-button-channel-2:hover {
@@ -6062,7 +5959,6 @@ body {
     border-right-color:  #742ec4;
     border-bottom-color: #742ec4;
 }
-/* BOTÓN CANAL - TEXTO */
 .crowdfunding-button-channel-text {
     display: block;
     font-family: 'Orbitron', sans-serif;
@@ -6317,7 +6213,7 @@ body {
     .crowdfunding-title-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
-        font-size: 1.5rem;
+        font-size: 1.8rem;
         color: white !important;
         text-decoration: none;
         text-transform: uppercase;
@@ -6470,7 +6366,7 @@ body {
         border-bottom: 2px solid #370a6b;
         border-radius: 0px;
         margin: 0px;
-        padding: 10px;
+        padding: 10px 20px;
         transition: border-color 0.15s ease;
     }
     .crowdfunding-button-channel-2-mobile:hover {
@@ -6479,7 +6375,6 @@ body {
         border-right-color:  #742ec4;
         border-bottom-color: #742ec4;
     }
-    /* BOTÓN CANAL - TEXTO MOBILE */
     .crowdfunding-button-channel-text-mobile {
         display: block;
         font-family: 'Orbitron', sans-serif;
@@ -6694,18 +6589,6 @@ body {
     .crowdfunding-title-mobile { font-size: 1.3rem; }
     .crowdfunding-text-mobile { font-size: 0.8rem; }
 }
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -8157,8 +8040,6 @@ body {
 
 
 
-
-
 /* ======================================
    COOKIE POLICY - PC
 ====================================== */
@@ -8883,19 +8764,6 @@ body {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* ======================================
    FOOTER PC
 ====================================== */
@@ -8935,7 +8803,7 @@ body {
 .footer-brand-allrightreserved {
     font-family: 'Share Tech Mono', monospace;
     font-size: 1rem;
-    color: white !important;
+    color:  #00FFFF !important;
     text-decoration: none;
     line-height: 1.5;
     margin: 20px 0 10px 0;
@@ -8957,7 +8825,7 @@ body {
     z-index: 1;
     font-family: 'Share Tech Mono', monospace;
     font-size: 1rem;
-    color: white !important;
+    color:  #00FFFF !important;
     text-decoration: none;
     line-height: 1.5;
     margin: 0px 0px 10px 0px;
@@ -9010,8 +8878,8 @@ body {
     transition: background 0.15s ease, border-color 0.15s ease;
 }
 .footer-socialmedia-icon:hover {
-    background: rgba(0, 255, 255, 0.15);
-    border-color: #00FFFF;
+    background: rgba(67, 5, 102, 0.25);
+    border-color: #9857e3;
 }
 .footer-socialmedia-link {
     display: block;
@@ -9032,7 +8900,7 @@ body {
     display: block;
     width: 36px;
     height: 27px;
-    background: #00B8B8;
+    background: #430566;
     clip-path: polygon(0 4px, 4px 0, 24px 0, 28px 4px, 60px 4px, 64px 8px, 64px 48px, 0 48px);
     transition: filter 0.15s ease;
 }
@@ -9040,7 +8908,7 @@ body {
     position: absolute;
     inset: 0;
     content: "";
-    background: #00FFFF;
+    background: #742ec4;
     clip-path: polygon(2px 5px, 4px 2px, 23px 2px, 27px 6px, 59px 6px, 62px 9px, 62px 46px, 2px 46px);
 }
 .footer-socialmedia-folder::after {
@@ -9051,9 +8919,9 @@ body {
     height: 18px;
     box-sizing: border-box;
     content: "";
-    background: #A8FFFF;
-    border-top: 2px solid #00B8B8;
-    box-shadow: inset 1px 1px 0 #FFFFFF, inset -1px -1px 0 #7FFFD4;
+    background: #cc6eff;
+    border-top: 2px solid #430566;
+    box-shadow: inset 1px 1px 0 #f3d6ff, inset -1px -1px 0 #9857e3;
 }
 .footer-socialmedia-link:hover .footer-socialmedia-folder {
     filter: brightness(1.2);
@@ -9063,7 +8931,7 @@ body {
     display: block;
     font-family: 'Share Tech Mono', monospace;
     font-size: 0.6rem;
-    color: #00FFFF !important;
+    color: #cc6eff !important;
     text-decoration: none;
     text-transform: none;
     text-align: center;
@@ -9151,7 +9019,7 @@ body {
         position: relative;
         width: 100%;
         box-sizing: border-box;
-        background: #2a0070 !important;
+        background: black !important;
         margin-top: auto;
         padding: 20px;
     }
@@ -9180,7 +9048,7 @@ body {
     .footer-brand-allrightreserved-mobile {
         font-family: 'Share Tech Mono', monospace;
         font-size: 0.8rem;
-        color: white !important;
+        color:  #00FFFF !important;
         text-decoration: none;
         line-height: 1.5;
         margin: 0 0 10px 0;
@@ -9207,11 +9075,8 @@ body {
         margin: 0 0 10px 0;
         padding: 0px;
         transition: all 0.3s ease;
-    }    
-
-
-    
-    /* REDES SOCIALES */
+    }        
+/* REDES SOCIALES */
     .footer-socialmedia-mobile {
         position: relative;
         z-index: 1;
@@ -9240,8 +9105,8 @@ body {
         transition: background 0.15s ease, border-color 0.15s ease;
     }
     .footer-socialmedia-icon-mobile:hover {
-        background: rgba(0, 255, 255, 0.15);
-        border-color: #00FFFF;
+        background: rgba(67, 5, 102, 0.25);
+        border-color: #9857e3;
     }
     .footer-socialmedia-link-mobile {
         display: block;
@@ -9262,7 +9127,7 @@ body {
         display: block;
         width: 36px;
         height: 27px;
-        background: #00B8B8;
+        background: #430566;
         margin: -3px -4px;
         clip-path: polygon(0 4px, 4px 0, 24px 0, 28px 4px, 60px 4px, 64px 8px, 64px 48px, 0 48px);
         transition: filter 0.15s ease;
@@ -9271,7 +9136,7 @@ body {
         position: absolute;
         inset: 0;
         content: "";
-        background: #00FFFF;
+        background: #742ec4;
         clip-path: polygon(2px 5px, 4px 2px, 23px 2px, 27px 6px, 59px 6px, 62px 9px, 62px 46px, 2px 46px);
     }
     .footer-socialmedia-folder-mobile::after {
@@ -9282,9 +9147,9 @@ body {
         height: 18px;
         box-sizing: border-box;
         content: "";
-        background: #A8FFFF;
-        border-top: 2px solid #00B8B8;
-        box-shadow: inset 1px 1px 0 #FFFFFF, inset -1px -1px 0 #7FFFD4;
+        background: #cc6eff;
+        border-top: 2px solid #430566;
+        box-shadow: inset 1px 1px 0 #f3d6ff, inset -1px -1px 0 #9857e3;
     }
     .footer-socialmedia-link-mobile:hover .footer-socialmedia-folder-mobile {
         filter: brightness(1.2);
@@ -9293,7 +9158,7 @@ body {
         display: block;
         font-family: 'Share Tech Mono', monospace;
         font-size: 0.5rem;
-        color: #00FFFF !important;
+        color: #cc6eff !important;
         text-decoration: none;
         text-transform: none;
         text-align: center;
@@ -9301,7 +9166,7 @@ body {
         white-space: nowrap;
         margin: 3px 0px 0px 0px;
         padding: 0px;
-    }
+    }    
     /* BOTÓN SCROLL TOP */
     .footer-button-mobile {
         display: flex;
