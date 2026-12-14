@@ -425,6 +425,45 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 /* ======================================
+   SCRIPT: NOTIFICATION BUDGET - PC
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtn        = document.getElementById('budget-button-close');
+    const notification    = document.getElementById('budget-notification');
+    const notificationBtn = document.getElementById('budget-button-stay');
+    if (closeBtn && notification && notificationBtn) {
+        // Mostrar notificación
+        closeBtn.addEventListener('click', () => {
+            notification.classList.add('show');
+        });
+        // Ocultar notificación
+        notificationBtn.addEventListener('click', () => {
+            notification.classList.remove('show');
+        });
+    }
+});
+/* ======================================
+   SCRIPT: NOTIFICATION BUDGET - MOBILE
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtnMobile        = document.getElementById('budget-button-close-mobile');
+    const notificationMobile    = document.getElementById('budget-notification-mobile');
+    const notificationBtnMobile = document.getElementById('budget-button-stay-mobile');
+    if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
+        // Mostrar notificación
+        closeBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.add('show');
+        });
+        // Ocultar notificación
+        notificationBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.remove('show');
+        });
+    }
+});
+
+
+
+/* ======================================
    SCRIPT: NOTIFICATION FINANCING - PC
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
