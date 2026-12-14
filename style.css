@@ -4707,126 +4707,49 @@ body {
         margin: 0px;
         padding: 0px;
     }
-    /* TABLA MOBILE */
-    .budget-table-table-box-mobile {
+    /* CAJAS MOBILE */
+    .budget-table-information-mobile {
         width: 100%;
         box-sizing: border-box;
         margin: 0px;
         padding: 0px;
     }
-    .budget-table-wrapper-mobile {
-        width: 100%;
-        table-layout: fixed;
-        border-collapse: separate;
-        border-spacing: 6px;
-        background-color: transparent;
-    }
-    .budget-table-wrapper-mobile th:nth-child(1),
-    .budget-table-wrapper-mobile td:nth-child(1) {
-        width: 60%;
-    }
-    .budget-table-wrapper-mobile th:nth-child(2),
-    .budget-table-wrapper-mobile td:nth-child(2) {
-        width: 40%;
-    }
-    /* ENCABEZADOS */
-    .budget-table-head-mobile,
-    .budget-table-body-mobile {
-        width: 100%;
-        margin: 0px;
-        padding: 0px;
-    }
-    .budget-table-row-mobile {
-        vertical-align: middle;
-    }
-    .budget-table-cell-mobile {
-        height: 40px;
+    /* NOMBRE */
+    .budget-table-box-name-1-mobile {
+        display: block;
+        width: fit-content;
+        max-width: 100%;
         box-sizing: border-box;
-        padding: 0px;
-    }
-    .budget-table-box-1-mobile {
-        display: flex;
-        width: 100%;
-        height: 100%;
-        box-sizing: border-box;
-        justify-content: center;
-        align-items: center;
         background: transparent !important;
         border-top:    2px solid #9857e3;
         border-left:   2px solid #9857e3;
         border-right:  2px solid #1f043d;
         border-bottom: 2px solid #1f043d;
         border-radius: 0px;
-        margin: 0px;
+        margin: 0px auto 10px auto;
         padding: 0px;
     }
-    .budget-table-box-2-mobile {
-        display: flex;
-        width: 100%;
-        height: 100%;
+    .budget-table-box-name-2-mobile {
+        display: block;
+        width: fit-content;
+        max-width: 100%;
         box-sizing: border-box;
-        justify-content: center;
-        align-items: center;
         background: #5411a2 !important;
         border-top:    2px solid #742ec4;
         border-left:   2px solid #742ec4;
         border-right:  2px solid #370a6b;
         border-bottom: 2px solid #370a6b;
         border-radius: 0px;
-        margin: 0px;
-        padding: 10px;
-    }
-    .budget-table-head-text-mobile {
-        font-family: 'Orbitron', sans-serif;
-        font-size: 1rem;
-        color: white !important;
-        text-decoration: none;
-        text-transform: uppercase;
         text-align: center;
-        line-height: 1;
-        margin: 0px;
-        padding: 0px;
+        margin: 0px auto;
+        padding: 10px 20px;
     }
-    /* CAJAS */
-    .budget-table-box-name-1-mobile {
-        display: flex;
-        width: 100%;
-        height: 100%;
-        box-sizing: border-box;
-        justify-content: center;
-        align-items: center;
-        background: transparent !important;
-        border-top:    2px solid #9857e3;
-        border-left:   2px solid #9857e3;
-        border-right:  2px solid #1f043d;
-        border-bottom: 2px solid #1f043d;
-        border-radius: 0px;
-        margin: 0px;
-        padding: 0px;
-    }
-    .budget-table-box-name-2-mobile {
-        display: flex;
-        width: 100%;
-        height: 100%;
-        box-sizing: border-box;
-        justify-content: flex-start;
-        align-items: center;
-        background: #211d53 !important;
-        border-top:    2px solid #742ec4;
-        border-left:   2px solid #742ec4;
-        border-right:  2px solid #370a6b;
-        border-bottom: 2px solid #370a6b;
-        border-radius: 0px;
-        margin: 0px;
-        padding: 10px 15px;
-    }
+    /* VALOR */
     .budget-table-box-value-1-mobile {
-        display: flex;
+        display: block;
         width: 100%;
-        height: 100%;
+        height: 40px;
         box-sizing: border-box;
-        justify-content: center;
-        align-items: center;
         background: transparent !important;
         border-top:    2px solid #9857e3;
         border-left:   2px solid #9857e3;
@@ -4850,7 +4773,47 @@ body {
         border-bottom: 2px solid #370a6b;
         border-radius: 0px;
         margin: 0px;
-        padding: 10px;
+        padding: 5px 10px;
+    }
+    /* SEPARADOR */
+    .budget-table-divider-mobile {
+        display: flex;
+        gap: 15px;
+        width: 100%;
+        box-sizing: border-box;
+        justify-content: center;
+        align-items: center;
+        margin: 20px auto;
+        padding: 0px;
+    }
+    .budget-table-divider-mobile::before,
+    .budget-table-divider-mobile::after {
+        content: "";
+        flex: 1;
+        height: 2px;
+        border-radius: 2px;
+    }
+    .budget-table-divider-mobile::before {
+        background: linear-gradient(90deg, transparent, #00FFFF);
+        box-shadow: 0 0 8px rgba(0, 255, 255, .6);
+    }
+    .budget-table-divider-mobile::after {
+        background: linear-gradient(90deg, #9c15e3, transparent);
+        box-shadow: 0 0 8px rgba(156, 21, 227, .6);
+    }
+    .budget-table-star-mobile {
+        position: relative;
+        flex: 0 0 auto;
+        width: 28px;
+        height: 28px;
+        filter: drop-shadow(0 0 6px #00FFFF) drop-shadow(0 0 10px #9c15e3);
+    }
+    .budget-table-star-mobile::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: #00FFFF;
+        clip-path: polygon(50% 0%, 59% 41%, 100% 50%, 59% 59%, 50% 100%, 41% 59%, 0% 50%, 41% 41%);
     }
    .budget-text-end-mobile {
        margin-bottom: 0px;
@@ -6723,126 +6686,49 @@ body {
         margin: 0px;
         padding: 0px;
     }
-    /* TABLA MOBILE */
-    .sponsorshippackages-package-table-box-mobile {
+    /* CAJAS MOBILE */
+    .sponsorshippackages-package-information-mobile {
         width: 100%;
         box-sizing: border-box;
         margin: 0px;
         padding: 0px;
     }
-    .sponsorshippackages-package-wrapper-mobile {
-        width: 100%;
-        table-layout: fixed;
-        border-collapse: separate;
-        border-spacing: 6px;
-        background-color: transparent;
-    }
-    .sponsorshippackages-package-wrapper-mobile th:nth-child(1),
-    .sponsorshippackages-package-wrapper-mobile td:nth-child(1) {
-        width: 60%;
-    }
-    .sponsorshippackages-package-wrapper-mobile th:nth-child(2),
-    .sponsorshippackages-package-wrapper-mobile td:nth-child(2) {
-        width: 40%;
-    }
-    /* ENCABEZADOS */
-    .sponsorshippackages-package-head-mobile,
-    .sponsorshippackages-package-body-mobile {
-        width: 100%;
-        margin: 0px;
-        padding: 0px;
-    }
-    .sponsorshippackages-package-row-mobile {
-        vertical-align: middle;
-    }
-    .sponsorshippackages-package-cell-mobile {
-        height: 40px;
+    /* NOMBRE */
+    .sponsorshippackages-package-box-name-1-mobile {
+        display: block;
+        width: fit-content;
+        max-width: 100%;
         box-sizing: border-box;
-        padding: 0px;
-    }
-    .sponsorshippackages-package-box-1-mobile {
-        display: flex;
-        width: 100%;
-        height: 100%;
-        box-sizing: border-box;
-        justify-content: center;
-        align-items: center;
         background: transparent !important;
         border-top:    2px solid #9857e3;
         border-left:   2px solid #9857e3;
         border-right:  2px solid #1f043d;
         border-bottom: 2px solid #1f043d;
         border-radius: 0px;
-        margin: 0px;
+        margin: 0px auto 10px auto;
         padding: 0px;
     }
-    .sponsorshippackages-package-box-2-mobile {
-        display: flex;
-        width: 100%;
-        height: 100%;
+    .sponsorshippackages-package-box-name-2-mobile {
+        display: block;
+        width: fit-content;
+        max-width: 100%;
         box-sizing: border-box;
-        justify-content: center;
-        align-items: center;
         background: #5411a2 !important;
         border-top:    2px solid #742ec4;
         border-left:   2px solid #742ec4;
         border-right:  2px solid #370a6b;
         border-bottom: 2px solid #370a6b;
         border-radius: 0px;
-        margin: 0px;
-        padding: 10px;
-    }
-    .sponsorshippackages-package-head-text-mobile {
-        font-family: 'Orbitron', sans-serif;
-        font-size: 1rem;
-        color: white !important;
-        text-decoration: none;
-        text-transform: uppercase;
         text-align: center;
-        line-height: 1;
-        margin: 0px;
-        padding: 0px;
+        margin: 0px auto;
+        padding: 10px 20px;
     }
-    /* CAJAS */
-    .sponsorshippackages-package-box-name-1-mobile {
-        display: flex;
-        width: 100%;
-        height: 100%;
-        box-sizing: border-box;
-        justify-content: center;
-        align-items: center;
-        background: transparent !important;
-        border-top:    2px solid #9857e3;
-        border-left:   2px solid #9857e3;
-        border-right:  2px solid #1f043d;
-        border-bottom: 2px solid #1f043d;
-        border-radius: 0px;
-        margin: 0px;
-        padding: 0px;
-    }
-    .sponsorshippackages-package-box-name-2-mobile {
-        display: flex;
-        width: 100%;
-        height: 100%;
-        box-sizing: border-box;
-        justify-content: flex-start;
-        align-items: center;
-        background: #211d53 !important;
-        border-top:    2px solid #742ec4;
-        border-left:   2px solid #742ec4;
-        border-right:  2px solid #370a6b;
-        border-bottom: 2px solid #370a6b;
-        border-radius: 0px;
-        margin: 0px;
-        padding: 10px 15px;
-    }
+    /* VALOR */
     .sponsorshippackages-package-box-value-1-mobile {
-        display: flex;
+        display: block;
         width: 100%;
-        height: 100%;
+        height: 40px;
         box-sizing: border-box;
-        justify-content: center;
-        align-items: center;
         background: transparent !important;
         border-top:    2px solid #9857e3;
         border-left:   2px solid #9857e3;
@@ -6866,7 +6752,47 @@ body {
         border-bottom: 2px solid #370a6b;
         border-radius: 0px;
         margin: 0px;
-        padding: 10px;
+        padding: 5px 10px;
+    }
+    /* SEPARADOR */
+    .sponsorshippackages-package-divider-mobile {
+        display: flex;
+        gap: 15px;
+        width: 100%;
+        box-sizing: border-box;
+        justify-content: center;
+        align-items: center;
+        margin: 20px auto;
+        padding: 0px;
+    }
+    .sponsorshippackages-package-divider-mobile::before,
+    .sponsorshippackages-package-divider-mobile::after {
+        content: "";
+        flex: 1;
+        height: 2px;
+        border-radius: 2px;
+    }
+    .sponsorshippackages-package-divider-mobile::before {
+        background: linear-gradient(90deg, transparent, #00FFFF);
+        box-shadow: 0 0 8px rgba(0, 255, 255, .6);
+    }
+    .sponsorshippackages-package-divider-mobile::after {
+        background: linear-gradient(90deg, #9c15e3, transparent);
+        box-shadow: 0 0 8px rgba(156, 21, 227, .6);
+    }
+    .sponsorshippackages-package-star-mobile {
+        position: relative;
+        flex: 0 0 auto;
+        width: 28px;
+        height: 28px;
+        filter: drop-shadow(0 0 6px #00FFFF) drop-shadow(0 0 10px #9c15e3);
+    }
+    .sponsorshippackages-package-star-mobile::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: #00FFFF;
+        clip-path: polygon(50% 0%, 59% 41%, 100% 50%, 59% 59%, 50% 100%, 41% 59%, 0% 50%, 41% 41%);
     }
     /* BOTÓN TIENDA MOBILE */
     .sponsorshippackages-button-store-1-mobile {
